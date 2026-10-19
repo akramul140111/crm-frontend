@@ -58,7 +58,13 @@ export async function api<T = unknown>(path: string, opts: RequestOptions = {}):
   const text = await res.text();
   const data = text ? safeJson(text) : undefined;
   if (!res.ok) {
-    const p = (data ?? {}) as { detail?: unknown; title?: string; code?: string; errors?: unknown[]; correlationId?: string };
+    const p = (data ?? {}) as {
+      detail?: unknown;
+      title?: string;
+      code?: string;
+      errors?: unknown[];
+      correlationId?: string;
+    };
     const message = typeof p.detail === 'string' ? p.detail : (p.title ?? `Request failed (${res.status})`);
     throw new ApiError(res.status, message, p.code, p.errors, p.correlationId);
   }

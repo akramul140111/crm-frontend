@@ -7,11 +7,35 @@ import { useState, type FormEvent } from 'react';
 import { RequirePermission } from '@/components/app-shell';
 import { LeadForm } from '@/components/lead-form';
 import { StatusBadge } from '@/components/status';
-import { Badge, Button, Card, Empty, ErrorBox, Field, Input, LoadMore, Loading, Modal, PageHeader, Select, Table, cx } from '@/components/ui';
+import {
+  Badge,
+  Button,
+  Card,
+  Empty,
+  ErrorBox,
+  Field,
+  Input,
+  LoadMore,
+  Loading,
+  Modal,
+  PageHeader,
+  Select,
+  Table,
+  cx,
+} from '@/components/ui';
 import { api } from '@/lib/api';
 import { fmtDate, fullName, humanize } from '@/lib/format';
 import { usePagedList, usePermissions, useUserDirectory } from '@/lib/hooks';
-import { LEAD_STATUSES, VERTICALS, type Lead, type LeadFilters, type LeadStatus, type SavedView, type Tag, type Vertical } from '@/lib/types';
+import {
+  LEAD_STATUSES,
+  VERTICALS,
+  type Lead,
+  type LeadFilters,
+  type LeadStatus,
+  type SavedView,
+  type Tag,
+  type Vertical,
+} from '@/lib/types';
 
 export function LeadsPage() {
   return (
@@ -35,7 +59,9 @@ function Leads() {
   const tags = useQuery({ queryKey: ['tags'], queryFn: () => api<Tag[]>('/v1/tags') });
 
   // A saved view is applied by the server; ad-hoc filters are ignored while one is selected.
-  const query = viewId ? { viewId } : { ...filters, status: filters.status?.length ? filters.status : undefined };
+  const query = viewId
+    ? { viewId }
+    : { ...filters, status: filters.status?.length ? filters.status : undefined };
   const list = usePagedList<Lead>(['leads'], '/v1/leads', query);
 
   const set = (patch: Partial<LeadFilters>) => {
@@ -52,7 +78,7 @@ function Leads() {
     mutationFn: (id: string) => api(`/v1/views/${id}`, { method: 'DELETE' }),
     onSuccess: () => {
       setViewId('');
-      qc.invalidateQueries({ queryKey: ['views'] });
+      void qc.invalidateQueries({ queryKey: ['views'] });
     },
   });
 
@@ -82,7 +108,12 @@ function Leads() {
               <Input name="q" placeholder="Search name, email or phone" defaultValue={filters.q ?? ''} />
               <Button type="submit">Search</Button>
             </form>
-            <Select className="w-auto" value={viewId} onChange={(e) => setViewId(e.target.value)} aria-label="Saved view">
+            <Select
+              className="w-auto"
+              value={viewId}
+              onChange={(e) => setViewId(e.target.value)}
+              aria-label="Saved view"
+            >
               <option value="">All leads</option>
               {views.data?.map((v) => (
                 <option key={v.id} value={v.id}>
@@ -92,7 +123,11 @@ function Leads() {
               ))}
             </Select>
             {viewId ? (
-              <Button variant="ghost" onClick={() => deleteView.mutate(viewId)} loading={deleteView.isPending}>
+              <Button
+                variant="ghost"
+                onClick={() => deleteView.mutate(viewId)}
+                loading={deleteView.isPending}
+              >
                 Delete view
               </Button>
             ) : (
@@ -110,7 +145,10 @@ function Leads() {
                   key={s}
                   type="button"
                   onClick={() => toggleStatus(s)}
-                  className={cx('rounded-full border px-2.5 py-0.5 text-xs', on ? 'border-brand bg-brand/10 text-brand' : 'border-border text-muted hover:text-text')}
+                  className={cx(
+                    'rounded-full border px-2.5 py-0.5 text-xs',
+                    on ? 'border-brand bg-brand/10 text-brand' : 'border-border text-muted hover:text-text',
+                  )}
                 >
                   {humanize(s)}
                 </button>
@@ -119,7 +157,11 @@ function Leads() {
           </div>
 
           <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-5">
-            <Select value={viewId ? '' : (filters.vertical ?? '')} onChange={(e) => set({ vertical: (e.target.value || undefined) as Vertical | undefined })} aria-label="Vertical">
+            <Select
+              value={viewId ? '' : (filters.vertical ?? '')}
+              onChange={(e) => set({ vertical: (e.target.value || undefined) as Vertical | undefined })}
+              aria-label="Vertical"
+            >
               <option value="">Any vertical</option>
               {VERTICALS.map((v) => (
                 <option key={v} value={v}>
@@ -127,7 +169,11 @@ function Leads() {
                 </option>
               ))}
             </Select>
-            <Select value={viewId ? '' : (filters.ownerId ?? '')} onChange={(e) => set({ ownerId: e.target.value || undefined })} aria-label="Owner">
+            <Select
+              value={viewId ? '' : (filters.ownerId ?? '')}
+              onChange={(e) => set({ ownerId: e.target.value || undefined })}
+              aria-label="Owner"
+            >
               <option value="">Any owner</option>
               {users.map((u) => (
                 <option key={u.id} value={u.id}>
@@ -135,7 +181,11 @@ function Leads() {
                 </option>
               ))}
             </Select>
-            <Select value={viewId ? '' : (filters.tag ?? '')} onChange={(e) => set({ tag: e.target.value || undefined })} aria-label="Tag">
+            <Select
+              value={viewId ? '' : (filters.tag ?? '')}
+              onChange={(e) => set({ tag: e.target.value || undefined })}
+              aria-label="Tag"
+            >
               <option value="">Any tag</option>
               {tags.data?.map((t) => (
                 <option key={t.id} value={t.name}>
@@ -143,9 +193,17 @@ function Leads() {
                 </option>
               ))}
             </Select>
-            <Input placeholder="Source" value={viewId ? '' : (filters.source ?? '')} onChange={(e) => set({ source: e.target.value || undefined })} />
+            <Input
+              placeholder="Source"
+              value={viewId ? '' : (filters.source ?? '')}
+              onChange={(e) => set({ source: e.target.value || undefined })}
+            />
             <label className="flex items-center gap-2 text-muted">
-              <input type="checkbox" checked={!viewId && Boolean(filters.duplicates)} onChange={(e) => set({ duplicates: e.target.checked || undefined })} />
+              <input
+                type="checkbox"
+                checked={!viewId && Boolean(filters.duplicates)}
+                onChange={(e) => set({ duplicates: e.target.checked || undefined })}
+              />
               Possible duplicates only
             </label>
           </div>
@@ -161,9 +219,17 @@ function Leads() {
         ) : (
           <Table head={['Name', 'Contact', 'Status', 'Vertical', 'Owner', 'Source', 'Tags', 'Created']}>
             {list.items.map((l) => (
-              <tr key={l.id} className="cursor-pointer hover:bg-surface-2" onClick={() => router.push(`/leads/${l.id}`)}>
+              <tr
+                key={l.id}
+                className="cursor-pointer hover:bg-surface-2"
+                onClick={() => router.push(`/leads/${l.id}`)}
+              >
                 <td>
-                  <Link href={`/leads/${l.id}`} className="font-medium hover:underline" onClick={(e) => e.stopPropagation()}>
+                  <Link
+                    href={`/leads/${l.id}`}
+                    className="font-medium hover:underline"
+                    onClick={(e) => e.stopPropagation()}
+                  >
                     {fullName(l)}
                   </Link>
                   {l.duplicateOfId && (
@@ -202,8 +268,8 @@ function Leads() {
           submitLabel="Create lead"
           onSubmit={async (payload) => {
             const lead = await api<Lead>('/v1/leads', { method: 'POST', body: payload });
-            qc.invalidateQueries({ queryKey: ['leads'] });
-            qc.invalidateQueries({ queryKey: ['tags'] });
+            void qc.invalidateQueries({ queryKey: ['leads'] });
+            void qc.invalidateQueries({ queryKey: ['tags'] });
             setCreating(false);
             router.push(`/leads/${lead.id}`);
           }}
@@ -215,7 +281,7 @@ function Leads() {
         filters={filters}
         onClose={() => setSavingView(false)}
         onSaved={(view) => {
-          qc.invalidateQueries({ queryKey: ['views'] });
+          void qc.invalidateQueries({ queryKey: ['views'] });
           setViewId(view.id);
           setSavingView(false);
         }}
@@ -224,9 +290,20 @@ function Leads() {
   );
 }
 
-function SaveViewModal({ open, filters, onClose, onSaved }: { open: boolean; filters: LeadFilters; onClose: () => void; onSaved: (v: SavedView) => void }) {
+function SaveViewModal({
+  open,
+  filters,
+  onClose,
+  onSaved,
+}: {
+  open: boolean;
+  filters: LeadFilters;
+  onClose: () => void;
+  onSaved: (v: SavedView) => void;
+}) {
   const save = useMutation({
-    mutationFn: (body: { name: string; shared: boolean }) => api<SavedView>('/v1/views', { method: 'POST', body: { ...body, filters } }),
+    mutationFn: (body: { name: string; shared: boolean }) =>
+      api<SavedView>('/v1/views', { method: 'POST', body: { ...body, filters } }),
     onSuccess: onSaved,
   });
   return (
@@ -240,7 +317,9 @@ function SaveViewModal({ open, filters, onClose, onSaved }: { open: boolean; fil
         }}
       >
         <ErrorBox error={save.error} />
-        <p className="text-muted">Saves the current search and filters so you can return to them in one click.</p>
+        <p className="text-muted">
+          Saves the current search and filters so you can return to them in one click.
+        </p>
         <Field label="Name">
           <Input name="name" required autoFocus />
         </Field>

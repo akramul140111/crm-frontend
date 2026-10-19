@@ -6,7 +6,8 @@ export function serverConfig() {
   return {
     gatewayUrl: new URL(gatewayUrl),
     /** Secure cookies need HTTPS; off for plain-HTTP local development. */
-    cookieSecure: (process.env.COOKIE_SECURE ?? (process.env.NODE_ENV === 'production' ? 'true' : 'false')) === 'true',
+    cookieSecure:
+      (process.env.COOKIE_SECURE ?? (process.env.NODE_ENV === 'production' ? 'true' : 'false')) === 'true',
     /** Upstream timeout. The gateway itself gives up after 15 s. */
     timeoutMs: Number(process.env.GATEWAY_TIMEOUT_MS ?? 20_000),
   };

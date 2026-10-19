@@ -12,7 +12,11 @@ function safeNext(value: string | null): string {
 }
 
 async function postSession(path: string, body: unknown) {
-  const res = await fetch(path, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
+  const res = await fetch(path, {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify(body),
+  });
   if (!res.ok) {
     const p = (await res.json().catch(() => ({}))) as { detail?: string; title?: string };
     throw new ApiError(res.status, p.detail ?? p.title ?? `Request failed (${res.status})`);
@@ -34,7 +38,9 @@ export function LoginForm() {
       // Full navigation so every query starts fresh with the new session.
       window.location.assign(safeNext(params.get('next')));
     } catch (err) {
-      setError(err instanceof ApiError && err.status === 401 ? new Error('Email or password is incorrect') : err);
+      setError(
+        err instanceof ApiError && err.status === 401 ? new Error('Email or password is incorrect') : err,
+      );
       setBusy(false);
     }
   }
@@ -83,7 +89,9 @@ export function ForgotPasswordForm() {
     return (
       <div className="flex flex-col gap-4 text-center">
         <h1 className="text-base font-semibold">Check your email</h1>
-        <p className="text-muted">If an account exists for that address, we have sent a link to reset the password.</p>
+        <p className="text-muted">
+          If an account exists for that address, we have sent a link to reset the password.
+        </p>
         <Link href="/login" className="text-brand">
           Back to sign in
         </Link>
@@ -153,7 +161,11 @@ export function ResetPasswordForm() {
     setError(null);
     try {
       const newPassword = readPasswords(new FormData(e.currentTarget));
-      await api('/v1/auth/password/reset', { method: 'POST', body: { token, newPassword }, noRedirect: true });
+      await api('/v1/auth/password/reset', {
+        method: 'POST',
+        body: { token, newPassword },
+        noRedirect: true,
+      });
       setDone(true);
     } catch (err) {
       setError(err);

@@ -61,7 +61,7 @@ export function refreshSession(host: string, refreshToken: string): Promise<Toke
     })();
     inflight.set(refreshToken, pending);
     // Keep the result briefly so requests that arrive just after still reuse it.
-    pending.finally(() => setTimeout(() => inflight.delete(refreshToken), 10_000));
+    void pending.finally(() => setTimeout(() => inflight.delete(refreshToken), 10_000));
   }
   return pending;
 }

@@ -1,0 +1,21 @@
+# Git hooks (installed automatically by `npm install`; re-run `npx lefthook install` if missing).
+# Hooks are a fast local check. CI runs the same checks and is what enforces them.
+pre-commit:
+  parallel: true
+  commands:
+    eslint:
+      glob: '*.{ts,tsx}'
+      run: npx eslint --fix --max-warnings=0 --no-warn-ignored {staged_files}
+      stage_fixed: true
+    prettier:
+      glob: '*.{ts,tsx,css,json,yml,yaml}'
+      run: npx prettier --write --ignore-unknown {staged_files}
+      stage_fixed: true
+
+pre-push:
+  parallel: true
+  commands:
+    typecheck:
+      run: npm run typecheck
+    lint:
+      run: npm run lint

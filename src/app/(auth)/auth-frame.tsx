@@ -18,7 +18,9 @@ export function AuthFrame({ children }: { children: ReactNode }) {
             // eslint-disable-next-line @next/next/no-img-element -- tenant logos live on arbitrary hosts
             <img src={data.branding.logoUrl} alt="" className="h-10 w-auto" />
           ) : (
-            <span className="grid size-10 place-items-center rounded-lg bg-brand text-lg font-bold text-brand-contrast">{appName[0]}</span>
+            <span className="grid size-10 place-items-center rounded-lg bg-brand text-lg font-bold text-brand-contrast">
+              {appName[0]}
+            </span>
           )}
           <div>
             <div className="text-lg font-semibold">{appName}</div>
@@ -34,7 +36,10 @@ export function AuthFrame({ children }: { children: ReactNode }) {
         )}
         {data?.branding.supportEmail && (
           <p className="mt-4 text-center text-xs text-muted">
-            Need help? <a className="underline" href={`mailto:${data.branding.supportEmail}`}>{data.branding.supportEmail}</a>
+            Need help?{' '}
+            <a className="underline" href={`mailto:${data.branding.supportEmail}`}>
+              {data.branding.supportEmail}
+            </a>
           </p>
         )}
       </div>

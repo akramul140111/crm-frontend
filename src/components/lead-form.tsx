@@ -49,7 +49,11 @@ export function LeadForm({
     if (!editing) {
       payload.source = str(f.get('source'));
       const tags = str(f.get('tags'));
-      if (tags) payload.tags = tags.split(',').map((t) => t.trim()).filter(Boolean);
+      if (tags)
+        payload.tags = tags
+          .split(',')
+          .map((t) => t.trim())
+          .filter(Boolean);
     }
     if (vertical === 'MORTGAGE') {
       payload.mortgage = compact({
@@ -67,7 +71,12 @@ export function LeadForm({
         searchCriteria: str(f.get('searchCriteria')),
         budgetMin: num(f.get('budgetMin')),
         budgetMax: num(f.get('budgetMax')),
-        zipCodes: zips ? zips.split(',').map((z) => z.trim()).filter(Boolean) : undefined,
+        zipCodes: zips
+          ? zips
+              .split(',')
+              .map((z) => z.trim())
+              .filter(Boolean)
+          : undefined,
       });
     }
     setBusy(true);

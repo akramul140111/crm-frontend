@@ -71,7 +71,17 @@ export function Select({ className, children, ...props }: SelectHTMLAttributes<H
   );
 }
 
-export function Field({ label, hint, children, className }: { label: string; hint?: string; children: ReactNode; className?: string }) {
+export function Field({
+  label,
+  hint,
+  children,
+  className,
+}: {
+  label: string;
+  hint?: string;
+  children: ReactNode;
+  className?: string;
+}) {
   return (
     <label className={cx('flex flex-col gap-1.5', className)}>
       <span className="font-medium">{label}</span>
@@ -91,10 +101,29 @@ const TONES = {
 export type Tone = keyof typeof TONES;
 
 export function Badge({ tone = 'neutral', children }: { tone?: Tone; children: ReactNode }) {
-  return <span className={cx('inline-flex items-center rounded px-1.5 py-0.5 text-xs font-medium whitespace-nowrap', TONES[tone])}>{children}</span>;
+  return (
+    <span
+      className={cx(
+        'inline-flex items-center rounded px-1.5 py-0.5 text-xs font-medium whitespace-nowrap',
+        TONES[tone],
+      )}
+    >
+      {children}
+    </span>
+  );
 }
 
-export function Card({ title, actions, children, className }: { title?: ReactNode; actions?: ReactNode; children: ReactNode; className?: string }) {
+export function Card({
+  title,
+  actions,
+  children,
+  className,
+}: {
+  title?: ReactNode;
+  actions?: ReactNode;
+  children: ReactNode;
+  className?: string;
+}) {
   return (
     <section className={cx('rounded-lg border border-border bg-surface', className)}>
       {(title || actions) && (
@@ -108,7 +137,15 @@ export function Card({ title, actions, children, className }: { title?: ReactNod
   );
 }
 
-export function PageHeader({ title, description, actions }: { title: string; description?: string; actions?: ReactNode }) {
+export function PageHeader({
+  title,
+  description,
+  actions,
+}: {
+  title: string;
+  description?: string;
+  actions?: ReactNode;
+}) {
   return (
     <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
       <div>
@@ -121,7 +158,15 @@ export function PageHeader({ title, description, actions }: { title: string; des
 }
 
 export function Spinner({ className }: { className?: string }) {
-  return <span aria-hidden className={cx('inline-block size-4 animate-spin rounded-full border-2 border-current border-r-transparent', className)} />;
+  return (
+    <span
+      aria-hidden
+      className={cx(
+        'inline-block size-4 animate-spin rounded-full border-2 border-current border-r-transparent',
+        className,
+      )}
+    />
+  );
 }
 
 export function Loading({ label = 'Loading…' }: { label?: string }) {
@@ -159,13 +204,23 @@ export function Table({ head, children }: { head: ReactNode[]; children: ReactNo
             ))}
           </tr>
         </thead>
-        <tbody className="[&>tr]:border-b [&>tr]:border-border [&>tr:last-child]:border-0 [&_td]:px-3 [&_td]:py-2.5">{children}</tbody>
+        <tbody className="[&>tr]:border-b [&>tr]:border-border [&>tr:last-child]:border-0 [&_td]:px-3 [&_td]:py-2.5">
+          {children}
+        </tbody>
       </table>
     </div>
   );
 }
 
-export function LoadMore({ hasNextPage, isFetchingNextPage, fetchNextPage }: { hasNextPage: boolean; isFetchingNextPage: boolean; fetchNextPage: () => unknown }) {
+export function LoadMore({
+  hasNextPage,
+  isFetchingNextPage,
+  fetchNextPage,
+}: {
+  hasNextPage: boolean;
+  isFetchingNextPage: boolean;
+  fetchNextPage: () => unknown;
+}) {
   if (!hasNextPage) return null;
   return (
     <div className="flex justify-center pt-4">
@@ -177,7 +232,19 @@ export function LoadMore({ hasNextPage, isFetchingNextPage, fetchNextPage }: { h
 }
 
 /** Native <dialog> modal: focus trapping, Esc and backdrop come for free. */
-export function Modal({ open, onClose, title, children, wide }: { open: boolean; onClose: () => void; title: string; children: ReactNode; wide?: boolean }) {
+export function Modal({
+  open,
+  onClose,
+  title,
+  children,
+  wide,
+}: {
+  open: boolean;
+  onClose: () => void;
+  title: string;
+  children: ReactNode;
+  wide?: boolean;
+}) {
   const ref = useRef<HTMLDialogElement>(null);
   useEffect(() => {
     const d = ref.current;
@@ -190,13 +257,21 @@ export function Modal({ open, onClose, title, children, wide }: { open: boolean;
       ref={ref}
       onClose={onClose}
       onClick={(e) => e.target === ref.current && onClose()}
-      className={cx('m-auto w-[calc(100%-2rem)] rounded-lg border border-border bg-surface p-0 text-text shadow-xl', wide ? 'max-w-2xl' : 'max-w-md')}
+      className={cx(
+        'm-auto w-[calc(100%-2rem)] rounded-lg border border-border bg-surface p-0 text-text shadow-xl',
+        wide ? 'max-w-2xl' : 'max-w-md',
+      )}
     >
       {open && (
         <div className="flex max-h-[85vh] flex-col">
           <header className="flex items-center justify-between border-b border-border px-5 py-3">
             <h2 className="font-semibold">{title}</h2>
-            <button type="button" aria-label="Close" onClick={onClose} className="rounded p-1 text-muted hover:bg-surface-2">
+            <button
+              type="button"
+              aria-label="Close"
+              onClick={onClose}
+              className="rounded p-1 text-muted hover:bg-surface-2"
+            >
               ✕
             </button>
           </header>
@@ -207,7 +282,15 @@ export function Modal({ open, onClose, title, children, wide }: { open: boolean;
   );
 }
 
-export function Tabs<T extends string>({ value, onChange, tabs }: { value: T; onChange: (v: T) => void; tabs: { value: T; label: string }[] }) {
+export function Tabs<T extends string>({
+  value,
+  onChange,
+  tabs,
+}: {
+  value: T;
+  onChange: (v: T) => void;
+  tabs: { value: T; label: string }[];
+}) {
   return (
     <div role="tablist" className="mb-4 flex gap-1 border-b border-border">
       {tabs.map((t) => (
@@ -217,7 +300,10 @@ export function Tabs<T extends string>({ value, onChange, tabs }: { value: T; on
           role="tab"
           aria-selected={value === t.value}
           onClick={() => onChange(t.value)}
-          className={cx('-mb-px border-b-2 px-3 py-2 font-medium', value === t.value ? 'border-brand text-text' : 'border-transparent text-muted hover:text-text')}
+          className={cx(
+            '-mb-px border-b-2 px-3 py-2 font-medium',
+            value === t.value ? 'border-brand text-text' : 'border-transparent text-muted hover:text-text',
+          )}
         >
           {t.label}
         </button>

@@ -10,7 +10,13 @@ import {
 } from '@/lib/server/session';
 
 /** Response headers worth passing back to the browser. */
-const PASS_HEADERS = ['content-type', 'x-correlation-id', 'retry-after', 'ratelimit-limit', 'ratelimit-remaining'];
+const PASS_HEADERS = [
+  'content-type',
+  'x-correlation-id',
+  'retry-after',
+  'ratelimit-limit',
+  'ratelimit-remaining',
+];
 
 /**
  * Backend-for-frontend: forwards /api/v1/* to the API gateway with the bearer token from the
@@ -20,7 +26,8 @@ async function handle(req: NextRequest, ctx: RouteContext<'/api/v1/[...path]'>) 
   const { path } = await ctx.params;
   const target = `/api/v1/${path.map(encodeURIComponent).join('/')}${req.nextUrl.search}`;
   const host = requestHost(req);
-  const body = req.method === 'GET' || req.method === 'HEAD' ? undefined : Buffer.from(await req.arrayBuffer());
+  const body =
+    req.method === 'GET' || req.method === 'HEAD' ? undefined : Buffer.from(await req.arrayBuffer());
   const refreshToken = req.cookies.get(REFRESH_COOKIE)?.value;
   let accessToken = req.cookies.get(ACCESS_COOKIE)?.value;
   let refreshed: TokenResponse | null = null;
@@ -56,10 +63,13 @@ async function handle(req: NextRequest, ctx: RouteContext<'/api/v1/[...path]'>) 
     const value = upstream.headers[name];
     if (typeof value === 'string') headers.set(name, value);
   }
-  const res = new NextResponse(upstream.status === 204 || upstream.status === 304 ? null : new Uint8Array(upstream.body), {
-    status: upstream.status,
-    headers,
-  });
+  const res = new NextResponse(
+    upstream.status === 204 || upstream.status === 304 ? null : new Uint8Array(upstream.body),
+    {
+      status: upstream.status,
+      headers,
+    },
+  );
   if (refreshed) setSessionCookies(res, refreshed);
   return res;
 }

@@ -1,4 +1,4 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 
 /* Light/dark tokens. --brand is replaced at runtime with the tenant's primary colour. */
 :root {

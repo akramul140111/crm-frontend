@@ -40,7 +40,12 @@ export function useCurrentTenant() {
 }
 
 /** Cursor-paginated list with "Load more". */
-export function usePagedList<T>(key: QueryKey, path: string, query: Record<string, QueryValue> = {}, enabled = true) {
+export function usePagedList<T>(
+  key: QueryKey,
+  path: string,
+  query: Record<string, QueryValue> = {},
+  enabled = true,
+) {
   const result = useInfiniteQuery({
     queryKey: [...key, query],
     queryFn: ({ pageParam }) =>

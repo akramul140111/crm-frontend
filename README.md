@@ -71,3 +71,12 @@ src/
 | `npm run build` | Production build |
 | `npm start` | Serve the production build |
 | `npm run lint` | ESLint |
+
+## Git hooks
+
+[Lefthook](lefthook.yml) installs the hooks during `npm install` (run `npx lefthook install` if they are missing).
+
+- **pre-commit:** ESLint (`--fix`) and Prettier on staged files only.
+- **pre-push:** typecheck and lint.
+
+CI runs the same checks, so skipping a hook (`--no-verify`) only delays the failure.
