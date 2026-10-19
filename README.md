@@ -18,7 +18,7 @@ Open the app on the tenant's host so the right tenant is used, for example `http
 ## Run locally
 
 ```bash
-docker compose -f ../cliqcrm-local/docker-compose.yml up -d postgres kafka redis
+docker compose -f ../crm-local/docker-compose.yml up -d postgres kafka redis
 # start identity, tenant, audit, crm-core and the api-gateway (port 8080)
 
 cp .env.example .env.local
