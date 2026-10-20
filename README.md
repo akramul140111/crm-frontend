@@ -36,7 +36,7 @@ The gateway's `CORS_ORIGINS` does not matter here: all calls are same-origin thr
 
 ### Local UI preview without credentials
 
-For frontend-only review, set `UI_PREVIEW_MODE=true` in `.env.local`. In this mode, any login input opens the app shell without contacting Identity. It is disabled automatically when `NODE_ENV=production` and does not grant access to gateway or microservice data.
+For frontend-only review, set `UI_PREVIEW_MODE=true` in `.env.local`. On `localhost` only, any login input opens the app shell without contacting Identity. It does not grant access to gateway or microservice data; requests on any non-local host always use Identity.
 
 ## Run as a standalone production service
 

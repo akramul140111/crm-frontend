@@ -5,12 +5,17 @@ import { gatewayPaths } from '../endpoints';
 import { serverConfig } from './config';
 import { requestHost, setPreviewCookie, setSessionCookies, type TokenResponse } from './session';
 
+function isLocalHost(req: NextRequest) {
+  const host = requestHost(req).replace(/:\d+$/, '').toLowerCase();
+  return host === 'localhost' || host === '127.0.0.1' || host === '[::1]';
+}
+
 /**
  * Posts the request body to an identity endpoint that returns tokens (login, accept invitation),
  * stores the tokens in cookies and returns only `{ ok: true }` to the browser.
  */
 export async function exchangeForSession(req: NextRequest, gatewayPath: string) {
-  if (gatewayPath === gatewayPaths.login && serverConfig().uiPreviewMode) {
+  if (gatewayPath === gatewayPaths.login && serverConfig().uiPreviewMode && isLocalHost(req)) {
     const res = NextResponse.json({ ok: true, preview: true });
     setPreviewCookie(res);
     return res;
