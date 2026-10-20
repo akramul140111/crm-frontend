@@ -10,5 +10,7 @@ export function serverConfig() {
       (process.env.COOKIE_SECURE ?? (process.env.NODE_ENV === 'production' ? 'true' : 'false')) === 'true',
     /** Upstream timeout. The gateway itself gives up after 15 s. */
     timeoutMs: Number(process.env.GATEWAY_TIMEOUT_MS ?? 20_000),
+    /** Local UI preview only; deliberately impossible to enable in production. */
+    uiPreviewMode: process.env.NODE_ENV !== 'production' && process.env.UI_PREVIEW_MODE === 'true',
   };
 }

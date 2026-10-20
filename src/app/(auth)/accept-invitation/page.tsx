@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { Suspense } from 'react';
-import { AcceptInvitationForm } from '../forms';
+import { AcceptInvitationForm } from '@/features/auth';
 
 export const metadata: Metadata = { title: 'Accept invitation' };
 

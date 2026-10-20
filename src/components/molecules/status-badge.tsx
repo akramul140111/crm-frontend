@@ -1,5 +1,5 @@
 import { humanize } from '@/lib/format';
-import { Badge, type Tone } from './ui';
+import { Badge, type Tone } from '@/components/atoms';
 
 const TONE_BY_VALUE: Record<string, Tone> = {
   // leads

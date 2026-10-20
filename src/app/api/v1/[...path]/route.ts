@@ -2,6 +2,7 @@ import { NextResponse, type NextRequest } from 'next/server';
 import { gatewayRequest, problemBody, type GatewayResponse } from '@/lib/server/gateway';
 import {
   ACCESS_COOKIE,
+  PREVIEW_COOKIE,
   REFRESH_COOKIE,
   refreshSession,
   requestHost,
@@ -23,6 +24,11 @@ const PASS_HEADERS = [
  * httpOnly cookie, and refreshes the session once when the access token is missing or rejected.
  */
 async function handle(req: NextRequest, ctx: RouteContext<'/api/v1/[...path]'>) {
+  if (req.cookies.has(PREVIEW_COOKIE)) {
+    return NextResponse.json(problemBody(503, 'API data is unavailable in local UI preview mode'), {
+      status: 503,
+    });
+  }
   const { path } = await ctx.params;
   const target = `/api/v1/${path.map(encodeURIComponent).join('/')}${req.nextUrl.search}`;
   const host = requestHost(req);

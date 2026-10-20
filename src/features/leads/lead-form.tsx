@@ -3,8 +3,9 @@
 import { useState, type FormEvent } from 'react';
 import { useUserDirectory } from '@/lib/hooks';
 import { humanize } from '@/lib/format';
-import { LEAD_STATUSES, VERTICALS, type Lead, type Vertical } from '@/lib/types';
-import { Button, ErrorBox, Field, Input, Select } from './ui';
+import { LEAD_STATUSES, VERTICALS, type Lead, type Vertical } from '@/types';
+import { Button, Input, Select } from '@/components/atoms';
+import { ErrorBox, Field } from '@/components/molecules';
 
 export type LeadPayload = Record<string, unknown>;
 

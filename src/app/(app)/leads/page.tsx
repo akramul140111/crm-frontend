@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { LeadsPage } from './leads-page';
+import { LeadsPage } from '@/features/leads';
 
 export const metadata: Metadata = { title: 'Leads' };
 

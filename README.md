@@ -26,23 +26,45 @@ npm install
 npm run dev     # http://localhost:3000
 ```
 
-| Variable | Default | Meaning |
-|---|---|---|
-| `GATEWAY_URL` | `http://localhost:8080` | API gateway base URL |
-| `COOKIE_SECURE` | `true` in production | Mark session cookies `Secure` (needs HTTPS) |
-| `GATEWAY_TIMEOUT_MS` | `20000` | Upstream timeout |
+| Variable             | Default                 | Meaning                                     |
+| -------------------- | ----------------------- | ------------------------------------------- |
+| `GATEWAY_URL`        | `http://localhost:8080` | API gateway base URL                        |
+| `COOKIE_SECURE`      | `true` in production    | Mark session cookies `Secure` (needs HTTPS) |
+| `GATEWAY_TIMEOUT_MS` | `20000`                 | Upstream timeout                            |
 
 The gateway's `CORS_ORIGINS` does not matter here: all calls are same-origin through `/api`.
 
+### Local UI preview without credentials
+
+For frontend-only review, set `UI_PREVIEW_MODE=true` in `.env.local`. In this mode, any login input opens the app shell without contacting Identity. It is disabled automatically when `NODE_ENV=production` and does not grant access to gateway or microservice data.
+
+## Run as a standalone production service
+
+The Next.js config uses `output: 'standalone'`, which creates a minimal deployable Node.js server in `.next/standalone` after a production build. It does not use development file watchers.
+
+```bash
+cp .env.example .env.local
+npm run build
+
+# The standalone server needs static assets beside it when they are not served by a CDN.
+mkdir -p .next/standalone/.next
+cp -r .next/static .next/standalone/.next/
+
+PORT=3000 npm run start:standalone
+```
+
+Open `http://localhost:3000/login`. Set `GATEWAY_URL`, `COOKIE_SECURE=true`, and any production environment values before starting a deployed service. For production, place a reverse proxy with HTTPS in front of this local Node process; do not expose it directly to the public internet.
+
 ## What is built
 
-| Area | Status |
-|---|---|
-| Sign in, forgot/reset password, accept invitation | ✅ |
-| Tenant branding (name, logo, colour, favicon) from `/v1/branding` | ✅ |
-| Leads list: search, status/vertical/owner/tag/source filters, duplicates, saved views, create lead | ✅ |
-| Lead detail (`/leads/[id]`) | ⏳ Not built: links to it currently 404 |
-| Dashboard, tasks, users, roles, tenants, audit log, settings | ⏳ Not built |
+| Area                                                                                               | Status                                  |
+| -------------------------------------------------------------------------------------------------- | --------------------------------------- |
+| Sign in, forgot/reset password, accept invitation                                                  | ✅                                      |
+| Tenant branding (name, logo, colour, favicon) from `/v1/branding`                                  | ✅                                      |
+| Leads list: search, status/vertical/owner/tag/source filters, duplicates, saved views, create lead | ✅                                      |
+| Design system page (`/design-system`): component review catalogue                                  | ✅                                      |
+| Lead detail (`/leads/[id]`)                                                                        | ⏳ Not built: links to it currently 404 |
+| Dashboard, tasks, users, roles, tenants, audit log, settings                                       | ⏳ Not built                            |
 
 Pages are hidden by permission (`leads:read`, `users:read`, ...) from `GET /v1/auth/me`. Add new pages to the sidebar in [src/components/app-shell.tsx](src/components/app-shell.tsx).
 
@@ -51,26 +73,65 @@ Pages are hidden by permission (`leads:read`, `users:read`, ...) from `GET /v1/a
 ```
 src/
   proxy.ts                  login redirect
-  app/
+  app/                      routes only: thin page.tsx / layout.tsx files
     (auth)/                 login, forgot-password, reset-password, accept-invitation
     (app)/                  signed-in pages inside the app shell
     api/                    backend-for-frontend route handlers
-  components/               UI kit, app shell, lead form
+  components/
+    atoms/                  smallest UI pieces: button, input, select, textarea, badge, spinner
+    molecules/              composed UI: field, card, modal, table, tabs, page header, status badge, ...
+    app-shell.tsx           sidebar, top bar, sign out
+    providers.tsx           React Query client and tenant branding
+    require-permission.tsx  "No access" guard for pages
+  features/                 one folder per product area, each with an index.ts barrel
+    auth/                   sign-in, password and invitation forms, auth frame
+    leads/                  leads list, lead form, save view modal
+    design-system/          component review catalogue page
   lib/
+    endpoints.ts            every API endpoint, in one place
     api.ts                  browser client for /api (problem+json errors)
     hooks.ts                current user, permissions, branding, paged lists
-    types.ts                response shapes from the services' openapi.json
+    format.ts, theme.ts, cx.ts
     server/                 gateway client and session cookies (server only)
+  types/                    response shapes from the services' openapi.json, one file per domain
 ```
+
+### Conventions
+
+- **Route files stay thin.** `app/**/page.tsx` sets metadata and renders a component from `@/features/<area>`.
+- **New product area** → `src/features/<area>/` with an `index.ts` that exports its public components.
+- **Inside a feature, import siblings relatively** (`./lead-form`), not through `@/features/<area>`: a barrel importing itself creates a cycle.
+- **Shared UI** goes in `components/atoms` (single element) or `components/molecules` (composed). Import from the barrel: `@/components/atoms`, `@/components/molecules`.
+- **Types** go in `src/types/<domain>.ts` and are imported from `@/types`.
+- **Server state** lives in TanStack Query, not a client store.
+
+## API endpoints
+
+All endpoints are listed in [src/lib/endpoints.ts](src/lib/endpoints.ts). Components never call `api()` or `fetch` directly.
+
+- `endpoints` — typed calls from the browser through the BFF, grouped by area:
+  ```ts
+  const lead = await endpoints.leads.create(payload); // Promise<Lead>
+  useQuery({ queryKey: ['tags'], queryFn: endpoints.tags.list });
+  usePagedList(['leads'], endpoints.leads.list, filters);
+  ```
+- `gatewayPaths` — identity paths the BFF calls on the gateway itself (login, logout, refresh, accept invitation).
+
+To add an endpoint, add one line under its area, e.g. ``get: (id: string) => api<Lead>(`/v1/leads/${id}`)``, then call `endpoints.leads.get(id)`.
 
 ## Scripts
 
-| Command | What it does |
-|---|---|
-| `npm run dev` | Start the dev server |
-| `npm run build` | Production build |
-| `npm start` | Serve the production build |
-| `npm run lint` | ESLint |
+| Command                           | What it does                                                   |
+| --------------------------------- | -------------------------------------------------------------- |
+| `npm run dev`                     | Start the dev server                                           |
+| `npm run build`                   | Production build                                               |
+| `npm start`                       | Serve the production build                                     |
+| `npm run start:standalone`        | Serve the standalone production artifact after `npm run build` |
+| `npm run lint`                    | ESLint                                                         |
+| `npm run typecheck`               | Generate route types and run `tsc`                             |
+| `npm run format` / `format:check` | Prettier write / check                                         |
+| `npm run test:e2e`                | Playwright end-to-end and accessibility tests (`tests/e2e`)    |
+| `npm run test:e2e:report`         | Open the last Playwright report                                |
 
 ## Git hooks
 

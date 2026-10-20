@@ -2,14 +2,15 @@
 
 import { useInfiniteQuery, useQuery, type QueryKey } from '@tanstack/react-query';
 import { useMemo } from 'react';
-import { api, type QueryValue } from './api';
+import type { QueryValue } from './api';
+import { endpoints } from './endpoints';
 import { fullName } from './format';
-import type { Me, Page, PublicBranding, Tenant, User } from './types';
+import type { Page } from '@/types';
 
 const PLATFORM_ADMIN = 'platform:admin';
 
 export function useMe() {
-  return useQuery({ queryKey: ['me'], queryFn: () => api<Me>('/v1/auth/me'), staleTime: 60_000 });
+  return useQuery({ queryKey: ['me'], queryFn: endpoints.auth.me, staleTime: 60_000 });
 }
 
 /** Permission check against the signed-in user. Platform admins pass every check. */
@@ -29,27 +30,26 @@ export function usePermissions() {
 export function useBranding() {
   return useQuery({
     queryKey: ['branding'],
-    queryFn: () => api<PublicBranding>('/v1/branding', { noRedirect: true }),
+    queryFn: endpoints.branding.get,
     staleTime: 5 * 60_000,
     retry: false,
   });
 }
 
 export function useCurrentTenant() {
-  return useQuery({ queryKey: ['tenant', 'current'], queryFn: () => api<Tenant>('/v1/tenants/current') });
+  return useQuery({ queryKey: ['tenant', 'current'], queryFn: endpoints.tenants.current });
 }
 
 /** Cursor-paginated list with "Load more". */
 export function usePagedList<T>(
   key: QueryKey,
-  path: string,
+  fetchPage: (query: Record<string, QueryValue>) => Promise<Page<T>>,
   query: Record<string, QueryValue> = {},
   enabled = true,
 ) {
   const result = useInfiniteQuery({
     queryKey: [...key, query],
-    queryFn: ({ pageParam }) =>
-      api<Page<T>>(path, { query: { limit: 25, ...query, cursor: pageParam ?? undefined } }),
+    queryFn: ({ pageParam }) => fetchPage({ limit: 25, ...query, cursor: pageParam ?? undefined }),
     initialPageParam: null as string | null,
     getNextPageParam: (last) => last.nextCursor,
     enabled,
@@ -67,7 +67,7 @@ export function useUserDirectory() {
   const enabled = can('users:read');
   const { data } = useQuery({
     queryKey: ['users', 'directory'],
-    queryFn: () => api<Page<User>>('/v1/users', { query: { limit: 100 } }),
+    queryFn: () => endpoints.users.list({ limit: 100 }),
     enabled,
     staleTime: 5 * 60_000,
   });

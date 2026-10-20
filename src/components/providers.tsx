@@ -4,6 +4,7 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { useEffect, useState, type ReactNode } from 'react';
 import { ApiError } from '@/lib/api';
 import { useBranding } from '@/lib/hooks';
+import { accessibleBrand, brandContrast } from '@/lib/theme';
 
 export function Providers({ children }: { children: ReactNode }) {
   const [client] = useState(
@@ -34,9 +35,11 @@ function BrandTheme() {
     const b = data?.branding;
     if (!b) return;
     const root = document.documentElement.style;
-    if (b.primaryColor) {
-      root.setProperty('--brand', b.primaryColor);
-      root.setProperty('--brand-contrast', contrastText(b.primaryColor));
+    const brand = accessibleBrand(b.primaryColor);
+    if (brand) {
+      root.setProperty('--brand', brand);
+      root.setProperty('--brand-contrast', brandContrast(brand));
+      root.setProperty('--focus-ring', brand);
     }
     if (b.appName) document.title = document.title.replace('CliqCRM', b.appName);
     if (b.faviconUrl) {
@@ -50,12 +53,4 @@ function BrandTheme() {
     }
   }, [data]);
   return null;
-}
-
-function contrastText(hex: string): string {
-  const m = /^#?([0-9a-f]{6})$/i.exec(hex.trim());
-  if (!m) return '#ffffff';
-  const n = parseInt(m[1], 16);
-  const [r, g, b] = [(n >> 16) & 255, (n >> 8) & 255, n & 255];
-  return (r * 299 + g * 587 + b * 114) / 1000 > 150 ? '#111111' : '#ffffff';
 }

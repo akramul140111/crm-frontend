@@ -1,13 +1,20 @@
 import 'server-only';
 import { NextResponse, type NextRequest } from 'next/server';
 import { gatewayRequest, problemBody } from './gateway';
-import { requestHost, setSessionCookies, type TokenResponse } from './session';
+import { gatewayPaths } from '../endpoints';
+import { serverConfig } from './config';
+import { requestHost, setPreviewCookie, setSessionCookies, type TokenResponse } from './session';
 
 /**
  * Posts the request body to an identity endpoint that returns tokens (login, accept invitation),
  * stores the tokens in cookies and returns only `{ ok: true }` to the browser.
  */
 export async function exchangeForSession(req: NextRequest, gatewayPath: string) {
+  if (gatewayPath === gatewayPaths.login && serverConfig().uiPreviewMode) {
+    const res = NextResponse.json({ ok: true, preview: true });
+    setPreviewCookie(res);
+    return res;
+  }
   try {
     const upstream = await gatewayRequest({
       method: 'POST',

@@ -3,9 +3,12 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useState, type ReactNode } from 'react';
+import { endpoints } from '@/lib/endpoints';
 import { fullName } from '@/lib/format';
 import { useBranding, usePermissions } from '@/lib/hooks';
-import { cx, Spinner } from './ui';
+import { Spinner } from '@/components/atoms';
+import { cx } from '@/lib/cx';
+import { ThemeToggle } from './molecules';
 
 interface NavItem {
   href: string;
@@ -21,6 +24,10 @@ const NAV: { section: string; items: NavItem[] }[] = [
     section: 'Work',
     items: [{ href: '/leads', label: 'Leads', icon: '◉', anyOf: ['leads:read'] }],
   },
+  {
+    section: 'Foundation',
+    items: [{ href: '/design-system', label: 'Design system', icon: '◇', anyOf: [] }],
+  },
 ];
 
 export function AppShell({ children }: { children: ReactNode }) {
@@ -35,7 +42,7 @@ export function AppShell({ children }: { children: ReactNode }) {
 
   async function signOut() {
     setSigningOut(true);
-    await fetch('/api/session', { method: 'DELETE' }).catch(() => undefined);
+    await endpoints.session.logout().catch(() => undefined);
     // eslint-disable-next-line @next/next/no-location-assign-relative-destination -- full reload clears the old session's cached data
     window.location.assign('/login');
   }
@@ -101,6 +108,9 @@ export function AppShell({ children }: { children: ReactNode }) {
         </div>
         {nav}
         <div className="border-t border-border p-3">
+          <div className="mb-2">
+            <ThemeToggle />
+          </div>
           {me ? (
             <div className="flex items-center justify-between gap-2">
               <div className="min-w-0">
@@ -141,21 +151,4 @@ export function AppShell({ children }: { children: ReactNode }) {
       </div>
     </div>
   );
-}
-
-/** Shown in place of a page the user lacks permission for. */
-export function RequirePermission({ anyOf, children }: { anyOf: string[]; children: ReactNode }) {
-  const { me, can } = usePermissions();
-  if (!me) return null;
-  if (!anyOf.some(can)) {
-    return (
-      <div className="rounded-lg border border-border bg-surface p-8 text-center">
-        <h1 className="text-lg font-semibold">No access</h1>
-        <p className="mt-1 text-muted">
-          Your role does not include access to this page. Ask a tenant owner if you need it.
-        </p>
-      </div>
-    );
-  }
-  return <>{children}</>;
 }

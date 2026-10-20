@@ -4,38 +4,17 @@ import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useState, type FormEvent } from 'react';
-import { RequirePermission } from '@/components/app-shell';
-import { LeadForm } from '@/components/lead-form';
-import { StatusBadge } from '@/components/status';
-import {
-  Badge,
-  Button,
-  Card,
-  Empty,
-  ErrorBox,
-  Field,
-  Input,
-  LoadMore,
-  Loading,
-  Modal,
-  PageHeader,
-  Select,
-  Table,
-  cx,
-} from '@/components/ui';
-import { api } from '@/lib/api';
+import { RequirePermission } from '@/components';
+import { LeadForm } from './lead-form';
+import { SaveViewModal } from './save-view-modal';
+import { StatusBadge } from '@/components/molecules';
+import { Badge, Button, Input, Select } from '@/components/atoms';
+import { Card, Empty, ErrorBox, LoadMore, Loading, Modal, PageHeader, Table } from '@/components/molecules';
+import { cx } from '@/lib/cx';
+import { endpoints } from '@/lib/endpoints';
 import { fmtDate, fullName, humanize } from '@/lib/format';
 import { usePagedList, usePermissions, useUserDirectory } from '@/lib/hooks';
-import {
-  LEAD_STATUSES,
-  VERTICALS,
-  type Lead,
-  type LeadFilters,
-  type LeadStatus,
-  type SavedView,
-  type Tag,
-  type Vertical,
-} from '@/lib/types';
+import { LEAD_STATUSES, VERTICALS, type LeadFilters, type LeadStatus, type Vertical } from '@/types';
 
 export function LeadsPage() {
   return (
@@ -55,14 +34,14 @@ function Leads() {
   const [creating, setCreating] = useState(false);
   const [savingView, setSavingView] = useState(false);
 
-  const views = useQuery({ queryKey: ['views'], queryFn: () => api<SavedView[]>('/v1/views') });
-  const tags = useQuery({ queryKey: ['tags'], queryFn: () => api<Tag[]>('/v1/tags') });
+  const views = useQuery({ queryKey: ['views'], queryFn: endpoints.views.list });
+  const tags = useQuery({ queryKey: ['tags'], queryFn: endpoints.tags.list });
 
   // A saved view is applied by the server; ad-hoc filters are ignored while one is selected.
   const query = viewId
     ? { viewId }
     : { ...filters, status: filters.status?.length ? filters.status : undefined };
-  const list = usePagedList<Lead>(['leads'], '/v1/leads', query);
+  const list = usePagedList(['leads'], endpoints.leads.list, query);
 
   const set = (patch: Partial<LeadFilters>) => {
     setViewId('');
@@ -75,7 +54,7 @@ function Leads() {
   };
 
   const deleteView = useMutation({
-    mutationFn: (id: string) => api(`/v1/views/${id}`, { method: 'DELETE' }),
+    mutationFn: endpoints.views.remove,
     onSuccess: () => {
       setViewId('');
       void qc.invalidateQueries({ queryKey: ['views'] });
@@ -267,7 +246,7 @@ function Leads() {
         <LeadForm
           submitLabel="Create lead"
           onSubmit={async (payload) => {
-            const lead = await api<Lead>('/v1/leads', { method: 'POST', body: payload });
+            const lead = await endpoints.leads.create(payload);
             void qc.invalidateQueries({ queryKey: ['leads'] });
             void qc.invalidateQueries({ queryKey: ['tags'] });
             setCreating(false);
@@ -287,51 +266,5 @@ function Leads() {
         }}
       />
     </>
-  );
-}
-
-function SaveViewModal({
-  open,
-  filters,
-  onClose,
-  onSaved,
-}: {
-  open: boolean;
-  filters: LeadFilters;
-  onClose: () => void;
-  onSaved: (v: SavedView) => void;
-}) {
-  const save = useMutation({
-    mutationFn: (body: { name: string; shared: boolean }) =>
-      api<SavedView>('/v1/views', { method: 'POST', body: { ...body, filters } }),
-    onSuccess: onSaved,
-  });
-  return (
-    <Modal open={open} onClose={onClose} title="Save view">
-      <form
-        className="flex flex-col gap-4"
-        onSubmit={(e) => {
-          e.preventDefault();
-          const f = new FormData(e.currentTarget);
-          save.mutate({ name: String(f.get('name')), shared: f.get('shared') === 'on' });
-        }}
-      >
-        <ErrorBox error={save.error} />
-        <p className="text-muted">
-          Saves the current search and filters so you can return to them in one click.
-        </p>
-        <Field label="Name">
-          <Input name="name" required autoFocus />
-        </Field>
-        <label className="flex items-center gap-2">
-          <input type="checkbox" name="shared" /> Share with everyone in the tenant
-        </label>
-        <div className="flex justify-end">
-          <Button type="submit" variant="primary" loading={save.isPending}>
-            Save
-          </Button>
-        </div>
-      </form>
-    </Modal>
   );
 }

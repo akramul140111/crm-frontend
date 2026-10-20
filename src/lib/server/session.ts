@@ -1,11 +1,14 @@
 import 'server-only';
 import type { NextRequest, NextResponse } from 'next/server';
+import { gatewayPaths } from '../endpoints';
 import { serverConfig } from './config';
 import { gatewayRequest } from './gateway';
 
 /** Tokens never reach browser JavaScript: both live in httpOnly cookies. */
 export const ACCESS_COOKIE = 'cliq_at';
 export const REFRESH_COOKIE = 'cliq_rt';
+/** Permits local UI review without creating a credential-bearing session. */
+export const PREVIEW_COOKIE = 'cliq_preview';
 /** Matches identity's default REFRESH_TOKEN_TTL_SECONDS (30 days). */
 const REFRESH_MAX_AGE = 30 * 24 * 3600;
 /** Expire the access cookie a little early so we refresh before the gateway rejects it. */
@@ -35,6 +38,12 @@ export function setSessionCookies(res: NextResponse, tokens: TokenResponse) {
 export function clearSessionCookies(res: NextResponse) {
   res.cookies.delete(ACCESS_COOKIE);
   res.cookies.delete(REFRESH_COOKIE);
+  res.cookies.delete(PREVIEW_COOKIE);
+}
+
+export function setPreviewCookie(res: NextResponse) {
+  const secure = serverConfig().cookieSecure;
+  res.cookies.set(PREVIEW_COOKIE, '1', { httpOnly: true, secure, sameSite: 'lax', path: '/' });
 }
 
 /**
@@ -50,7 +59,7 @@ export function refreshSession(host: string, refreshToken: string): Promise<Toke
       try {
         const res = await gatewayRequest({
           method: 'POST',
-          path: '/api/v1/auth/refresh',
+          path: gatewayPaths.refresh,
           host,
           body: Buffer.from(JSON.stringify({ refreshToken })),
         });
