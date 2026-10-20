@@ -55,6 +55,28 @@ PORT=3000 npm run start:standalone
 
 Open `http://localhost:3000/login`. Set `GATEWAY_URL`, `COOKIE_SECURE=true`, and any production environment values before starting a deployed service. For production, place a reverse proxy with HTTPS in front of this local Node process; do not expose it directly to the public internet.
 
+## Run with Docker
+
+The Docker image is self-contained and uses the Next.js standalone output. It runs as the non-root `node` user and exposes only port `3000` inside the container.
+
+Create a local `.env` file (it is ignored by Git) with a gateway URL reachable from the container:
+
+```dotenv
+GATEWAY_URL=http://host.docker.internal:8080
+COOKIE_SECURE=false
+FRONTEND_PORT=3000
+```
+
+Then build and start only this frontend service:
+
+```bash
+docker compose up -d --build frontend
+docker compose ps
+docker compose logs --tail=100 frontend
+```
+
+The Compose port binds to `127.0.0.1` only. Put a TLS reverse proxy in front of it for a public deployment and set `COOKIE_SECURE=true`. On Linux, `host.docker.internal` may need to be replaced with the gateway host address or a shared Docker network service name.
+
 ## What is built
 
 | Area                                                                                               | Status                                  |

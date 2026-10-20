@@ -1,0 +1,13 @@
+services:
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: cliqcrm-frontend:local
+    environment:
+      GATEWAY_URL: ${GATEWAY_URL:?Set GATEWAY_URL to the API gateway URL reachable from the container}
+      COOKIE_SECURE: ${COOKIE_SECURE:-true}
+      GATEWAY_TIMEOUT_MS: ${GATEWAY_TIMEOUT_MS:-20000}
+    ports:
+      - '127.0.0.1:${FRONTEND_PORT:-3000}:3000'
+    restart: unless-stopped
