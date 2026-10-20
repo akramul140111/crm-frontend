@@ -1,9 +1,9 @@
 'use client';
 
-import { useMutation } from '@tanstack/react-query';
 import { Button, Input } from '@/components/atoms';
 import { ErrorBox, Field, Modal } from '@/components/molecules';
 import { endpoints } from '@/lib/endpoints';
+import { useMutation } from '@/lib/query';
 import type { LeadFilters, SavedView } from '@/types';
 
 export function SaveViewModal({
@@ -32,7 +32,7 @@ export function SaveViewModal({
         }}
       >
         <ErrorBox error={save.error} />
-        <p className="text-muted">
+        <p className="text-muted-foreground">
           Saves the current search and filters so you can return to them in one click.
         </p>
         <Field label="Name">

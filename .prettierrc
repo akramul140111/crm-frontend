@@ -1,5 +1,8 @@
 {
+  "semi": false,
+  "tabWidth": 2,
   "singleQuote": true,
   "trailingComma": "all",
-  "printWidth": 110
+  "printWidth": 110,
+  "plugins": ["prettier-plugin-tailwindcss"]
 }

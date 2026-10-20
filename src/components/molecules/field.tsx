@@ -16,7 +16,7 @@ export function Field({
     <label className={cx('flex flex-col gap-1.5', className)}>
       <span className="font-medium">{label}</span>
       {children}
-      {hint && <span className="text-xs text-muted">{hint}</span>}
+      {hint && <span className="text-xs text-muted-foreground">{hint}</span>}
     </label>
   );
 }

@@ -24,6 +24,8 @@ const eslintConfig = defineConfig([
   },
   // Override default ignores of eslint-config-next.
   globalIgnores(['.next/**', 'out/**', 'build/**', 'next-env.d.ts']),
+  // shadcn-generated code: kept identical to upstream so `shadcn add --diff` stays meaningful.
+  globalIgnores(['src/components/ui/**', 'src/hooks/use-mobile.ts', 'src/hooks/use-highlighted-code.ts']),
   // Last: turns off style rules that Prettier owns.
   prettier,
 ]);

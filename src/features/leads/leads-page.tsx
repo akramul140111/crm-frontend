@@ -1,6 +1,5 @@
 'use client';
 
-import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useState, type FormEvent } from 'react';
@@ -14,6 +13,7 @@ import { cx } from '@/lib/cx';
 import { endpoints } from '@/lib/endpoints';
 import { fmtDate, fullName, humanize } from '@/lib/format';
 import { usePagedList, usePermissions, useUserDirectory } from '@/lib/hooks';
+import { invalidate, useMutation, useQuery } from '@/lib/query';
 import { LEAD_STATUSES, VERTICALS, type LeadFilters, type LeadStatus, type Vertical } from '@/types';
 
 export function LeadsPage() {
@@ -26,7 +26,6 @@ export function LeadsPage() {
 
 function Leads() {
   const router = useRouter();
-  const qc = useQueryClient();
   const { can } = usePermissions();
   const { users, name } = useUserDirectory();
   const [filters, setFilters] = useState<LeadFilters>({});
@@ -34,8 +33,8 @@ function Leads() {
   const [creating, setCreating] = useState(false);
   const [savingView, setSavingView] = useState(false);
 
-  const views = useQuery({ queryKey: ['views'], queryFn: endpoints.views.list });
-  const tags = useQuery({ queryKey: ['tags'], queryFn: endpoints.tags.list });
+  const views = useQuery(['views'], endpoints.views.list);
+  const tags = useQuery(['tags'], endpoints.tags.list);
 
   // A saved view is applied by the server; ad-hoc filters are ignored while one is selected.
   const query = viewId
@@ -57,7 +56,7 @@ function Leads() {
     mutationFn: endpoints.views.remove,
     onSuccess: () => {
       setViewId('');
-      void qc.invalidateQueries({ queryKey: ['views'] });
+      invalidate(['views']);
     },
   });
 
@@ -126,7 +125,7 @@ function Leads() {
                   onClick={() => toggleStatus(s)}
                   className={cx(
                     'rounded-full border px-2.5 py-0.5 text-xs',
-                    on ? 'border-brand bg-brand/10 text-brand' : 'border-border text-muted hover:text-text',
+                    on ? 'border-brand bg-brand/10 text-brand' : 'border-border text-muted-foreground hover:text-text',
                   )}
                 >
                   {humanize(s)}
@@ -177,7 +176,7 @@ function Leads() {
               value={viewId ? '' : (filters.source ?? '')}
               onChange={(e) => set({ source: e.target.value || undefined })}
             />
-            <label className="flex items-center gap-2 text-muted">
+            <label className="flex items-center gap-2 text-muted-foreground">
               <input
                 type="checkbox"
                 checked={!viewId && Boolean(filters.duplicates)}
@@ -217,7 +216,7 @@ function Leads() {
                     </span>
                   )}
                 </td>
-                <td className="text-muted">
+                <td className="text-muted-foreground">
                   <div>{l.email ?? '—'}</div>
                   <div className="text-xs">{l.phone}</div>
                 </td>
@@ -226,7 +225,7 @@ function Leads() {
                 </td>
                 <td>{humanize(l.vertical)}</td>
                 <td>{name(l.ownerId)}</td>
-                <td className="text-muted">{l.source}</td>
+                <td className="text-muted-foreground">{l.source}</td>
                 <td>
                   <div className="flex flex-wrap gap-1">
                     {l.tags.map((t) => (
@@ -234,7 +233,7 @@ function Leads() {
                     ))}
                   </div>
                 </td>
-                <td className="whitespace-nowrap text-muted">{fmtDate(l.createdAt)}</td>
+                <td className="whitespace-nowrap text-muted-foreground">{fmtDate(l.createdAt)}</td>
               </tr>
             ))}
           </Table>
@@ -247,8 +246,8 @@ function Leads() {
           submitLabel="Create lead"
           onSubmit={async (payload) => {
             const lead = await endpoints.leads.create(payload);
-            void qc.invalidateQueries({ queryKey: ['leads'] });
-            void qc.invalidateQueries({ queryKey: ['tags'] });
+            invalidate(['leads']);
+            invalidate(['tags']);
             setCreating(false);
             router.push(`/leads/${lead.id}`);
           }}
@@ -260,7 +259,7 @@ function Leads() {
         filters={filters}
         onClose={() => setSavingView(false)}
         onSaved={(view) => {
-          void qc.invalidateQueries({ queryKey: ['views'] });
+          invalidate(['views']);
           setViewId(view.id);
           setSavingView(false);
         }}

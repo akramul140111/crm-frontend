@@ -22,7 +22,7 @@ export function Tabs<T extends string>({
           onClick={() => onChange(t.value)}
           className={cx(
             '-mb-px border-b-2 px-3 py-2 font-medium',
-            value === t.value ? 'border-brand text-text' : 'border-transparent text-muted hover:text-text',
+            value === t.value ? 'border-brand text-text' : 'border-transparent text-muted-foreground hover:text-text',
           )}
         >
           {t.label}

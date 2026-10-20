@@ -11,7 +11,7 @@ export function RequirePermission({ anyOf, children }: { anyOf: string[]; childr
     return (
       <div className="rounded-lg border border-border bg-surface p-8 text-center">
         <h1 className="text-lg font-semibold">No access</h1>
-        <p className="mt-1 text-muted">
+        <p className="mt-1 text-muted-foreground">
           Your role does not include access to this page. Ask a tenant owner if you need it.
         </p>
       </div>

@@ -10,4 +10,3 @@ export { PageHeader } from './page-header';
 export { StatusBadge } from './status-badge';
 export { Tabs } from './tabs';
 export { Table } from './table';
-export { ThemeToggle } from './theme-toggle';

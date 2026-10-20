@@ -40,7 +40,7 @@ export function AcceptInvitationForm() {
     <form onSubmit={onSubmit} className="flex flex-col gap-4">
       <div>
         <h1 className="text-base font-semibold">Join your team</h1>
-        <p className="mt-1 text-muted">Set up your account to accept the invitation.</p>
+        <p className="mt-1 text-muted-foreground">Set up your account to accept the invitation.</p>
       </div>
       <ErrorBox error={error ? new Error(errorMessage(error)) : null} />
       <div className="grid grid-cols-2 gap-3">

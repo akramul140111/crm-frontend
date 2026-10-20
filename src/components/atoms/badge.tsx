@@ -2,7 +2,7 @@ import type { ReactNode } from 'react';
 import { cx } from '@/lib/cx';
 
 const TONES = {
-  neutral: 'bg-surface-2 text-muted',
+  neutral: 'bg-surface-2 text-muted-foreground',
   brand: 'bg-brand/12 text-brand',
   success: 'bg-success/12 text-success',
   warning: 'bg-warning/15 text-warning',

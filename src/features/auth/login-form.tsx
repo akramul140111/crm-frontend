@@ -48,7 +48,7 @@ export function LoginForm() {
       <Button type="submit" variant="primary" loading={busy}>
         Sign in
       </Button>
-      <Link href="/forgot-password" className="text-center text-muted hover:text-text">
+      <Link href="/forgot-password" className="text-center text-muted-foreground hover:text-text">
         Forgot your password?
       </Link>
     </form>

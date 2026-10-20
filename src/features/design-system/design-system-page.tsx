@@ -14,18 +14,18 @@ export function DesignSystemPage() {
 
       <section aria-labelledby="principles" className="grid gap-4 lg:grid-cols-3">
         <Card title="Accessibility baseline">
-          <p id="principles" className="text-muted">
+          <p id="principles" className="text-muted-foreground">
             WCAG 2.2 AA, keyboard access, visible focus, semantic controls, and non-colour status cues.
           </p>
         </Card>
         <Card title="Theme safety">
-          <p className="text-muted">
+          <p className="text-muted-foreground">
             Tenant branding is constrained to an accessible primary colour, logo, name, and favicon. Arbitrary
             CSS is not allowed.
           </p>
         </Card>
         <Card title="Release evidence">
-          <p className="text-muted">
+          <p className="text-muted-foreground">
             Automated axe and Playwright checks are required; manual screen-reader and compliance review
             remain explicit.
           </p>
@@ -61,19 +61,19 @@ export function DesignSystemPage() {
             <Card key={record.name} title={record.name} actions={<ReviewStatus state={record.state} />}>
               <dl className="grid gap-2 text-sm">
                 <div>
-                  <dt className="text-muted">Version</dt>
+                  <dt className="text-muted-foreground">Version</dt>
                   <dd>{record.version}</dd>
                 </div>
                 <div>
-                  <dt className="text-muted">Owner</dt>
+                  <dt className="text-muted-foreground">Owner</dt>
                   <dd>{record.owner}</dd>
                 </div>
                 <div>
-                  <dt className="text-muted">Accessibility</dt>
+                  <dt className="text-muted-foreground">Accessibility</dt>
                   <dd>{record.accessibility}</dd>
                 </div>
                 <div>
-                  <dt className="text-muted">Evidence</dt>
+                  <dt className="text-muted-foreground">Evidence</dt>
                   <dd>
                     <ul className="mt-1 list-disc pl-5">
                       {record.evidence.map((item) => (

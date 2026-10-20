@@ -24,18 +24,18 @@ export function AuthFrame({ children }: { children: ReactNode }) {
           )}
           <div>
             <div className="text-lg font-semibold">{appName}</div>
-            {data && data.name !== appName && <div className="text-muted">{data.name}</div>}
+            {data && data.name !== appName && <div className="text-muted-foreground">{data.name}</div>}
           </div>
         </div>
         {unknownHost ? (
-          <div className="rounded-lg border border-border bg-surface p-6 text-center text-muted">
+          <div className="rounded-lg border border-border bg-surface p-6 text-center text-muted-foreground">
             This address is not linked to any CliqCRM workspace. Check the URL you were given.
           </div>
         ) : (
           <div className="rounded-lg border border-border bg-surface p-6 shadow-sm">{children}</div>
         )}
         {data?.branding.supportEmail && (
-          <p className="mt-4 text-center text-xs text-muted">
+          <p className="mt-4 text-center text-xs text-muted-foreground">
             Need help?{' '}
             <a className="underline" href={`mailto:${data.branding.supportEmail}`}>
               {data.branding.supportEmail}

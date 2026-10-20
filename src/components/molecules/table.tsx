@@ -6,7 +6,7 @@ export function Table({ head, children }: { head: ReactNode[]; children: ReactNo
     <div className="overflow-x-auto">
       <table className="w-full border-collapse text-left">
         <thead>
-          <tr className="border-b border-border text-xs uppercase tracking-wide text-muted">
+          <tr className="border-b border-border text-xs uppercase tracking-wide text-muted-foreground">
             {head.map((h, i) => (
               <th key={i} className="px-3 py-2 font-medium whitespace-nowrap">
                 {h}

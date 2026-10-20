@@ -1,16 +1,16 @@
 'use client';
 
-import { useInfiniteQuery, useQuery, type QueryKey } from '@tanstack/react-query';
-import { useMemo } from 'react';
+import { useMemo, useState } from 'react';
 import type { QueryValue } from './api';
 import { endpoints } from './endpoints';
 import { fullName } from './format';
+import { setQueryData, useQuery, type QueryKey } from './query';
 import type { Page } from '@/types';
 
 const PLATFORM_ADMIN = 'platform:admin';
 
 export function useMe() {
-  return useQuery({ queryKey: ['me'], queryFn: endpoints.auth.me, staleTime: 60_000 });
+  return useQuery(['me'], endpoints.auth.me, { staleTime: 60_000 });
 }
 
 /** Permission check against the signed-in user. Platform admins pass every check. */
@@ -28,16 +28,11 @@ export function usePermissions() {
 }
 
 export function useBranding() {
-  return useQuery({
-    queryKey: ['branding'],
-    queryFn: endpoints.branding.get,
-    staleTime: 5 * 60_000,
-    retry: false,
-  });
+  return useQuery(['branding'], endpoints.branding.get, { staleTime: 5 * 60_000, retry: false });
 }
 
 export function useCurrentTenant() {
-  return useQuery({ queryKey: ['tenant', 'current'], queryFn: endpoints.tenants.current });
+  return useQuery(['tenant', 'current'], endpoints.tenants.current);
 }
 
 /** Cursor-paginated list with "Load more". */
@@ -47,15 +42,36 @@ export function usePagedList<T>(
   query: Record<string, QueryValue> = {},
   enabled = true,
 ) {
-  const result = useInfiniteQuery({
-    queryKey: [...key, query],
-    queryFn: ({ pageParam }) => fetchPage({ limit: 25, ...query, cursor: pageParam ?? undefined }),
-    initialPageParam: null as string | null,
-    getNextPageParam: (last) => last.nextCursor,
-    enabled,
-  });
-  const items = useMemo(() => result.data?.pages.flatMap((p) => p.items) ?? [], [result.data]);
-  return { ...result, items };
+  const pagesKey = [...key, query];
+  const result = useQuery(pagesKey, () => fetchPage({ limit: 25, ...query }).then((p) => [p]), { enabled });
+  const [isFetchingNextPage, setFetchingNextPage] = useState(false);
+  const [nextPageError, setNextPageError] = useState<unknown>(null);
+  const pages = result.data;
+  const cursor = pages?.at(-1)?.nextCursor ?? null;
+
+  const fetchNextPage = async () => {
+    if (!pages || !cursor || isFetchingNextPage) return;
+    setFetchingNextPage(true);
+    setNextPageError(null);
+    try {
+      const next = await fetchPage({ limit: 25, ...query, cursor });
+      setQueryData(pagesKey, [...pages, next]);
+    } catch (err) {
+      setNextPageError(err);
+    } finally {
+      setFetchingNextPage(false);
+    }
+  };
+
+  const items = useMemo(() => pages?.flatMap((p) => p.items) ?? [], [pages]);
+  return {
+    ...result,
+    error: result.error ?? nextPageError,
+    items,
+    hasNextPage: cursor !== null,
+    isFetchingNextPage,
+    fetchNextPage,
+  };
 }
 
 /**
@@ -65,9 +81,7 @@ export function usePagedList<T>(
 export function useUserDirectory() {
   const { can } = usePermissions();
   const enabled = can('users:read');
-  const { data } = useQuery({
-    queryKey: ['users', 'directory'],
-    queryFn: () => endpoints.users.list({ limit: 100 }),
+  const { data } = useQuery(['users', 'directory'], () => endpoints.users.list({ limit: 100 }), {
     enabled,
     staleTime: 5 * 60_000,
   });

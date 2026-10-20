@@ -42,7 +42,7 @@ export function Modal({
               type="button"
               aria-label="Close"
               onClick={onClose}
-              className="rounded p-1 text-muted hover:bg-surface-2"
+              className="rounded p-1 text-muted-foreground hover:bg-surface-2"
             >
               ✕
             </button>

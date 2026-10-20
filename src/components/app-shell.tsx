@@ -8,7 +8,7 @@ import { fullName } from '@/lib/format';
 import { useBranding, usePermissions } from '@/lib/hooks';
 import { Spinner } from '@/components/atoms';
 import { cx } from '@/lib/cx';
-import { ThemeToggle } from './molecules';
+import { ModeToggle } from './mode-toggle';
 
 interface NavItem {
   href: string;
@@ -57,7 +57,7 @@ export function AppShell({ children }: { children: ReactNode }) {
         if (!visible.length) return null;
         return (
           <div key={section}>
-            <div className="px-2 pb-1.5 text-xs font-medium uppercase tracking-wide text-muted">
+            <div className="px-2 pb-1.5 text-xs font-medium uppercase tracking-wide text-muted-foreground">
               {section}
             </div>
             <ul className="flex flex-col gap-0.5">
@@ -109,25 +109,25 @@ export function AppShell({ children }: { children: ReactNode }) {
         {nav}
         <div className="border-t border-border p-3">
           <div className="mb-2">
-            <ThemeToggle />
+            <ModeToggle />
           </div>
           {me ? (
             <div className="flex items-center justify-between gap-2">
               <div className="min-w-0">
                 <div className="truncate font-medium">{fullName(me)}</div>
-                <div className="truncate text-xs text-muted">{me.email}</div>
+                <div className="truncate text-xs text-muted-foreground">{me.email}</div>
               </div>
               <button
                 type="button"
                 onClick={signOut}
                 disabled={signingOut}
-                className="rounded-md px-2 py-1 text-xs text-muted hover:bg-surface-2 hover:text-text"
+                className="rounded-md px-2 py-1 text-xs text-muted-foreground hover:bg-surface-2 hover:text-text"
               >
                 {signingOut ? <Spinner className="size-3" /> : 'Sign out'}
               </button>
             </div>
           ) : (
-            <Spinner className="text-muted" />
+            <Spinner className="text-muted-foreground" />
           )}
         </div>
       </aside>

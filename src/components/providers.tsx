@@ -1,30 +1,15 @@
 'use client';
 
-import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
-import { useEffect, useState, type ReactNode } from 'react';
-import { ApiError } from '@/lib/api';
+import { useEffect, type ReactNode } from 'react';
 import { useBranding } from '@/lib/hooks';
 import { accessibleBrand, brandContrast } from '@/lib/theme';
 
 export function Providers({ children }: { children: ReactNode }) {
-  const [client] = useState(
-    () =>
-      new QueryClient({
-        defaultOptions: {
-          queries: {
-            staleTime: 15_000,
-            refetchOnWindowFocus: false,
-            // Don't retry client errors (4xx): they won't fix themselves.
-            retry: (count, err) => !(err instanceof ApiError && err.status < 500) && count < 2,
-          },
-        },
-      }),
-  );
   return (
-    <QueryClientProvider client={client}>
+    <>
       <BrandTheme />
       {children}
-    </QueryClientProvider>
+    </>
   );
 }
 

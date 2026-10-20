@@ -30,7 +30,7 @@ export function ForgotPasswordForm() {
     return (
       <div className="flex flex-col gap-4 text-center">
         <h1 className="text-base font-semibold">Check your email</h1>
-        <p className="text-muted">
+        <p className="text-muted-foreground">
           If an account exists for that address, we have sent a link to reset the password.
         </p>
         <Link href="/login" className="text-brand">
@@ -50,7 +50,7 @@ export function ForgotPasswordForm() {
       <Button type="submit" variant="primary" loading={busy}>
         Send reset link
       </Button>
-      <Link href="/login" className="text-center text-muted hover:text-text">
+      <Link href="/login" className="text-center text-muted-foreground hover:text-text">
         Back to sign in
       </Link>
     </form>

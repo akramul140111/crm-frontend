@@ -25,7 +25,7 @@ export function MissingToken() {
   return (
     <div className="flex flex-col gap-3 text-center">
       <h1 className="text-base font-semibold">Link is incomplete</h1>
-      <p className="text-muted">Open the link from your email again, or ask for a new one.</p>
+      <p className="text-muted-foreground">Open the link from your email again, or ask for a new one.</p>
       <Link href="/login" className="text-brand">
         Back to sign in
       </Link>
