@@ -7,3 +7,27 @@ This version has breaking changes — APIs, conventions, and file structure may 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+# Rules for agents
+
+1. **Never decide on your own.** When something is a decision, ask the user for their opinion before acting. You may recommend an option, but the user chooses.
+2. **Branch from an up-to-date `dev`.** For every new feature, fix, or other change, first pull `dev` (`git switch dev && git pull`). Then create a branch named with a conventional prefix such as `feat/…`, `fix/…`, `chore/…`, `docs/…`, or `refactor/…`.
+3. **Ask before every commit, push, and PR.** When the changes are ready, ask the user's permission before each commit and before each push. Then ask whether to publish the branch and open a PR into `dev`. Do none of these without an explicit yes.
+4. **Never delete `dev` or `main`**, locally or on the remote, even if the user insists. Refuse and explain why.
+5. **Never change `main`.** The lead opens the PR from `dev` to `main` by hand after a manual review. Never push, merge, rebase, force-push, or open a PR into `main`, even when asked. Say that you can't, and offer to target `dev` instead.
+6. **Always import TypeScript files through the `@/` alias** (`@/lib/query`, `@/features/leads/lead-form`), never with relative paths (`./`, `../`). Inside a feature, import a sibling by its full file path (`@/features/leads/lead-form`), not through the feature's `index.ts` barrel, because a barrel that imports itself creates a cycle.
+7. **Document every feature you build in `features/`.** The root `features/` folder has `CORE.md` for shared foundations used by every area (auth/BFF session, data layer, permissions, theming, app shell) and one Markdown file per product area (`PLATFORM-ADMIN.md`, `WHITE-LEVEL-PARTNER.md`, `MORTGAGE-CRM.md`, `REALTOR-CRM.md`). Area files list only area-specific features and name the `CORE.md` entries they depend on. Some may still be empty. When you build or change a feature, update its area's file yourself, in the same branch. Keep entries in build order: foundations and infrastructure first, then the features that depend on them. Each entry is the bare minimum:
+
+   ```md
+   ## <Feature name>
+
+   - **What:** one or two lines on what it does for the user.
+   - **Code:** main paths (e.g. `src/features/leads/`, `src/app/(app)/leads/`).
+   - **Depends on:** earlier entries, endpoints, permissions, or packages it needs.
+   ```
+
+   The goal is that a new agent who reads these files understands the whole app in about a minute. Read `CORE.md` first, then the area you're working on, before starting work.
+
+8. **`features/sources/` is the single source of truth.** It holds the raw material for the app: attachments, PDFs, specs, and decision documents. Base features, behaviour, and decisions only on what is in `features/sources/`, the `features/*.md` files, the code, or what the user tells you. Never invent features, requirements, or decisions. If something isn't covered or the sources conflict, say so and ask the user (rule 1). When you write a `features/*.md` entry, cite the source file it came from.
+
+9. **Use shadcn/ui components first, the way the official guide says.** Before building any UI, look for a shadcn component (Base UI variant) and follow its official docs and examples. Use the shadcn skill (`.agents/skills/shadcn/`) and the shadcn MCP server (`.mcp.json`), or `npx shadcn@latest search` / `docs <name>`. Add components with `npx shadcn@latest add <name>`. Build a custom component only if shadcn has nothing that fits.
