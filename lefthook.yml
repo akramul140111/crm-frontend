@@ -11,6 +11,10 @@ pre-commit:
       glob: '*.{ts,tsx,css,json,yml,yaml}'
       run: npx prettier --write --ignore-unknown {staged_files}
       stage_fixed: true
+    vitest:
+      # Only the tests that import the staged files; `npm run build` runs the full suite.
+      glob: '*.{ts,tsx}'
+      run: npx vitest related --run --passWithNoTests {staged_files}
 
 pre-push:
   parallel: true
