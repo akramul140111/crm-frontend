@@ -1,0 +1,9 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+@import './tokens.css';
+@import './themes.css';
+@import './bases.css' layer(base);
+@import './utilities.css';
+
+@custom-variant dark (&:is(.dark *));
