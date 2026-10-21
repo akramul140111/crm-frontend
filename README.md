@@ -1,6 +1,6 @@
 # crm-frontend-service
 
-Web frontend for CliqCRM. Next.js 16 (App Router), TypeScript, Tailwind CSS 4 and TanStack Query.
+Web frontend for CliqCRM. Next.js 16 (App Router), TypeScript, Tailwind CSS 4 and shadcn/ui (Base UI).
 
 ## How it talks to the services
 
@@ -103,7 +103,9 @@ src/
     atoms/                  smallest UI pieces: button, input, select, textarea, badge, spinner
     molecules/              composed UI: field, card, modal, table, tabs, page header, status badge, ...
     app-shell.tsx           sidebar, top bar, sign out
-    providers.tsx           React Query client and tenant branding
+    ui/                     shadcn/ui components (generated; add with `npx shadcn@latest add`)
+    providers.tsx           tenant branding
+    theme-provider.tsx      next-themes (dark mode)
     require-permission.tsx  "No access" guard for pages
   features/                 one folder per product area, each with an index.ts barrel
     auth/                   sign-in, password and invitation forms, auth frame
@@ -112,6 +114,7 @@ src/
   lib/
     endpoints.ts            every API endpoint, in one place
     api.ts                  browser client for /api (problem+json errors)
+    query.ts                small data cache: useQuery, useMutation, invalidate
     hooks.ts                current user, permissions, branding, paged lists
     format.ts, theme.ts, cx.ts
     server/                 gateway client and session cookies (server only)
@@ -123,9 +126,9 @@ src/
 - **Route files stay thin.** `app/**/page.tsx` sets metadata and renders a component from `@/features/<area>`.
 - **New product area** → `src/features/<area>/` with an `index.ts` that exports its public components.
 - **Inside a feature, import siblings relatively** (`./lead-form`), not through `@/features/<area>`: a barrel importing itself creates a cycle.
-- **Shared UI** goes in `components/atoms` (single element) or `components/molecules` (composed). Import from the barrel: `@/components/atoms`, `@/components/molecules`.
+- **Shared UI** comes from shadcn/ui (`@/components/ui/*`). `components/atoms` and `components/molecules` are the older app components: don't add new ones that duplicate a shadcn component. See [AGENTS.md](AGENTS.md).
 - **Types** go in `src/types/<domain>.ts` and are imported from `@/types`.
-- **Server state** lives in TanStack Query, not a client store.
+- **Server state** goes through `useQuery` / `useMutation` / `invalidate` in [src/lib/query.ts](src/lib/query.ts), not a client store.
 
 ## API endpoints
 
@@ -133,9 +136,9 @@ All endpoints are listed in [src/lib/endpoints.ts](src/lib/endpoints.ts). Compon
 
 - `endpoints` — typed calls from the browser through the BFF, grouped by area:
   ```ts
-  const lead = await endpoints.leads.create(payload); // Promise<Lead>
-  useQuery({ queryKey: ['tags'], queryFn: endpoints.tags.list });
-  usePagedList(['leads'], endpoints.leads.list, filters);
+  const lead = await endpoints.leads.create(payload) // Promise<Lead>
+  useQuery(['tags'], endpoints.tags.list)
+  usePagedList(['leads'], endpoints.leads.list, filters)
   ```
 - `gatewayPaths` — identity paths the BFF calls on the gateway itself (login, logout, refresh, accept invitation).
 
