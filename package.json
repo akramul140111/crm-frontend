@@ -3,7 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "predev": "npx tsx scripts/themes-generator.ts",
     "dev": "next dev",
+    "prebuild": "npx tsx scripts/themes-generator.ts",
     "build": "next build",
     "start": "next start",
     "start:standalone": "node .next/standalone/server.js",
