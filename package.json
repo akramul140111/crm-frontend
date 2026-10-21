@@ -3,9 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "predev": "npx tsx scripts/themes-generator.ts",
+    "themes": "npx tsx scripts/themes-generator.ts",
+    "predev": "npm run themes",
     "dev": "next dev",
-    "prebuild": "npx tsx scripts/themes-generator.ts",
+    "prebuild": "npm run themes && npm run lint && npm run format:check",
     "build": "next build",
     "start": "next start",
     "start:standalone": "node .next/standalone/server.js",
