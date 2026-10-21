@@ -1,0 +1,331 @@
+[
+  {
+    "id": "automation_001",
+    "tenantId": null,
+    "pipelineId": null,
+    "stageId": null,
+    "name": "Stuck file alert: untouched 2+ days -> notify manager",
+    "triggerType": "NO_ACTIVITY",
+    "triggerConfig": {
+      "idleDays": 2
+    },
+    "actions": [
+      {
+        "type": "NOTIFY_USER",
+        "target": "MANAGER"
+      },
+      {
+        "type": "ESCALATE"
+      }
+    ],
+    "requiresHitlForAiContent": false,
+    "isActive": true,
+    "version": 1,
+    "createdByUserId": "user_001",
+    "createdAt": "2026-01-20T15:00:00Z"
+  },
+  {
+    "id": "automation_002",
+    "tenantId": "tenant_001",
+    "pipelineId": "pipeline_005",
+    "stageId": "stage_036",
+    "name": "Processing stage: doc tasks + borrower SMS + realtor update",
+    "triggerType": "STAGE_CHANGE",
+    "triggerConfig": {},
+    "actions": [
+      {
+        "type": "CREATE_TASK",
+        "taskTypeId": "tasktype_document_collection"
+      },
+      {
+        "type": "SEND_SMS",
+        "templateKey": "BORROWER_MILESTONE"
+      },
+      {
+        "type": "NOTIFY_REALTOR"
+      }
+    ],
+    "requiresHitlForAiContent": true,
+    "isActive": true,
+    "version": 2,
+    "createdByUserId": "user_010",
+    "createdAt": "2026-01-29T15:00:00Z"
+  },
+  {
+    "id": "automation_003",
+    "tenantId": "tenant_001",
+    "pipelineId": "pipeline_005",
+    "stageId": "stage_039",
+    "name": "Clear to Close: notify borrower and partner",
+    "triggerType": "MILESTONE",
+    "triggerConfig": {
+      "milestone": "UNDERWRITING_CLEAR_TO_CLOSE"
+    },
+    "actions": [
+      {
+        "type": "SEND_EMAIL",
+        "templateKey": "CTC"
+      },
+      {
+        "type": "NOTIFY_REALTOR"
+      }
+    ],
+    "requiresHitlForAiContent": false,
+    "isActive": true,
+    "version": 3,
+    "createdByUserId": "user_010",
+    "createdAt": "2026-02-07T15:00:00Z"
+  },
+  {
+    "id": "automation_004",
+    "tenantId": "tenant_001",
+    "pipelineId": null,
+    "stageId": null,
+    "name": "Speed-to-lead: call-now task within 5 minutes",
+    "triggerType": "LEAD_CREATED",
+    "triggerConfig": {
+      "sourceCategories": ["API_INTAKE", "PAID_ADS"]
+    },
+    "actions": [
+      {
+        "type": "ASSIGN",
+        "routing": "SPEED_TO_LEAD"
+      },
+      {
+        "type": "CREATE_TASK",
+        "taskTypeId": "tasktype_follow_up_call",
+        "dueInMinutes": 5
+      }
+    ],
+    "requiresHitlForAiContent": false,
+    "isActive": true,
+    "version": 1,
+    "createdByUserId": "user_010",
+    "createdAt": "2026-02-16T15:00:00Z"
+  },
+  {
+    "id": "automation_005",
+    "tenantId": "tenant_001",
+    "pipelineId": null,
+    "stageId": null,
+    "name": "SLA: overdue task > 24h escalates to Branch Manager",
+    "triggerType": "SLA_TIMER",
+    "triggerConfig": {
+      "overdueHours": 24
+    },
+    "actions": [
+      {
+        "type": "ESCALATE",
+        "toRoleId": "role_branch_manager"
+      }
+    ],
+    "requiresHitlForAiContent": false,
+    "isActive": true,
+    "version": 2,
+    "createdByUserId": "user_010",
+    "createdAt": "2026-02-25T15:00:00Z"
+  },
+  {
+    "id": "automation_006",
+    "tenantId": "tenant_001",
+    "pipelineId": null,
+    "stageId": null,
+    "name": "Condition created -> task with owner & due date",
+    "triggerType": "CONDITION_CREATED",
+    "triggerConfig": {},
+    "actions": [
+      {
+        "type": "CREATE_TASK",
+        "taskTypeId": "tasktype_processing"
+      },
+      {
+        "type": "SEND_EMAIL",
+        "templateKey": "BORROWER_CONDITION_REQUEST"
+      }
+    ],
+    "requiresHitlForAiContent": true,
+    "isActive": true,
+    "version": 3,
+    "createdByUserId": "user_010",
+    "createdAt": "2026-03-06T15:00:00Z"
+  },
+  {
+    "id": "automation_007",
+    "tenantId": "tenant_002",
+    "pipelineId": "pipeline_014",
+    "stageId": "stage_114",
+    "name": "Under contract: deadline checklist + reminders",
+    "triggerType": "STAGE_CHANGE",
+    "triggerConfig": {},
+    "actions": [
+      {
+        "type": "CREATE_TASK",
+        "taskTypeId": "tasktype_offer"
+      },
+      {
+        "type": "CREATE_DEADLINES",
+        "milestones": ["INSPECTION_CONTINGENCY", "APPRAISAL", "FINANCING_CONTINGENCY", "CLOSING"]
+      }
+    ],
+    "requiresHitlForAiContent": false,
+    "isActive": true,
+    "version": 1,
+    "createdByUserId": "user_020",
+    "createdAt": "2026-03-15T15:00:00Z"
+  },
+  {
+    "id": "automation_008",
+    "tenantId": "tenant_002",
+    "pipelineId": null,
+    "stageId": null,
+    "name": "Contingency deadline alert 3 days before",
+    "triggerType": "DEADLINE",
+    "triggerConfig": {
+      "daysBefore": 3
+    },
+    "actions": [
+      {
+        "type": "NOTIFY_USER",
+        "target": "AGENT"
+      },
+      {
+        "type": "SEND_SMS",
+        "templateKey": "CLIENT_DEADLINE"
+      }
+    ],
+    "requiresHitlForAiContent": true,
+    "isActive": true,
+    "version": 2,
+    "createdByUserId": "user_020",
+    "createdAt": "2026-03-24T15:00:00Z"
+  },
+  {
+    "id": "automation_009",
+    "tenantId": "tenant_002",
+    "pipelineId": null,
+    "stageId": null,
+    "name": "Failed showing -> reschedule + reminder until under contract",
+    "triggerType": "APPOINTMENT_NO_SHOW",
+    "triggerConfig": {},
+    "actions": [
+      {
+        "type": "CREATE_TASK",
+        "taskTypeId": "tasktype_showing"
+      },
+      {
+        "type": "SEND_SMS",
+        "templateKey": "RESCHEDULE"
+      }
+    ],
+    "requiresHitlForAiContent": true,
+    "isActive": true,
+    "version": 3,
+    "createdByUserId": "user_020",
+    "createdAt": "2026-04-02T15:00:00Z"
+  },
+  {
+    "id": "automation_010",
+    "tenantId": "tenant_003",
+    "pipelineId": null,
+    "stageId": null,
+    "name": "Document uploaded -> AI OCR classify + checklist update",
+    "triggerType": "DOCUMENT_UPLOADED",
+    "triggerConfig": {},
+    "actions": [
+      {
+        "type": "AI_CLASSIFY_DOCUMENT"
+      },
+      {
+        "type": "UPDATE_CHECKLIST"
+      }
+    ],
+    "requiresHitlForAiContent": false,
+    "isActive": true,
+    "version": 1,
+    "createdByUserId": "user_030",
+    "createdAt": "2026-04-11T15:00:00Z"
+  },
+  {
+    "id": "automation_011",
+    "tenantId": "tenant_003",
+    "pipelineId": null,
+    "stageId": null,
+    "name": "AUS findings entered -> list conditions",
+    "triggerType": "AUS_FINDINGS_ENTERED",
+    "triggerConfig": {},
+    "actions": [
+      {
+        "type": "CREATE_CONDITIONS"
+      },
+      {
+        "type": "CREATE_TASK",
+        "taskTypeId": "tasktype_underwriting"
+      }
+    ],
+    "requiresHitlForAiContent": false,
+    "isActive": true,
+    "version": 2,
+    "createdByUserId": "user_030",
+    "createdAt": "2026-04-20T15:00:00Z"
+  },
+  {
+    "id": "automation_012",
+    "tenantId": "tenant_004",
+    "pipelineId": "pipeline_012",
+    "stageId": "stage_100",
+    "name": "Buyer under contract -> notify LO collaborator",
+    "triggerType": "STAGE_CHANGE",
+    "triggerConfig": {},
+    "actions": [
+      {
+        "type": "NOTIFY_USER",
+        "target": "COLLABORATORS"
+      }
+    ],
+    "requiresHitlForAiContent": false,
+    "isActive": true,
+    "version": 3,
+    "createdByUserId": "user_040",
+    "createdAt": "2026-04-29T15:00:00Z"
+  },
+  {
+    "id": "automation_013",
+    "tenantId": "tenant_002",
+    "pipelineId": "pipeline_014",
+    "stageId": "stage_116",
+    "name": "Post-close nurture drip enrollment",
+    "triggerType": "STAGE_CHANGE",
+    "triggerConfig": {},
+    "actions": [
+      {
+        "type": "ENROLL_SEQUENCE",
+        "sequenceKey": "PAST_CLIENT"
+      }
+    ],
+    "requiresHitlForAiContent": true,
+    "isActive": true,
+    "version": 1,
+    "createdByUserId": "user_020",
+    "createdAt": "2026-05-08T15:00:00Z"
+  },
+  {
+    "id": "automation_014",
+    "tenantId": "tenant_006",
+    "pipelineId": null,
+    "stageId": null,
+    "name": "New lead welcome email",
+    "triggerType": "LEAD_CREATED",
+    "triggerConfig": {},
+    "actions": [
+      {
+        "type": "SEND_EMAIL",
+        "templateKey": "WELCOME"
+      }
+    ],
+    "requiresHitlForAiContent": true,
+    "isActive": false,
+    "version": 2,
+    "createdByUserId": "user_060",
+    "createdAt": "2026-05-17T15:00:00Z"
+  }
+]

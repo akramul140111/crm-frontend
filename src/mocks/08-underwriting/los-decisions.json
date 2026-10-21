@@ -1,0 +1,57 @@
+[
+  {
+    "id": "los_decision_001",
+    "loanId": "loan_009",
+    "tenantId": "tenant_003",
+    "losSystem": "ENCOMPASS",
+    "losLoanNumber": "LOS-MOCK-70108",
+    "decision": "SUSPEND",
+    "enteredByUserId": "user_034",
+    "decidedAt": "2026-10-08T20:00:00Z",
+    "notes": null
+  },
+  {
+    "id": "los_decision_002",
+    "loanId": "loan_010",
+    "tenantId": "tenant_003",
+    "losSystem": "ENCOMPASS",
+    "losLoanNumber": "LOS-MOCK-70109",
+    "decision": "DENY",
+    "enteredByUserId": "user_033",
+    "decidedAt": "2026-09-25T20:00:00Z",
+    "notes": "Adverse action notice generated in LOS (mock)"
+  },
+  {
+    "id": "los_decision_003",
+    "loanId": "loan_011",
+    "tenantId": "tenant_003",
+    "losSystem": "ENCOMPASS",
+    "losLoanNumber": "LOS-MOCK-70110",
+    "decision": "APPROVE",
+    "enteredByUserId": "user_034",
+    "decidedAt": "2026-06-26T20:00:00Z",
+    "notes": null
+  },
+  {
+    "id": "los_decision_004",
+    "loanId": "loan_005",
+    "tenantId": "tenant_001",
+    "losSystem": "ARIVE",
+    "losLoanNumber": "LOS-MOCK-70104",
+    "decision": "APPROVE",
+    "enteredByUserId": "user_014",
+    "decidedAt": "2026-08-05T20:00:00Z",
+    "notes": null
+  },
+  {
+    "id": "los_decision_005",
+    "loanId": "loan_003",
+    "tenantId": "tenant_001",
+    "losSystem": "ARIVE",
+    "losLoanNumber": "LOS-MOCK-70102",
+    "decision": "APPROVE",
+    "enteredByUserId": "user_014",
+    "decidedAt": "2026-10-16T20:00:00Z",
+    "notes": null
+  }
+]

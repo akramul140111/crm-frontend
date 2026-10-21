@@ -1,0 +1,44 @@
+[
+  {
+    "id": "reseller_001",
+    "name": "Summit Lending Tech Partners",
+    "legalName": "Summit Lending Tech Partners LLC (Mock)",
+    "status": "ACTIVE",
+    "platformRevenueSharePercent": 20,
+    "billingEmail": "billing@reseller001.example.com",
+    "supportEmail": "support@reseller001.example.com",
+    "maxSubTenants": 25,
+    "provisionedByUserId": "user_001",
+    "createdAt": "2025-11-03T14:00:00Z",
+    "suspendedAt": null,
+    "suspensionReason": null
+  },
+  {
+    "id": "reseller_002",
+    "name": "HarborView CRM Solutions",
+    "legalName": "HarborView CRM Solutions LLC (Mock)",
+    "status": "ACTIVE",
+    "platformRevenueSharePercent": 25,
+    "billingEmail": "billing@reseller002.example.com",
+    "supportEmail": "support@reseller002.example.com",
+    "maxSubTenants": 10,
+    "provisionedByUserId": "user_001",
+    "createdAt": "2026-01-14T14:00:00Z",
+    "suspendedAt": null,
+    "suspensionReason": null
+  },
+  {
+    "id": "reseller_003",
+    "name": "Prairie Digital Realty Systems",
+    "legalName": "Prairie Digital Realty Systems LLC (Mock)",
+    "status": "SUSPENDED",
+    "platformRevenueSharePercent": 20,
+    "billingEmail": "billing@reseller003.example.com",
+    "supportEmail": "support@reseller003.example.com",
+    "maxSubTenants": 10,
+    "provisionedByUserId": "user_001",
+    "createdAt": "2026-02-20T14:00:00Z",
+    "suspendedAt": "2026-09-02T12:00:00Z",
+    "suspensionReason": "Unpaid platform application fees for 60+ days (mock scenario)"
+  }
+]

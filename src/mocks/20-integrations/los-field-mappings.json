@@ -1,0 +1,90 @@
+[
+  {
+    "id": "los_mapping_001",
+    "configurationId": "integration_config_003",
+    "tenantId": "tenant_001",
+    "crmField": "mortgageLoan.loanAmount",
+    "losField": "Loan.BaseLoanAmount",
+    "conflictResolution": "LOS_WINS",
+    "lastConflictAt": null,
+    "openConflicts": 0,
+    "updatedByUserId": "user_014"
+  },
+  {
+    "id": "los_mapping_002",
+    "configurationId": "integration_config_003",
+    "tenantId": "tenant_001",
+    "crmField": "mortgageLoan.status",
+    "losField": "Loan.Milestone",
+    "conflictResolution": "MANUAL_REVIEW",
+    "lastConflictAt": "2026-10-16T15:00:00Z",
+    "openConflicts": 1,
+    "updatedByUserId": "user_014"
+  },
+  {
+    "id": "los_mapping_003",
+    "configurationId": "integration_config_003",
+    "tenantId": "tenant_001",
+    "crmField": "borrower.monthlyIncome",
+    "losField": "Borrower.TotalMonthlyIncome",
+    "conflictResolution": "CRM_WINS",
+    "lastConflictAt": null,
+    "openConflicts": 0,
+    "updatedByUserId": "user_014"
+  },
+  {
+    "id": "los_mapping_004",
+    "configurationId": "integration_config_003",
+    "tenantId": "tenant_001",
+    "crmField": "contact.email",
+    "losField": "Borrower.Email",
+    "conflictResolution": "CRM_WINS",
+    "lastConflictAt": null,
+    "openConflicts": 0,
+    "updatedByUserId": "user_014"
+  },
+  {
+    "id": "los_mapping_005",
+    "configurationId": "integration_config_015",
+    "tenantId": "tenant_003",
+    "crmField": "mortgageLoan.losLoanNumber",
+    "losField": "Loan.LoanNumber",
+    "conflictResolution": "LOS_WINS",
+    "lastConflictAt": null,
+    "openConflicts": 0,
+    "updatedByUserId": "user_032"
+  },
+  {
+    "id": "los_mapping_006",
+    "configurationId": "integration_config_015",
+    "tenantId": "tenant_003",
+    "crmField": "underwritingReview.decision",
+    "losField": "Loan.UWDecision",
+    "conflictResolution": "LOS_WINS",
+    "lastConflictAt": "2026-10-08T15:00:00Z",
+    "openConflicts": 0,
+    "updatedByUserId": "user_032"
+  },
+  {
+    "id": "los_mapping_007",
+    "configurationId": "integration_config_015",
+    "tenantId": "tenant_003",
+    "crmField": "mortgageLoan.interestRatePercent",
+    "losField": "Loan.NoteRate",
+    "conflictResolution": "LOS_WINS",
+    "lastConflictAt": null,
+    "openConflicts": 0,
+    "updatedByUserId": "user_032"
+  },
+  {
+    "id": "los_mapping_008",
+    "configurationId": "integration_config_015",
+    "tenantId": "tenant_003",
+    "crmField": "mortgageLoan.expectedClosingDate",
+    "losField": "Loan.EstClosingDate",
+    "conflictResolution": "MANUAL_REVIEW",
+    "lastConflictAt": "2026-10-12T15:00:00Z",
+    "openConflicts": 1,
+    "updatedByUserId": "user_032"
+  }
+]

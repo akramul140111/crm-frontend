@@ -1,0 +1,452 @@
+[
+  {
+    "id": "property_001",
+    "tenantId": "tenant_002",
+    "address": {
+      "street": "1842 Larkspur Lane",
+      "city": "Aurora",
+      "state": "CO",
+      "zip": "80013",
+      "country": "US"
+    },
+    "propertyType": "SINGLE_FAMILY",
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "livingAreaSqft": 2450,
+    "lotSizeSqft": 5200,
+    "yearBuilt": 1998,
+    "hoaMonthly": 45,
+    "taxesAnnual": 3900,
+    "estimatedValue": 489000,
+    "mlsNumber": "MOCK-MLS-24000",
+    "ownerSellerId": "seller_001",
+    "source": "AGENT_ENTERED",
+    "photos": [
+      "https://cdn.example.com/mock/properties/property_001/1.jpg",
+      "https://cdn.example.com/mock/properties/property_001/2.jpg",
+      "https://cdn.example.com/mock/properties/property_001/3.jpg"
+    ],
+    "description": "4-bed, 3-bath single family in Aurora (fictional listing for mock data).",
+    "createdAt": "2026-09-05T15:00:00Z"
+  },
+  {
+    "id": "property_002",
+    "tenantId": "tenant_002",
+    "address": {
+      "street": "77 Juniper Ridge Court",
+      "city": "Centennial",
+      "state": "CO",
+      "zip": "80112",
+      "country": "US"
+    },
+    "propertyType": "SINGLE_FAMILY",
+    "bedrooms": 5,
+    "bathrooms": 4,
+    "livingAreaSqft": 3200,
+    "lotSizeSqft": 5630,
+    "yearBuilt": 2006,
+    "hoaMonthly": 85,
+    "taxesAnnual": 5200,
+    "estimatedValue": 625000,
+    "mlsNumber": "MOCK-MLS-24007",
+    "ownerSellerId": "seller_002",
+    "source": "AGENT_ENTERED",
+    "photos": [
+      "https://cdn.example.com/mock/properties/property_002/1.jpg",
+      "https://cdn.example.com/mock/properties/property_002/2.jpg",
+      "https://cdn.example.com/mock/properties/property_002/3.jpg"
+    ],
+    "description": "5-bed, 4-bath single family in Centennial (fictional listing for mock data).",
+    "createdAt": "2026-09-19T15:00:00Z"
+  },
+  {
+    "id": "property_003",
+    "tenantId": "tenant_002",
+    "address": {
+      "street": "410 Meadowlark Drive",
+      "city": "Littleton",
+      "state": "CO",
+      "zip": "80120",
+      "country": "US"
+    },
+    "propertyType": "TOWNHOUSE",
+    "bedrooms": 3,
+    "bathrooms": 2.5,
+    "livingAreaSqft": 1750,
+    "lotSizeSqft": 6060,
+    "yearBuilt": 2001,
+    "hoaMonthly": 260,
+    "taxesAnnual": 2700,
+    "estimatedValue": 399000,
+    "mlsNumber": "MOCK-MLS-24014",
+    "ownerSellerId": "seller_003",
+    "source": "AGENT_ENTERED",
+    "photos": [
+      "https://cdn.example.com/mock/properties/property_003/1.jpg",
+      "https://cdn.example.com/mock/properties/property_003/2.jpg",
+      "https://cdn.example.com/mock/properties/property_003/3.jpg"
+    ],
+    "description": "3-bed, 2.5-bath townhouse in Littleton (fictional listing for mock data).",
+    "createdAt": "2026-04-08T15:00:00Z"
+  },
+  {
+    "id": "property_004",
+    "tenantId": "tenant_002",
+    "address": {
+      "street": "2930 Willow Bend Way",
+      "city": "Parker",
+      "state": "CO",
+      "zip": "80134",
+      "country": "US"
+    },
+    "propertyType": "SINGLE_FAMILY",
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "livingAreaSqft": 2800,
+    "lotSizeSqft": 6490,
+    "yearBuilt": 2015,
+    "hoaMonthly": 70,
+    "taxesAnnual": 4600,
+    "estimatedValue": 545000,
+    "mlsNumber": "MOCK-MLS-24021",
+    "ownerSellerId": "seller_004",
+    "source": "AGENT_ENTERED",
+    "photos": [
+      "https://cdn.example.com/mock/properties/property_004/1.jpg",
+      "https://cdn.example.com/mock/properties/property_004/2.jpg",
+      "https://cdn.example.com/mock/properties/property_004/3.jpg"
+    ],
+    "description": "4-bed, 3-bath single family in Parker (fictional listing for mock data).",
+    "createdAt": "2026-10-19T15:00:00Z"
+  },
+  {
+    "id": "property_005",
+    "tenantId": "tenant_002",
+    "address": {
+      "street": "615 Copper Canyon Road",
+      "city": "Englewood",
+      "state": "CO",
+      "zip": "80110",
+      "country": "US"
+    },
+    "propertyType": "SINGLE_FAMILY",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "livingAreaSqft": 1900,
+    "lotSizeSqft": 6920,
+    "yearBuilt": 1985,
+    "hoaMonthly": 0,
+    "taxesAnnual": 3100,
+    "estimatedValue": 435000,
+    "mlsNumber": "MOCK-MLS-24028",
+    "ownerSellerId": null,
+    "source": "IDX_FEED",
+    "photos": [
+      "https://cdn.example.com/mock/properties/property_005/1.jpg",
+      "https://cdn.example.com/mock/properties/property_005/2.jpg",
+      "https://cdn.example.com/mock/properties/property_005/3.jpg"
+    ],
+    "description": "3-bed, 2-bath single family in Englewood (fictional listing for mock data).",
+    "createdAt": "2026-09-08T15:00:00Z"
+  },
+  {
+    "id": "property_006",
+    "tenantId": "tenant_002",
+    "address": {
+      "street": "58 Aspen Hollow Lane",
+      "city": "Arvada",
+      "state": "CO",
+      "zip": "80003",
+      "country": "US"
+    },
+    "propertyType": "SINGLE_FAMILY",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "livingAreaSqft": 1650,
+    "lotSizeSqft": 7350,
+    "yearBuilt": 1979,
+    "hoaMonthly": 0,
+    "taxesAnnual": 2600,
+    "estimatedValue": 379000,
+    "mlsNumber": "MOCK-MLS-24035",
+    "ownerSellerId": null,
+    "source": "IDX_FEED",
+    "photos": [
+      "https://cdn.example.com/mock/properties/property_006/1.jpg",
+      "https://cdn.example.com/mock/properties/property_006/2.jpg",
+      "https://cdn.example.com/mock/properties/property_006/3.jpg"
+    ],
+    "description": "3-bed, 2-bath single family in Arvada (fictional listing for mock data).",
+    "createdAt": "2026-06-24T15:00:00Z"
+  },
+  {
+    "id": "property_007",
+    "tenantId": "tenant_002",
+    "address": {
+      "street": "1209 Prairie Star Circle",
+      "city": "Thornton",
+      "state": "CO",
+      "zip": "80241",
+      "country": "US"
+    },
+    "propertyType": "SINGLE_FAMILY",
+    "bedrooms": 4,
+    "bathrooms": 2.5,
+    "livingAreaSqft": 2300,
+    "lotSizeSqft": 7780,
+    "yearBuilt": 2004,
+    "hoaMonthly": 40,
+    "taxesAnnual": 3500,
+    "estimatedValue": 459000,
+    "mlsNumber": "MOCK-MLS-24042",
+    "ownerSellerId": null,
+    "source": "IDX_FEED",
+    "photos": [
+      "https://cdn.example.com/mock/properties/property_007/1.jpg",
+      "https://cdn.example.com/mock/properties/property_007/2.jpg",
+      "https://cdn.example.com/mock/properties/property_007/3.jpg"
+    ],
+    "description": "4-bed, 2.5-bath single family in Thornton (fictional listing for mock data).",
+    "createdAt": "2026-08-13T15:00:00Z"
+  },
+  {
+    "id": "property_008",
+    "tenantId": "tenant_002",
+    "address": {
+      "street": "3301 Blue Spruce Avenue",
+      "city": "Lakewood",
+      "state": "CO",
+      "zip": "80226",
+      "country": "US"
+    },
+    "propertyType": "SINGLE_FAMILY",
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "livingAreaSqft": 2600,
+    "lotSizeSqft": 8210,
+    "yearBuilt": 2010,
+    "hoaMonthly": 0,
+    "taxesAnnual": 4100,
+    "estimatedValue": 515000,
+    "mlsNumber": "MOCK-MLS-24049",
+    "ownerSellerId": null,
+    "source": "IDX_FEED",
+    "photos": [
+      "https://cdn.example.com/mock/properties/property_008/1.jpg",
+      "https://cdn.example.com/mock/properties/property_008/2.jpg",
+      "https://cdn.example.com/mock/properties/property_008/3.jpg"
+    ],
+    "description": "4-bed, 3-bath single family in Lakewood (fictional listing for mock data).",
+    "createdAt": "2026-10-01T15:00:00Z"
+  },
+  {
+    "id": "property_009",
+    "tenantId": "tenant_002",
+    "address": {
+      "street": "88 Silver Sage Trail",
+      "city": "Westminster",
+      "state": "CO",
+      "zip": "80031",
+      "country": "US"
+    },
+    "propertyType": "SINGLE_FAMILY",
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "livingAreaSqft": 2500,
+    "lotSizeSqft": 8640,
+    "yearBuilt": 2008,
+    "hoaMonthly": 55,
+    "taxesAnnual": 4000,
+    "estimatedValue": 519000,
+    "mlsNumber": "MOCK-MLS-24056",
+    "ownerSellerId": null,
+    "source": "IDX_FEED",
+    "photos": [
+      "https://cdn.example.com/mock/properties/property_009/1.jpg",
+      "https://cdn.example.com/mock/properties/property_009/2.jpg",
+      "https://cdn.example.com/mock/properties/property_009/3.jpg"
+    ],
+    "description": "4-bed, 3-bath single family in Westminster (fictional listing for mock data).",
+    "createdAt": "2026-03-21T15:00:00Z"
+  },
+  {
+    "id": "property_010",
+    "tenantId": "tenant_002",
+    "address": {
+      "street": "742 Cottonwood Street Unit 3",
+      "city": "Aurora",
+      "state": "CO",
+      "zip": "80012",
+      "country": "US"
+    },
+    "propertyType": "CONDO",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "livingAreaSqft": 1150,
+    "lotSizeSqft": null,
+    "yearBuilt": 2012,
+    "hoaMonthly": 310,
+    "taxesAnnual": 1900,
+    "estimatedValue": 349000,
+    "mlsNumber": "MOCK-MLS-24063",
+    "ownerSellerId": null,
+    "source": "IDX_FEED",
+    "photos": [
+      "https://cdn.example.com/mock/properties/property_010/1.jpg",
+      "https://cdn.example.com/mock/properties/property_010/2.jpg",
+      "https://cdn.example.com/mock/properties/property_010/3.jpg"
+    ],
+    "description": "2-bed, 2-bath condo in Aurora (fictional listing for mock data).",
+    "createdAt": "2026-09-22T15:00:00Z"
+  },
+  {
+    "id": "property_011",
+    "tenantId": "tenant_004",
+    "address": {
+      "street": "1500 Harbor Lights Drive",
+      "city": "Evanston",
+      "state": "IL",
+      "zip": "60201",
+      "country": "US"
+    },
+    "propertyType": "SINGLE_FAMILY",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "livingAreaSqft": 1800,
+    "lotSizeSqft": 9500,
+    "yearBuilt": 1962,
+    "hoaMonthly": 0,
+    "taxesAnnual": 7800,
+    "estimatedValue": 389000,
+    "mlsNumber": "MOCK-MLS-24070",
+    "ownerSellerId": "seller_005",
+    "source": "AGENT_ENTERED",
+    "photos": [
+      "https://cdn.example.com/mock/properties/property_011/1.jpg",
+      "https://cdn.example.com/mock/properties/property_011/2.jpg",
+      "https://cdn.example.com/mock/properties/property_011/3.jpg"
+    ],
+    "description": "3-bed, 2-bath single family in Evanston (fictional listing for mock data).",
+    "createdAt": "2026-09-13T15:00:00Z"
+  },
+  {
+    "id": "property_012",
+    "tenantId": "tenant_004",
+    "address": {
+      "street": "934 Maple Grove Avenue",
+      "city": "Skokie",
+      "state": "IL",
+      "zip": "60076",
+      "country": "US"
+    },
+    "propertyType": "SINGLE_FAMILY",
+    "bedrooms": 4,
+    "bathrooms": 2.5,
+    "livingAreaSqft": 2200,
+    "lotSizeSqft": 9930,
+    "yearBuilt": 1995,
+    "hoaMonthly": 0,
+    "taxesAnnual": 8200,
+    "estimatedValue": 425000,
+    "mlsNumber": "MOCK-MLS-24077",
+    "ownerSellerId": null,
+    "source": "IDX_FEED",
+    "photos": [
+      "https://cdn.example.com/mock/properties/property_012/1.jpg",
+      "https://cdn.example.com/mock/properties/property_012/2.jpg",
+      "https://cdn.example.com/mock/properties/property_012/3.jpg"
+    ],
+    "description": "4-bed, 2.5-bath single family in Skokie (fictional listing for mock data).",
+    "createdAt": "2026-09-03T15:00:00Z"
+  },
+  {
+    "id": "property_013",
+    "tenantId": "tenant_004",
+    "address": {
+      "street": "27 Lakeview Terrace Unit 5",
+      "city": "Wilmette",
+      "state": "IL",
+      "zip": "60091",
+      "country": "US"
+    },
+    "propertyType": "CONDO",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "livingAreaSqft": 1300,
+    "lotSizeSqft": null,
+    "yearBuilt": 2003,
+    "hoaMonthly": 420,
+    "taxesAnnual": 4500,
+    "estimatedValue": 285000,
+    "mlsNumber": "MOCK-MLS-24084",
+    "ownerSellerId": null,
+    "source": "IDX_FEED",
+    "photos": [
+      "https://cdn.example.com/mock/properties/property_013/1.jpg",
+      "https://cdn.example.com/mock/properties/property_013/2.jpg",
+      "https://cdn.example.com/mock/properties/property_013/3.jpg"
+    ],
+    "description": "2-bed, 2-bath condo in Wilmette (fictional listing for mock data).",
+    "createdAt": "2026-09-21T15:00:00Z"
+  },
+  {
+    "id": "property_014",
+    "tenantId": "tenant_005",
+    "address": {
+      "street": "4410 Cedar Crest Lane",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78745",
+      "country": "US"
+    },
+    "propertyType": "SINGLE_FAMILY",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "livingAreaSqft": 1600,
+    "lotSizeSqft": 10790,
+    "yearBuilt": 1999,
+    "hoaMonthly": 25,
+    "taxesAnnual": 6900,
+    "estimatedValue": 349000,
+    "mlsNumber": "MOCK-MLS-24091",
+    "ownerSellerId": "seller_006",
+    "source": "AGENT_ENTERED",
+    "photos": [
+      "https://cdn.example.com/mock/properties/property_014/1.jpg",
+      "https://cdn.example.com/mock/properties/property_014/2.jpg",
+      "https://cdn.example.com/mock/properties/property_014/3.jpg"
+    ],
+    "description": "3-bed, 2-bath single family in Austin (fictional listing for mock data).",
+    "createdAt": "2026-09-26T15:00:00Z"
+  },
+  {
+    "id": "property_015",
+    "tenantId": "tenant_005",
+    "address": {
+      "street": "981 Bluebonnet Path",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78748",
+      "country": "US"
+    },
+    "propertyType": "SINGLE_FAMILY",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "livingAreaSqft": 1700,
+    "lotSizeSqft": 11220,
+    "yearBuilt": 2007,
+    "hoaMonthly": 0,
+    "taxesAnnual": 7200,
+    "estimatedValue": 365000,
+    "mlsNumber": "MOCK-MLS-24098",
+    "ownerSellerId": null,
+    "source": "IDX_FEED",
+    "photos": [
+      "https://cdn.example.com/mock/properties/property_015/1.jpg",
+      "https://cdn.example.com/mock/properties/property_015/2.jpg",
+      "https://cdn.example.com/mock/properties/property_015/3.jpg"
+    ],
+    "description": "3-bed, 2-bath single family in Austin (fictional listing for mock data).",
+    "createdAt": "2026-09-24T15:00:00Z"
+  }
+]

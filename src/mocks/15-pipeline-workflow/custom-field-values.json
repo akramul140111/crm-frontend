@@ -1,0 +1,128 @@
+[
+  {
+    "id": "custom_value_001",
+    "definitionId": "custom_field_001",
+    "tenantId": "tenant_001",
+    "entityType": "LEAD",
+    "entityId": "lead_001",
+    "value": "30",
+    "updatedAt": "2026-10-15T15:00:00Z"
+  },
+  {
+    "id": "custom_value_002",
+    "definitionId": "custom_field_001",
+    "tenantId": "tenant_001",
+    "entityType": "LEAD",
+    "entityId": "lead_008",
+    "value": "30",
+    "updatedAt": "2026-10-15T15:00:00Z"
+  },
+  {
+    "id": "custom_value_003",
+    "definitionId": "custom_field_001",
+    "tenantId": "tenant_001",
+    "entityType": "LEAD",
+    "entityId": "lead_009",
+    "value": "15",
+    "updatedAt": "2026-10-15T15:00:00Z"
+  },
+  {
+    "id": "custom_value_004",
+    "definitionId": "custom_field_002",
+    "tenantId": "tenant_001",
+    "entityType": "MORTGAGE_LOAN",
+    "entityId": "loan_002",
+    "value": "2026-11-05",
+    "updatedAt": "2026-10-15T15:00:00Z"
+  },
+  {
+    "id": "custom_value_005",
+    "definitionId": "custom_field_002",
+    "tenantId": "tenant_001",
+    "entityType": "MORTGAGE_LOAN",
+    "entityId": "loan_003",
+    "value": "2026-10-31",
+    "updatedAt": "2026-10-15T15:00:00Z"
+  },
+  {
+    "id": "custom_value_006",
+    "definitionId": "custom_field_003",
+    "tenantId": "tenant_001",
+    "entityType": "LEAD",
+    "entityId": "lead_013",
+    "value": false,
+    "updatedAt": "2026-10-15T15:00:00Z"
+  },
+  {
+    "id": "custom_value_007",
+    "definitionId": "custom_field_004",
+    "tenantId": "tenant_002",
+    "entityType": "BUYER",
+    "entityId": "buyer_002",
+    "value": "Home office, 2-car garage",
+    "updatedAt": "2026-10-15T15:00:00Z"
+  },
+  {
+    "id": "custom_value_008",
+    "definitionId": "custom_field_004",
+    "tenantId": "tenant_002",
+    "entityType": "BUYER",
+    "entityId": "buyer_005",
+    "value": "Main-floor bedroom",
+    "updatedAt": "2026-10-15T15:00:00Z"
+  },
+  {
+    "id": "custom_value_009",
+    "definitionId": "custom_field_005",
+    "tenantId": "tenant_002",
+    "entityType": "SELLER",
+    "entityId": "seller_001",
+    "value": "Call 2 hours ahead; dog on premises",
+    "updatedAt": "2026-10-15T15:00:00Z"
+  },
+  {
+    "id": "custom_value_010",
+    "definitionId": "custom_field_005",
+    "tenantId": "tenant_002",
+    "entityType": "SELLER",
+    "entityId": "seller_002",
+    "value": "Lockbox on side door",
+    "updatedAt": "2026-10-15T15:00:00Z"
+  },
+  {
+    "id": "custom_value_011",
+    "definitionId": "custom_field_006",
+    "tenantId": "tenant_003",
+    "entityType": "MORTGAGE_LOAN",
+    "entityId": "loan_008",
+    "value": "MOCK-INV-77812",
+    "updatedAt": "2026-10-15T15:00:00Z"
+  },
+  {
+    "id": "custom_value_012",
+    "definitionId": "custom_field_007",
+    "tenantId": "tenant_002",
+    "entityType": "LEAD",
+    "entityId": "lead_044",
+    "value": "2026-11-15",
+    "updatedAt": "2026-10-15T15:00:00Z"
+  },
+  {
+    "id": "custom_value_013",
+    "definitionId": "custom_field_008",
+    "tenantId": "tenant_004",
+    "entityType": "LEAD",
+    "entityId": "lead_021",
+    "value": true,
+    "updatedAt": "2026-10-15T15:00:00Z"
+  },
+  {
+    "id": "custom_value_014",
+    "definitionId": "custom_field_008",
+    "tenantId": "tenant_004",
+    "entityType": "LEAD",
+    "entityId": "lead_022",
+    "value": true,
+    "updatedAt": "2026-10-15T15:00:00Z"
+  }
+]

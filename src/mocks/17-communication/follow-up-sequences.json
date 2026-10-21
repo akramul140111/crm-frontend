@@ -1,0 +1,57 @@
+[
+  {
+    "id": "sequence_001",
+    "tenantId": "tenant_001",
+    "name": "New mortgage lead - 7 day multi-touch",
+    "stepCount": 5,
+    "isActive": true,
+    "exitOnReply": true,
+    "respectsCallWindow": true,
+    "createdByUserId": "user_010",
+    "createdAt": "2026-02-10T15:00:00Z"
+  },
+  {
+    "id": "sequence_002",
+    "tenantId": "tenant_002",
+    "name": "Buyer nurture - 14 day",
+    "stepCount": 4,
+    "isActive": true,
+    "exitOnReply": true,
+    "respectsCallWindow": true,
+    "createdByUserId": "user_020",
+    "createdAt": "2026-02-21T15:00:00Z"
+  },
+  {
+    "id": "sequence_003",
+    "tenantId": "tenant_001",
+    "name": "Post-close long-term follow-up",
+    "stepCount": 3,
+    "isActive": true,
+    "exitOnReply": true,
+    "respectsCallWindow": true,
+    "createdByUserId": "user_010",
+    "createdAt": "2026-03-04T15:00:00Z"
+  },
+  {
+    "id": "sequence_004",
+    "tenantId": "tenant_002",
+    "name": "Past client nurture",
+    "stepCount": 3,
+    "isActive": true,
+    "exitOnReply": true,
+    "respectsCallWindow": true,
+    "createdByUserId": "user_020",
+    "createdAt": "2026-03-15T15:00:00Z"
+  },
+  {
+    "id": "sequence_005",
+    "tenantId": "tenant_003",
+    "name": "Condition reminders",
+    "stepCount": 3,
+    "isActive": true,
+    "exitOnReply": true,
+    "respectsCallWindow": true,
+    "createdByUserId": "user_030",
+    "createdAt": "2026-03-26T15:00:00Z"
+  }
+]

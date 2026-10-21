@@ -1,0 +1,524 @@
+[
+  {
+    "id": "lead_collab_001",
+    "leadId": "lead_001",
+    "userId": "user_012",
+    "role": "PRIMARY",
+    "tenantId": "tenant_001",
+    "addedByUserId": "user_012",
+    "addedAt": "2026-09-02T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_002",
+    "leadId": "lead_001",
+    "userId": "user_015",
+    "role": "COLLABORATOR",
+    "tenantId": "tenant_001",
+    "addedByUserId": "user_012",
+    "addedAt": "2026-09-02T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_003",
+    "leadId": "lead_001",
+    "userId": "user_014",
+    "role": "COLLABORATOR",
+    "tenantId": "tenant_001",
+    "addedByUserId": "user_012",
+    "addedAt": "2026-09-02T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_004",
+    "leadId": "lead_002",
+    "userId": "user_012",
+    "role": "PRIMARY",
+    "tenantId": "tenant_001",
+    "addedByUserId": "user_012",
+    "addedAt": "2026-08-20T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_005",
+    "leadId": "lead_002",
+    "userId": "user_014",
+    "role": "COLLABORATOR",
+    "tenantId": "tenant_001",
+    "addedByUserId": "user_012",
+    "addedAt": "2026-08-20T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_006",
+    "leadId": "lead_003",
+    "userId": "user_013",
+    "role": "PRIMARY",
+    "tenantId": "tenant_001",
+    "addedByUserId": "user_013",
+    "addedAt": "2026-08-04T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_007",
+    "leadId": "lead_003",
+    "userId": "user_014",
+    "role": "COLLABORATOR",
+    "tenantId": "tenant_001",
+    "addedByUserId": "user_013",
+    "addedAt": "2026-08-04T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_008",
+    "leadId": "lead_004",
+    "userId": "user_013",
+    "role": "PRIMARY",
+    "tenantId": "tenant_001",
+    "addedByUserId": "user_013",
+    "addedAt": "2026-10-09T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_009",
+    "leadId": "lead_005",
+    "userId": "user_012",
+    "role": "PRIMARY",
+    "tenantId": "tenant_001",
+    "addedByUserId": "user_012",
+    "addedAt": "2026-06-12T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_010",
+    "leadId": "lead_005",
+    "userId": "user_014",
+    "role": "COLLABORATOR",
+    "tenantId": "tenant_001",
+    "addedByUserId": "user_012",
+    "addedAt": "2026-06-12T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_011",
+    "leadId": "lead_006",
+    "userId": "user_013",
+    "role": "PRIMARY",
+    "tenantId": "tenant_001",
+    "addedByUserId": "user_013",
+    "addedAt": "2026-06-10T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_012",
+    "leadId": "lead_007",
+    "userId": "user_012",
+    "role": "PRIMARY",
+    "tenantId": "tenant_001",
+    "addedByUserId": "user_012",
+    "addedAt": "2026-09-26T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_013",
+    "leadId": "lead_008",
+    "userId": "user_013",
+    "role": "PRIMARY",
+    "tenantId": "tenant_001",
+    "addedByUserId": "user_013",
+    "addedAt": "2026-10-19T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_014",
+    "leadId": "lead_009",
+    "userId": "user_012",
+    "role": "PRIMARY",
+    "tenantId": "tenant_001",
+    "addedByUserId": "user_012",
+    "addedAt": "2026-10-10T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_015",
+    "leadId": "lead_010",
+    "userId": "user_012",
+    "role": "PRIMARY",
+    "tenantId": "tenant_001",
+    "addedByUserId": "user_012",
+    "addedAt": "2026-07-15T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_016",
+    "leadId": "lead_011",
+    "userId": "user_013",
+    "role": "PRIMARY",
+    "tenantId": "tenant_001",
+    "addedByUserId": "user_013",
+    "addedAt": "2025-08-12T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_017",
+    "leadId": "lead_012",
+    "userId": "user_013",
+    "role": "PRIMARY",
+    "tenantId": "tenant_001",
+    "addedByUserId": "user_013",
+    "addedAt": "2026-10-19T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_018",
+    "leadId": "lead_013",
+    "userId": "user_012",
+    "role": "PRIMARY",
+    "tenantId": "tenant_001",
+    "addedByUserId": "user_012",
+    "addedAt": "2026-10-18T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_019",
+    "leadId": "lead_014",
+    "userId": "user_013",
+    "role": "PRIMARY",
+    "tenantId": "tenant_001",
+    "addedByUserId": "user_013",
+    "addedAt": "2026-09-20T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_020",
+    "leadId": "lead_015",
+    "userId": "user_012",
+    "role": "PRIMARY",
+    "tenantId": "tenant_001",
+    "addedByUserId": "user_012",
+    "addedAt": "2026-10-15T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_021",
+    "leadId": "lead_016",
+    "userId": "user_031",
+    "role": "PRIMARY",
+    "tenantId": "tenant_003",
+    "addedByUserId": "user_031",
+    "addedAt": "2026-08-27T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_022",
+    "leadId": "lead_016",
+    "userId": "user_032",
+    "role": "COLLABORATOR",
+    "tenantId": "tenant_003",
+    "addedByUserId": "user_031",
+    "addedAt": "2026-08-27T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_023",
+    "leadId": "lead_017",
+    "userId": "user_031",
+    "role": "PRIMARY",
+    "tenantId": "tenant_003",
+    "addedByUserId": "user_031",
+    "addedAt": "2026-08-22T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_024",
+    "leadId": "lead_017",
+    "userId": "user_032",
+    "role": "COLLABORATOR",
+    "tenantId": "tenant_003",
+    "addedByUserId": "user_031",
+    "addedAt": "2026-08-22T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_025",
+    "leadId": "lead_018",
+    "userId": "user_031",
+    "role": "PRIMARY",
+    "tenantId": "tenant_003",
+    "addedByUserId": "user_031",
+    "addedAt": "2026-07-30T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_026",
+    "leadId": "lead_019",
+    "userId": "user_031",
+    "role": "PRIMARY",
+    "tenantId": "tenant_003",
+    "addedByUserId": "user_031",
+    "addedAt": "2026-04-15T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_027",
+    "leadId": "lead_020",
+    "userId": "user_031",
+    "role": "PRIMARY",
+    "tenantId": "tenant_003",
+    "addedByUserId": "user_031",
+    "addedAt": "2026-10-13T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_028",
+    "leadId": "lead_021",
+    "userId": "user_042",
+    "role": "PRIMARY",
+    "tenantId": "tenant_004",
+    "addedByUserId": "user_042",
+    "addedAt": "2026-08-18T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_029",
+    "leadId": "lead_021",
+    "userId": "user_041",
+    "role": "COLLABORATOR",
+    "tenantId": "tenant_004",
+    "addedByUserId": "user_042",
+    "addedAt": "2026-08-18T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_030",
+    "leadId": "lead_022",
+    "userId": "user_042",
+    "role": "PRIMARY",
+    "tenantId": "tenant_004",
+    "addedByUserId": "user_042",
+    "addedAt": "2026-09-30T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_031",
+    "leadId": "lead_023",
+    "userId": "user_042",
+    "role": "PRIMARY",
+    "tenantId": "tenant_004",
+    "addedByUserId": "user_042",
+    "addedAt": "2026-09-01T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_032",
+    "leadId": "lead_024",
+    "userId": "user_022",
+    "role": "PRIMARY",
+    "tenantId": "tenant_002",
+    "addedByUserId": "user_022",
+    "addedAt": "2026-08-11T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_033",
+    "leadId": "lead_024",
+    "userId": "user_023",
+    "role": "COLLABORATOR",
+    "tenantId": "tenant_002",
+    "addedByUserId": "user_022",
+    "addedAt": "2026-08-11T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_034",
+    "leadId": "lead_025",
+    "userId": "user_022",
+    "role": "PRIMARY",
+    "tenantId": "tenant_002",
+    "addedByUserId": "user_022",
+    "addedAt": "2026-08-03T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_035",
+    "leadId": "lead_026",
+    "userId": "user_021",
+    "role": "PRIMARY",
+    "tenantId": "tenant_002",
+    "addedByUserId": "user_021",
+    "addedAt": "2026-08-25T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_036",
+    "leadId": "lead_026",
+    "userId": "user_023",
+    "role": "COLLABORATOR",
+    "tenantId": "tenant_002",
+    "addedByUserId": "user_021",
+    "addedAt": "2026-08-25T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_037",
+    "leadId": "lead_027",
+    "userId": "user_021",
+    "role": "PRIMARY",
+    "tenantId": "tenant_002",
+    "addedByUserId": "user_021",
+    "addedAt": "2026-09-10T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_038",
+    "leadId": "lead_028",
+    "userId": "user_022",
+    "role": "PRIMARY",
+    "tenantId": "tenant_002",
+    "addedByUserId": "user_022",
+    "addedAt": "2026-06-20T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_039",
+    "leadId": "lead_029",
+    "userId": "user_022",
+    "role": "PRIMARY",
+    "tenantId": "tenant_002",
+    "addedByUserId": "user_022",
+    "addedAt": "2026-10-19T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_040",
+    "leadId": "lead_030",
+    "userId": "user_021",
+    "role": "PRIMARY",
+    "tenantId": "tenant_002",
+    "addedByUserId": "user_021",
+    "addedAt": "2026-10-08T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_041",
+    "leadId": "lead_031",
+    "userId": "user_021",
+    "role": "PRIMARY",
+    "tenantId": "tenant_002",
+    "addedByUserId": "user_021",
+    "addedAt": "2026-09-14T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_042",
+    "leadId": "lead_032",
+    "userId": "user_022",
+    "role": "PRIMARY",
+    "tenantId": "tenant_002",
+    "addedByUserId": "user_022",
+    "addedAt": "2025-02-10T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_043",
+    "leadId": "lead_033",
+    "userId": "user_022",
+    "role": "PRIMARY",
+    "tenantId": "tenant_002",
+    "addedByUserId": "user_022",
+    "addedAt": "2026-09-05T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_044",
+    "leadId": "lead_034",
+    "userId": "user_021",
+    "role": "PRIMARY",
+    "tenantId": "tenant_002",
+    "addedByUserId": "user_021",
+    "addedAt": "2026-03-28T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_045",
+    "leadId": "lead_035",
+    "userId": "user_021",
+    "role": "PRIMARY",
+    "tenantId": "tenant_002",
+    "addedByUserId": "user_021",
+    "addedAt": "2026-09-22T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_046",
+    "leadId": "lead_036",
+    "userId": "user_051",
+    "role": "PRIMARY",
+    "tenantId": "tenant_005",
+    "addedByUserId": "user_051",
+    "addedAt": "2026-10-11T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_047",
+    "leadId": "lead_037",
+    "userId": "user_051",
+    "role": "PRIMARY",
+    "tenantId": "tenant_005",
+    "addedByUserId": "user_051",
+    "addedAt": "2026-09-24T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_048",
+    "leadId": "lead_038",
+    "userId": "user_061",
+    "role": "PRIMARY",
+    "tenantId": "tenant_006",
+    "addedByUserId": "user_061",
+    "addedAt": "2026-10-11T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_049",
+    "leadId": "lead_039",
+    "userId": "user_061",
+    "role": "PRIMARY",
+    "tenantId": "tenant_006",
+    "addedByUserId": "user_061",
+    "addedAt": "2026-10-16T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_050",
+    "leadId": "lead_040",
+    "userId": "user_071",
+    "role": "PRIMARY",
+    "tenantId": "tenant_007",
+    "addedByUserId": "user_071",
+    "addedAt": "2026-10-05T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_051",
+    "leadId": "lead_041",
+    "userId": "user_021",
+    "role": "PRIMARY",
+    "tenantId": "tenant_002",
+    "addedByUserId": "user_021",
+    "addedAt": "2026-03-02T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_052",
+    "leadId": "lead_042",
+    "userId": "user_041",
+    "role": "PRIMARY",
+    "tenantId": "tenant_004",
+    "addedByUserId": "user_041",
+    "addedAt": "2026-09-23T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_053",
+    "leadId": "lead_042",
+    "userId": "user_042",
+    "role": "COLLABORATOR",
+    "tenantId": "tenant_004",
+    "addedByUserId": "user_041",
+    "addedAt": "2026-09-23T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_054",
+    "leadId": "lead_042",
+    "userId": "user_043",
+    "role": "COLLABORATOR",
+    "tenantId": "tenant_004",
+    "addedByUserId": "user_041",
+    "addedAt": "2026-09-23T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_055",
+    "leadId": "lead_043",
+    "userId": "user_041",
+    "role": "PRIMARY",
+    "tenantId": "tenant_004",
+    "addedByUserId": "user_041",
+    "addedAt": "2026-10-03T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_056",
+    "leadId": "lead_043",
+    "userId": "user_042",
+    "role": "COLLABORATOR",
+    "tenantId": "tenant_004",
+    "addedByUserId": "user_041",
+    "addedAt": "2026-10-03T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_057",
+    "leadId": "lead_044",
+    "userId": "user_022",
+    "role": "PRIMARY",
+    "tenantId": "tenant_002",
+    "addedByUserId": "user_022",
+    "addedAt": "2026-10-12T13:00:00Z"
+  },
+  {
+    "id": "lead_collab_058",
+    "leadId": "lead_044",
+    "userId": "user_023",
+    "role": "COLLABORATOR",
+    "tenantId": "tenant_002",
+    "addedByUserId": "user_022",
+    "addedAt": "2026-10-12T13:00:00Z"
+  }
+]

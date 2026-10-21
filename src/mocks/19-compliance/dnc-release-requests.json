@@ -1,0 +1,38 @@
+[
+  {
+    "id": "dnc_release_001",
+    "tenantId": "tenant_001",
+    "dncEntryId": "dnc_entry_002",
+    "requestedByUserId": "user_012",
+    "reviewedByUserId": "user_001",
+    "status": "REJECTED",
+    "reason": "Client emailed asking for calls again",
+    "decisionNote": "Requires fresh written consent via consent page - user-level overrides not permitted",
+    "requestedAt": "2026-10-02T15:00:00Z",
+    "reviewedAt": "2026-10-04T15:00:00Z"
+  },
+  {
+    "id": "dnc_release_002",
+    "tenantId": "tenant_002",
+    "dncEntryId": "dnc_entry_001",
+    "requestedByUserId": "user_022",
+    "reviewedByUserId": null,
+    "status": "PENDING",
+    "reason": "Client re-engaged by email",
+    "decisionNote": null,
+    "requestedAt": "2026-10-16T15:00:00Z",
+    "reviewedAt": null
+  },
+  {
+    "id": "dnc_release_003",
+    "tenantId": "tenant_001",
+    "dncEntryId": "dnc_entry_006",
+    "requestedByUserId": "user_010",
+    "reviewedByUserId": "user_002",
+    "status": "APPROVED",
+    "reason": "Number reassigned to a new owner",
+    "decisionNote": "Verified via carrier lookup (mock)",
+    "requestedAt": "2026-04-28T15:00:00Z",
+    "reviewedAt": "2026-04-30T15:00:00Z"
+  }
+]

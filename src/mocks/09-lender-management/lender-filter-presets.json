@@ -1,0 +1,67 @@
+[
+  {
+    "id": "lender_preset_001",
+    "userId": "user_012",
+    "tenantId": "tenant_001",
+    "name": "CO conventional 80% LTV",
+    "filters": {
+      "loanType": "CONVENTIONAL",
+      "state": "CO",
+      "maxLtv": 80,
+      "minCreditScore": 700
+    },
+    "isShared": false,
+    "createdAt": "2026-05-01T15:00:00Z"
+  },
+  {
+    "id": "lender_preset_002",
+    "userId": "user_013",
+    "tenantId": "tenant_001",
+    "name": "FHA first-time buyers",
+    "filters": {
+      "loanType": "FHA",
+      "occupancy": "PRIMARY_RESIDENCE",
+      "minCreditScore": 600
+    },
+    "isShared": false,
+    "createdAt": "2026-05-16T15:00:00Z"
+  },
+  {
+    "id": "lender_preset_003",
+    "userId": "user_014",
+    "tenantId": "tenant_001",
+    "name": "HELOC up to 85% CLTV",
+    "filters": {
+      "loanType": "HELOC",
+      "transactionType": "HELOC",
+      "maxLtv": 85
+    },
+    "isShared": true,
+    "createdAt": "2026-05-31T15:00:00Z"
+  },
+  {
+    "id": "lender_preset_004",
+    "userId": "user_041",
+    "tenantId": "tenant_004",
+    "name": "IL condos",
+    "filters": {
+      "propertyType": "CONDO",
+      "state": "IL"
+    },
+    "isShared": false,
+    "createdAt": "2026-06-15T15:00:00Z"
+  },
+  {
+    "id": "lender_preset_005",
+    "userId": "user_061",
+    "tenantId": "tenant_006",
+    "name": "AZ purchase standard",
+    "filters": {
+      "state": "AZ",
+      "transactionType": "PURCHASE",
+      "loanType": "CONVENTIONAL"
+    },
+    "isShared": false,
+    "createdAt": "2026-06-30T15:00:00Z"
+  }
+]

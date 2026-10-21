@@ -1,0 +1,79 @@
+[
+  {
+    "id": "sender_identity_001",
+    "resellerId": "reseller_001",
+    "tenantId": null,
+    "channel": "EMAIL",
+    "displayName": "Summit CRM",
+    "fromAddress": "no-reply@summitlending.example.com",
+    "callerIdNumber": null,
+    "status": "VERIFIED",
+    "createdAt": "2026-03-15T15:00:00Z"
+  },
+  {
+    "id": "sender_identity_002",
+    "resellerId": "reseller_001",
+    "tenantId": "tenant_002",
+    "channel": "EMAIL",
+    "displayName": "Keystone Realty Partners",
+    "fromAddress": "team@keystonerealty.example.com",
+    "callerIdNumber": null,
+    "status": "VERIFIED",
+    "createdAt": "2026-03-27T15:00:00Z"
+  },
+  {
+    "id": "sender_identity_003",
+    "resellerId": "reseller_001",
+    "tenantId": "tenant_002",
+    "channel": "SMS",
+    "displayName": "KEYSTONE",
+    "fromAddress": null,
+    "callerIdNumber": "+1-303-555-0100",
+    "status": "VERIFIED",
+    "createdAt": "2026-04-08T15:00:00Z"
+  },
+  {
+    "id": "sender_identity_004",
+    "resellerId": "reseller_002",
+    "tenantId": "tenant_005",
+    "channel": "EMAIL",
+    "displayName": "Cedar Grove Realty",
+    "fromAddress": "hello@cedargrove.example.com",
+    "callerIdNumber": null,
+    "status": "PENDING",
+    "createdAt": "2026-04-20T15:00:00Z"
+  },
+  {
+    "id": "sender_identity_005",
+    "resellerId": null,
+    "tenantId": "tenant_001",
+    "channel": "EMAIL",
+    "displayName": "BluePeak Mortgage",
+    "fromAddress": "loans@bluepeak.example.com",
+    "callerIdNumber": null,
+    "status": "VERIFIED",
+    "createdAt": "2026-05-02T15:00:00Z"
+  },
+  {
+    "id": "sender_identity_006",
+    "resellerId": null,
+    "tenantId": "tenant_001",
+    "channel": "SMS",
+    "displayName": "BLUEPEAK",
+    "fromAddress": null,
+    "callerIdNumber": "+1-303-555-0101",
+    "status": "VERIFIED",
+    "createdAt": "2026-05-14T15:00:00Z"
+  },
+  {
+    "id": "sender_identity_007",
+    "resellerId": null,
+    "tenantId": "tenant_003",
+    "channel": "SMS",
+    "displayName": "RIVERBEND",
+    "fromAddress": null,
+    "callerIdNumber": "+1-303-555-0102",
+    "status": "REJECTED",
+    "createdAt": "2026-05-26T15:00:00Z"
+  }
+]

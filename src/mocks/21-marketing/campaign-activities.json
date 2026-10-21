@@ -1,0 +1,695 @@
+[
+  {
+    "id": "campaign_activity_001",
+    "recipientId": "campaign_recipient_037",
+    "campaignId": "campaign_007",
+    "tenantId": "tenant_003",
+    "eventType": "SENT",
+    "url": null,
+    "occurredAt": "2026-08-01T15:12:00Z"
+  },
+  {
+    "id": "campaign_activity_002",
+    "recipientId": "campaign_recipient_038",
+    "campaignId": "campaign_007",
+    "tenantId": "tenant_003",
+    "eventType": "SENT",
+    "url": null,
+    "occurredAt": "2026-08-01T15:15:00Z"
+  },
+  {
+    "id": "campaign_activity_003",
+    "recipientId": "campaign_recipient_039",
+    "campaignId": "campaign_007",
+    "tenantId": "tenant_003",
+    "eventType": "SENT",
+    "url": null,
+    "occurredAt": "2026-08-01T15:18:00Z"
+  },
+  {
+    "id": "campaign_activity_004",
+    "recipientId": "campaign_recipient_040",
+    "campaignId": "campaign_007",
+    "tenantId": "tenant_003",
+    "eventType": "SENT",
+    "url": null,
+    "occurredAt": "2026-08-01T15:21:00Z"
+  },
+  {
+    "id": "campaign_activity_005",
+    "recipientId": "campaign_recipient_041",
+    "campaignId": "campaign_007",
+    "tenantId": "tenant_003",
+    "eventType": "SENT",
+    "url": null,
+    "occurredAt": "2026-08-01T15:24:00Z"
+  },
+  {
+    "id": "campaign_activity_006",
+    "recipientId": "campaign_recipient_037",
+    "campaignId": "campaign_007",
+    "tenantId": "tenant_003",
+    "eventType": "DELIVERED",
+    "url": null,
+    "occurredAt": "2026-08-01T15:49:00Z"
+  },
+  {
+    "id": "campaign_activity_007",
+    "recipientId": "campaign_recipient_038",
+    "campaignId": "campaign_007",
+    "tenantId": "tenant_003",
+    "eventType": "BOUNCE",
+    "url": null,
+    "occurredAt": "2026-08-01T15:52:00Z"
+  },
+  {
+    "id": "campaign_activity_008",
+    "recipientId": "campaign_recipient_039",
+    "campaignId": "campaign_007",
+    "tenantId": "tenant_003",
+    "eventType": "DELIVERED",
+    "url": null,
+    "occurredAt": "2026-08-01T15:55:00Z"
+  },
+  {
+    "id": "campaign_activity_009",
+    "recipientId": "campaign_recipient_040",
+    "campaignId": "campaign_007",
+    "tenantId": "tenant_003",
+    "eventType": "DELIVERED",
+    "url": null,
+    "occurredAt": "2026-08-01T15:58:00Z"
+  },
+  {
+    "id": "campaign_activity_010",
+    "recipientId": "campaign_recipient_041",
+    "campaignId": "campaign_007",
+    "tenantId": "tenant_003",
+    "eventType": "DELIVERED",
+    "url": null,
+    "occurredAt": "2026-08-01T16:01:00Z"
+  },
+  {
+    "id": "campaign_activity_011",
+    "recipientId": "campaign_recipient_037",
+    "campaignId": "campaign_007",
+    "tenantId": "tenant_003",
+    "eventType": "OPEN",
+    "url": null,
+    "occurredAt": "2026-08-01T16:26:00Z"
+  },
+  {
+    "id": "campaign_activity_012",
+    "recipientId": "campaign_recipient_039",
+    "campaignId": "campaign_007",
+    "tenantId": "tenant_003",
+    "eventType": "OPEN",
+    "url": null,
+    "occurredAt": "2026-08-01T16:32:00Z"
+  },
+  {
+    "id": "campaign_activity_013",
+    "recipientId": "campaign_recipient_040",
+    "campaignId": "campaign_007",
+    "tenantId": "tenant_003",
+    "eventType": "OPEN",
+    "url": null,
+    "occurredAt": "2026-08-01T16:35:00Z"
+  },
+  {
+    "id": "campaign_activity_014",
+    "recipientId": "campaign_recipient_039",
+    "campaignId": "campaign_007",
+    "tenantId": "tenant_003",
+    "eventType": "UNSUBSCRIBE",
+    "url": null,
+    "occurredAt": "2026-08-01T17:09:00Z"
+  },
+  {
+    "id": "campaign_activity_015",
+    "recipientId": "campaign_recipient_040",
+    "campaignId": "campaign_007",
+    "tenantId": "tenant_003",
+    "eventType": "CLICK",
+    "url": "https://www.example.com/mock/listing",
+    "occurredAt": "2026-08-01T17:12:00Z"
+  },
+  {
+    "id": "campaign_activity_016",
+    "recipientId": "campaign_recipient_028",
+    "campaignId": "campaign_006",
+    "tenantId": "tenant_001",
+    "eventType": "SENT",
+    "url": null,
+    "occurredAt": "2026-09-15T15:00:00Z"
+  },
+  {
+    "id": "campaign_activity_017",
+    "recipientId": "campaign_recipient_031",
+    "campaignId": "campaign_006",
+    "tenantId": "tenant_001",
+    "eventType": "SENT",
+    "url": null,
+    "occurredAt": "2026-09-15T15:09:00Z"
+  },
+  {
+    "id": "campaign_activity_018",
+    "recipientId": "campaign_recipient_032",
+    "campaignId": "campaign_006",
+    "tenantId": "tenant_001",
+    "eventType": "SENT",
+    "url": null,
+    "occurredAt": "2026-09-15T15:12:00Z"
+  },
+  {
+    "id": "campaign_activity_019",
+    "recipientId": "campaign_recipient_028",
+    "campaignId": "campaign_006",
+    "tenantId": "tenant_001",
+    "eventType": "DELIVERED",
+    "url": null,
+    "occurredAt": "2026-09-15T15:37:00Z"
+  },
+  {
+    "id": "campaign_activity_020",
+    "recipientId": "campaign_recipient_031",
+    "campaignId": "campaign_006",
+    "tenantId": "tenant_001",
+    "eventType": "DELIVERED",
+    "url": null,
+    "occurredAt": "2026-09-15T15:46:00Z"
+  },
+  {
+    "id": "campaign_activity_021",
+    "recipientId": "campaign_recipient_032",
+    "campaignId": "campaign_006",
+    "tenantId": "tenant_001",
+    "eventType": "DELIVERED",
+    "url": null,
+    "occurredAt": "2026-09-15T15:49:00Z"
+  },
+  {
+    "id": "campaign_activity_022",
+    "recipientId": "campaign_recipient_028",
+    "campaignId": "campaign_006",
+    "tenantId": "tenant_001",
+    "eventType": "OPEN",
+    "url": null,
+    "occurredAt": "2026-09-15T16:14:00Z"
+  },
+  {
+    "id": "campaign_activity_023",
+    "recipientId": "campaign_recipient_032",
+    "campaignId": "campaign_006",
+    "tenantId": "tenant_001",
+    "eventType": "OPEN",
+    "url": null,
+    "occurredAt": "2026-09-15T16:26:00Z"
+  },
+  {
+    "id": "campaign_activity_024",
+    "recipientId": "campaign_recipient_028",
+    "campaignId": "campaign_006",
+    "tenantId": "tenant_001",
+    "eventType": "CLICK",
+    "url": "https://www.example.com/mock/listing",
+    "occurredAt": "2026-09-15T16:51:00Z"
+  },
+  {
+    "id": "campaign_activity_025",
+    "recipientId": "campaign_recipient_003",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "SENT",
+    "url": null,
+    "occurredAt": "2026-10-01T15:00:00Z"
+  },
+  {
+    "id": "campaign_activity_026",
+    "recipientId": "campaign_recipient_004",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "SENT",
+    "url": null,
+    "occurredAt": "2026-10-01T15:03:00Z"
+  },
+  {
+    "id": "campaign_activity_027",
+    "recipientId": "campaign_recipient_005",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "SENT",
+    "url": null,
+    "occurredAt": "2026-10-01T15:06:00Z"
+  },
+  {
+    "id": "campaign_activity_028",
+    "recipientId": "campaign_recipient_006",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "SENT",
+    "url": null,
+    "occurredAt": "2026-10-01T15:09:00Z"
+  },
+  {
+    "id": "campaign_activity_029",
+    "recipientId": "campaign_recipient_007",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "SENT",
+    "url": null,
+    "occurredAt": "2026-10-01T15:12:00Z"
+  },
+  {
+    "id": "campaign_activity_030",
+    "recipientId": "campaign_recipient_008",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "SENT",
+    "url": null,
+    "occurredAt": "2026-10-01T15:15:00Z"
+  },
+  {
+    "id": "campaign_activity_031",
+    "recipientId": "campaign_recipient_009",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "SENT",
+    "url": null,
+    "occurredAt": "2026-10-01T15:18:00Z"
+  },
+  {
+    "id": "campaign_activity_032",
+    "recipientId": "campaign_recipient_012",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "SENT",
+    "url": null,
+    "occurredAt": "2026-10-01T15:27:00Z"
+  },
+  {
+    "id": "campaign_activity_033",
+    "recipientId": "campaign_recipient_013",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "SENT",
+    "url": null,
+    "occurredAt": "2026-10-01T15:30:00Z"
+  },
+  {
+    "id": "campaign_activity_034",
+    "recipientId": "campaign_recipient_015",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "SENT",
+    "url": null,
+    "occurredAt": "2026-10-01T15:36:00Z"
+  },
+  {
+    "id": "campaign_activity_035",
+    "recipientId": "campaign_recipient_003",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "DELIVERED",
+    "url": null,
+    "occurredAt": "2026-10-01T15:37:00Z"
+  },
+  {
+    "id": "campaign_activity_036",
+    "recipientId": "campaign_recipient_016",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "SENT",
+    "url": null,
+    "occurredAt": "2026-10-01T15:39:00Z"
+  },
+  {
+    "id": "campaign_activity_037",
+    "recipientId": "campaign_recipient_004",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "DELIVERED",
+    "url": null,
+    "occurredAt": "2026-10-01T15:40:00Z"
+  },
+  {
+    "id": "campaign_activity_038",
+    "recipientId": "campaign_recipient_017",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "SENT",
+    "url": null,
+    "occurredAt": "2026-10-01T15:42:00Z"
+  },
+  {
+    "id": "campaign_activity_039",
+    "recipientId": "campaign_recipient_005",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "DELIVERED",
+    "url": null,
+    "occurredAt": "2026-10-01T15:43:00Z"
+  },
+  {
+    "id": "campaign_activity_040",
+    "recipientId": "campaign_recipient_018",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "SENT",
+    "url": null,
+    "occurredAt": "2026-10-01T15:45:00Z"
+  },
+  {
+    "id": "campaign_activity_041",
+    "recipientId": "campaign_recipient_006",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "DELIVERED",
+    "url": null,
+    "occurredAt": "2026-10-01T15:46:00Z"
+  },
+  {
+    "id": "campaign_activity_042",
+    "recipientId": "campaign_recipient_007",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "DELIVERED",
+    "url": null,
+    "occurredAt": "2026-10-01T15:49:00Z"
+  },
+  {
+    "id": "campaign_activity_043",
+    "recipientId": "campaign_recipient_008",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "BOUNCE",
+    "url": null,
+    "occurredAt": "2026-10-01T15:52:00Z"
+  },
+  {
+    "id": "campaign_activity_044",
+    "recipientId": "campaign_recipient_009",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "DELIVERED",
+    "url": null,
+    "occurredAt": "2026-10-01T15:55:00Z"
+  },
+  {
+    "id": "campaign_activity_045",
+    "recipientId": "campaign_recipient_012",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "DELIVERED",
+    "url": null,
+    "occurredAt": "2026-10-01T16:04:00Z"
+  },
+  {
+    "id": "campaign_activity_046",
+    "recipientId": "campaign_recipient_013",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "DELIVERED",
+    "url": null,
+    "occurredAt": "2026-10-01T16:07:00Z"
+  },
+  {
+    "id": "campaign_activity_047",
+    "recipientId": "campaign_recipient_015",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "DELIVERED",
+    "url": null,
+    "occurredAt": "2026-10-01T16:13:00Z"
+  },
+  {
+    "id": "campaign_activity_048",
+    "recipientId": "campaign_recipient_003",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "OPEN",
+    "url": null,
+    "occurredAt": "2026-10-01T16:14:00Z"
+  },
+  {
+    "id": "campaign_activity_049",
+    "recipientId": "campaign_recipient_016",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "DELIVERED",
+    "url": null,
+    "occurredAt": "2026-10-01T16:16:00Z"
+  },
+  {
+    "id": "campaign_activity_050",
+    "recipientId": "campaign_recipient_004",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "OPEN",
+    "url": null,
+    "occurredAt": "2026-10-01T16:17:00Z"
+  },
+  {
+    "id": "campaign_activity_051",
+    "recipientId": "campaign_recipient_017",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "DELIVERED",
+    "url": null,
+    "occurredAt": "2026-10-01T16:19:00Z"
+  },
+  {
+    "id": "campaign_activity_052",
+    "recipientId": "campaign_recipient_005",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "OPEN",
+    "url": null,
+    "occurredAt": "2026-10-01T16:20:00Z"
+  },
+  {
+    "id": "campaign_activity_053",
+    "recipientId": "campaign_recipient_018",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "BOUNCE",
+    "url": null,
+    "occurredAt": "2026-10-01T16:22:00Z"
+  },
+  {
+    "id": "campaign_activity_054",
+    "recipientId": "campaign_recipient_007",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "OPEN",
+    "url": null,
+    "occurredAt": "2026-10-01T16:26:00Z"
+  },
+  {
+    "id": "campaign_activity_055",
+    "recipientId": "campaign_recipient_009",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "OPEN",
+    "url": null,
+    "occurredAt": "2026-10-01T16:32:00Z"
+  },
+  {
+    "id": "campaign_activity_056",
+    "recipientId": "campaign_recipient_012",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "OPEN",
+    "url": null,
+    "occurredAt": "2026-10-01T16:41:00Z"
+  },
+  {
+    "id": "campaign_activity_057",
+    "recipientId": "campaign_recipient_013",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "OPEN",
+    "url": null,
+    "occurredAt": "2026-10-01T16:44:00Z"
+  },
+  {
+    "id": "campaign_activity_058",
+    "recipientId": "campaign_recipient_015",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "OPEN",
+    "url": null,
+    "occurredAt": "2026-10-01T16:50:00Z"
+  },
+  {
+    "id": "campaign_activity_059",
+    "recipientId": "campaign_recipient_003",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "CLICK",
+    "url": "https://www.example.com/mock/listing",
+    "occurredAt": "2026-10-01T16:51:00Z"
+  },
+  {
+    "id": "campaign_activity_060",
+    "recipientId": "campaign_recipient_017",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "OPEN",
+    "url": null,
+    "occurredAt": "2026-10-01T16:56:00Z"
+  },
+  {
+    "id": "campaign_activity_061",
+    "recipientId": "campaign_recipient_005",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "REPLY",
+    "url": null,
+    "occurredAt": "2026-10-01T16:57:00Z"
+  },
+  {
+    "id": "campaign_activity_062",
+    "recipientId": "campaign_recipient_009",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "UNSUBSCRIBE",
+    "url": null,
+    "occurredAt": "2026-10-01T17:09:00Z"
+  },
+  {
+    "id": "campaign_activity_063",
+    "recipientId": "campaign_recipient_013",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "CLICK",
+    "url": "https://www.example.com/mock/listing",
+    "occurredAt": "2026-10-01T17:21:00Z"
+  },
+  {
+    "id": "campaign_activity_064",
+    "recipientId": "campaign_recipient_015",
+    "campaignId": "campaign_003",
+    "tenantId": "tenant_002",
+    "eventType": "REPLY",
+    "url": null,
+    "occurredAt": "2026-10-01T17:27:00Z"
+  },
+  {
+    "id": "campaign_activity_065",
+    "recipientId": "campaign_recipient_043",
+    "campaignId": "campaign_008",
+    "tenantId": "tenant_004",
+    "eventType": "SENT",
+    "url": null,
+    "occurredAt": "2026-10-05T15:00:00Z"
+  },
+  {
+    "id": "campaign_activity_066",
+    "recipientId": "campaign_recipient_044",
+    "campaignId": "campaign_008",
+    "tenantId": "tenant_004",
+    "eventType": "SENT",
+    "url": null,
+    "occurredAt": "2026-10-05T15:03:00Z"
+  },
+  {
+    "id": "campaign_activity_067",
+    "recipientId": "campaign_recipient_045",
+    "campaignId": "campaign_008",
+    "tenantId": "tenant_004",
+    "eventType": "SENT",
+    "url": null,
+    "occurredAt": "2026-10-05T15:06:00Z"
+  },
+  {
+    "id": "campaign_activity_068",
+    "recipientId": "campaign_recipient_046",
+    "campaignId": "campaign_008",
+    "tenantId": "tenant_004",
+    "eventType": "SENT",
+    "url": null,
+    "occurredAt": "2026-10-05T15:09:00Z"
+  },
+  {
+    "id": "campaign_activity_069",
+    "recipientId": "campaign_recipient_043",
+    "campaignId": "campaign_008",
+    "tenantId": "tenant_004",
+    "eventType": "DELIVERED",
+    "url": null,
+    "occurredAt": "2026-10-05T15:37:00Z"
+  },
+  {
+    "id": "campaign_activity_070",
+    "recipientId": "campaign_recipient_044",
+    "campaignId": "campaign_008",
+    "tenantId": "tenant_004",
+    "eventType": "DELIVERED",
+    "url": null,
+    "occurredAt": "2026-10-05T15:40:00Z"
+  },
+  {
+    "id": "campaign_activity_071",
+    "recipientId": "campaign_recipient_045",
+    "campaignId": "campaign_008",
+    "tenantId": "tenant_004",
+    "eventType": "DELIVERED",
+    "url": null,
+    "occurredAt": "2026-10-05T15:43:00Z"
+  },
+  {
+    "id": "campaign_activity_072",
+    "recipientId": "campaign_recipient_046",
+    "campaignId": "campaign_008",
+    "tenantId": "tenant_004",
+    "eventType": "DELIVERED",
+    "url": null,
+    "occurredAt": "2026-10-05T15:46:00Z"
+  },
+  {
+    "id": "campaign_activity_073",
+    "recipientId": "campaign_recipient_043",
+    "campaignId": "campaign_008",
+    "tenantId": "tenant_004",
+    "eventType": "OPEN",
+    "url": null,
+    "occurredAt": "2026-10-05T16:14:00Z"
+  },
+  {
+    "id": "campaign_activity_074",
+    "recipientId": "campaign_recipient_044",
+    "campaignId": "campaign_008",
+    "tenantId": "tenant_004",
+    "eventType": "OPEN",
+    "url": null,
+    "occurredAt": "2026-10-05T16:17:00Z"
+  },
+  {
+    "id": "campaign_activity_075",
+    "recipientId": "campaign_recipient_045",
+    "campaignId": "campaign_008",
+    "tenantId": "tenant_004",
+    "eventType": "OPEN",
+    "url": null,
+    "occurredAt": "2026-10-05T16:20:00Z"
+  },
+  {
+    "id": "campaign_activity_076",
+    "recipientId": "campaign_recipient_043",
+    "campaignId": "campaign_008",
+    "tenantId": "tenant_004",
+    "eventType": "CLICK",
+    "url": "https://www.example.com/mock/listing",
+    "occurredAt": "2026-10-05T16:51:00Z"
+  },
+  {
+    "id": "campaign_activity_077",
+    "recipientId": "campaign_recipient_045",
+    "campaignId": "campaign_008",
+    "tenantId": "tenant_004",
+    "eventType": "REPLY",
+    "url": null,
+    "occurredAt": "2026-10-05T16:57:00Z"
+  }
+]

@@ -1,0 +1,340 @@
+[
+  {
+    "id": "tenant_setting_001",
+    "tenantId": "tenant_001",
+    "callWindow": {
+      "start": "08:00",
+      "end": "20:00",
+      "basis": "LEAD_LOCAL_TIME_ZONE",
+      "weekendsAllowed": true
+    },
+    "frequencyCaps": {
+      "smsPerContactPerWeek": 5,
+      "emailPerContactPerWeek": 4,
+      "aiVoiceCallsPerContactPerMonth": 2,
+      "period": "ROLLING_7_DAYS"
+    },
+    "aiToggles": {
+      "drafting": true,
+      "recommendations": true,
+      "nurtureBot": true,
+      "communicationSummarization": true,
+      "aiVoice": true
+    },
+    "hitlRequired": {
+      "smsDrafts": true,
+      "emailDrafts": true,
+      "voicemailScripts": true
+    },
+    "rateLimits": {
+      "apiRequestsPerMinute": 600,
+      "fileUploadsPerHour": 500
+    },
+    "slaDefaults": {
+      "untouchedFileEscalationDays": 2,
+      "overdueTaskEscalationHours": 24
+    },
+    "taskStatusLabels": {},
+    "security": {
+      "mfaRequired": true,
+      "sessionTimeoutMinutes": 30,
+      "ipRestrictionEnabled": false
+    },
+    "leadRouting": {
+      "defaultMethod": "ROUND_ROBIN",
+      "speedToLeadMinutes": 5
+    },
+    "updatedByUserId": "user_010",
+    "updatedAt": "2026-09-01T14:10:00Z"
+  },
+  {
+    "id": "tenant_setting_002",
+    "tenantId": "tenant_002",
+    "callWindow": {
+      "start": "08:00",
+      "end": "20:00",
+      "basis": "LEAD_LOCAL_TIME_ZONE",
+      "weekendsAllowed": true
+    },
+    "frequencyCaps": {
+      "smsPerContactPerWeek": 5,
+      "emailPerContactPerWeek": 4,
+      "aiVoiceCallsPerContactPerMonth": 2,
+      "period": "ROLLING_7_DAYS"
+    },
+    "aiToggles": {
+      "drafting": true,
+      "recommendations": true,
+      "nurtureBot": false,
+      "communicationSummarization": true,
+      "aiVoice": false
+    },
+    "hitlRequired": {
+      "smsDrafts": true,
+      "emailDrafts": true,
+      "voicemailScripts": true
+    },
+    "rateLimits": {
+      "apiRequestsPerMinute": 400,
+      "fileUploadsPerHour": 300
+    },
+    "slaDefaults": {
+      "untouchedFileEscalationDays": 2,
+      "overdueTaskEscalationHours": 24
+    },
+    "taskStatusLabels": {
+      "WAITING": "Waiting on Client"
+    },
+    "security": {
+      "mfaRequired": true,
+      "sessionTimeoutMinutes": 30,
+      "ipRestrictionEnabled": false
+    },
+    "leadRouting": {
+      "defaultMethod": "PERFORMANCE_BASED",
+      "speedToLeadMinutes": 5
+    },
+    "updatedByUserId": "user_020",
+    "updatedAt": "2026-09-04T14:10:00Z"
+  },
+  {
+    "id": "tenant_setting_003",
+    "tenantId": "tenant_003",
+    "callWindow": {
+      "start": "09:00",
+      "end": "20:00",
+      "basis": "LEAD_LOCAL_TIME_ZONE",
+      "weekendsAllowed": false
+    },
+    "frequencyCaps": {
+      "smsPerContactPerWeek": 3,
+      "emailPerContactPerWeek": 4,
+      "aiVoiceCallsPerContactPerMonth": 2,
+      "period": "ROLLING_7_DAYS"
+    },
+    "aiToggles": {
+      "drafting": true,
+      "recommendations": true,
+      "nurtureBot": true,
+      "communicationSummarization": true,
+      "aiVoice": false
+    },
+    "hitlRequired": {
+      "smsDrafts": true,
+      "emailDrafts": true,
+      "voicemailScripts": true
+    },
+    "rateLimits": {
+      "apiRequestsPerMinute": 1200,
+      "fileUploadsPerHour": 1000
+    },
+    "slaDefaults": {
+      "untouchedFileEscalationDays": 2,
+      "overdueTaskEscalationHours": 24
+    },
+    "taskStatusLabels": {},
+    "security": {
+      "mfaRequired": true,
+      "sessionTimeoutMinutes": 15,
+      "ipRestrictionEnabled": true
+    },
+    "leadRouting": {
+      "defaultMethod": "SPEED_TO_LEAD",
+      "speedToLeadMinutes": 5
+    },
+    "updatedByUserId": "user_030",
+    "updatedAt": "2026-09-07T14:10:00Z"
+  },
+  {
+    "id": "tenant_setting_004",
+    "tenantId": "tenant_004",
+    "callWindow": {
+      "start": "08:00",
+      "end": "20:00",
+      "basis": "LEAD_LOCAL_TIME_ZONE",
+      "weekendsAllowed": true
+    },
+    "frequencyCaps": {
+      "smsPerContactPerWeek": 5,
+      "emailPerContactPerWeek": 4,
+      "aiVoiceCallsPerContactPerMonth": 2,
+      "period": "ROLLING_7_DAYS"
+    },
+    "aiToggles": {
+      "drafting": true,
+      "recommendations": true,
+      "nurtureBot": false,
+      "communicationSummarization": true,
+      "aiVoice": false
+    },
+    "hitlRequired": {
+      "smsDrafts": true,
+      "emailDrafts": true,
+      "voicemailScripts": true
+    },
+    "rateLimits": {
+      "apiRequestsPerMinute": 300,
+      "fileUploadsPerHour": 300
+    },
+    "slaDefaults": {
+      "untouchedFileEscalationDays": 2,
+      "overdueTaskEscalationHours": 24
+    },
+    "taskStatusLabels": {},
+    "security": {
+      "mfaRequired": true,
+      "sessionTimeoutMinutes": 30,
+      "ipRestrictionEnabled": false
+    },
+    "leadRouting": {
+      "defaultMethod": "ROUND_ROBIN",
+      "speedToLeadMinutes": 5
+    },
+    "updatedByUserId": "user_040",
+    "updatedAt": "2026-09-10T14:10:00Z"
+  },
+  {
+    "id": "tenant_setting_005",
+    "tenantId": "tenant_005",
+    "callWindow": {
+      "start": "08:00",
+      "end": "20:00",
+      "basis": "LEAD_LOCAL_TIME_ZONE",
+      "weekendsAllowed": true
+    },
+    "frequencyCaps": {
+      "smsPerContactPerWeek": 5,
+      "emailPerContactPerWeek": 4,
+      "aiVoiceCallsPerContactPerMonth": 2,
+      "period": "ROLLING_7_DAYS"
+    },
+    "aiToggles": {
+      "drafting": true,
+      "recommendations": true,
+      "nurtureBot": false,
+      "communicationSummarization": true,
+      "aiVoice": false
+    },
+    "hitlRequired": {
+      "smsDrafts": true,
+      "emailDrafts": true,
+      "voicemailScripts": true
+    },
+    "rateLimits": {
+      "apiRequestsPerMinute": 120,
+      "fileUploadsPerHour": 100
+    },
+    "slaDefaults": {
+      "untouchedFileEscalationDays": 2,
+      "overdueTaskEscalationHours": 24
+    },
+    "taskStatusLabels": {},
+    "security": {
+      "mfaRequired": false,
+      "sessionTimeoutMinutes": 30,
+      "ipRestrictionEnabled": false
+    },
+    "leadRouting": {
+      "defaultMethod": "ROUND_ROBIN",
+      "speedToLeadMinutes": 5
+    },
+    "updatedByUserId": "user_050",
+    "updatedAt": "2026-09-13T14:10:00Z"
+  },
+  {
+    "id": "tenant_setting_006",
+    "tenantId": "tenant_006",
+    "callWindow": {
+      "start": "08:00",
+      "end": "20:00",
+      "basis": "LEAD_LOCAL_TIME_ZONE",
+      "weekendsAllowed": true
+    },
+    "frequencyCaps": {
+      "smsPerContactPerWeek": 5,
+      "emailPerContactPerWeek": 4,
+      "aiVoiceCallsPerContactPerMonth": 2,
+      "period": "ROLLING_7_DAYS"
+    },
+    "aiToggles": {
+      "drafting": true,
+      "recommendations": true,
+      "nurtureBot": false,
+      "communicationSummarization": false,
+      "aiVoice": false
+    },
+    "hitlRequired": {
+      "smsDrafts": true,
+      "emailDrafts": true,
+      "voicemailScripts": true
+    },
+    "rateLimits": {
+      "apiRequestsPerMinute": 120,
+      "fileUploadsPerHour": 100
+    },
+    "slaDefaults": {
+      "untouchedFileEscalationDays": 2,
+      "overdueTaskEscalationHours": 24
+    },
+    "taskStatusLabels": {},
+    "security": {
+      "mfaRequired": true,
+      "sessionTimeoutMinutes": 30,
+      "ipRestrictionEnabled": false
+    },
+    "leadRouting": {
+      "defaultMethod": "ROUND_ROBIN",
+      "speedToLeadMinutes": 5
+    },
+    "updatedByUserId": "user_060",
+    "updatedAt": "2026-09-16T14:10:00Z"
+  },
+  {
+    "id": "tenant_setting_007",
+    "tenantId": "tenant_007",
+    "callWindow": {
+      "start": "08:00",
+      "end": "20:00",
+      "basis": "LEAD_LOCAL_TIME_ZONE",
+      "weekendsAllowed": true
+    },
+    "frequencyCaps": {
+      "smsPerContactPerWeek": 5,
+      "emailPerContactPerWeek": 4,
+      "aiVoiceCallsPerContactPerMonth": 2,
+      "period": "ROLLING_7_DAYS"
+    },
+    "aiToggles": {
+      "drafting": false,
+      "recommendations": true,
+      "nurtureBot": false,
+      "communicationSummarization": true,
+      "aiVoice": false
+    },
+    "hitlRequired": {
+      "smsDrafts": true,
+      "emailDrafts": true,
+      "voicemailScripts": true
+    },
+    "rateLimits": {
+      "apiRequestsPerMinute": 120,
+      "fileUploadsPerHour": 50
+    },
+    "slaDefaults": {
+      "untouchedFileEscalationDays": 2,
+      "overdueTaskEscalationHours": 24
+    },
+    "taskStatusLabels": {},
+    "security": {
+      "mfaRequired": true,
+      "sessionTimeoutMinutes": 30,
+      "ipRestrictionEnabled": false
+    },
+    "leadRouting": {
+      "defaultMethod": "ROUND_ROBIN",
+      "speedToLeadMinutes": 5
+    },
+    "updatedByUserId": "user_070",
+    "updatedAt": "2026-09-19T14:10:00Z"
+  }
+]

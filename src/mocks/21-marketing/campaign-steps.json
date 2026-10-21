@@ -1,0 +1,108 @@
+[
+  {
+    "id": "campaign_step_001",
+    "campaignId": "campaign_006",
+    "tenantId": "tenant_001",
+    "stepOrder": 1,
+    "triggerType": "TIME_DELAY",
+    "delayHours": 0,
+    "condition": null,
+    "templateId": "comm_template_005"
+  },
+  {
+    "id": "campaign_step_002",
+    "campaignId": "campaign_006",
+    "tenantId": "tenant_001",
+    "stepOrder": 2,
+    "triggerType": "EVENT",
+    "delayHours": 72,
+    "condition": {
+      "if": "OPENED_PREVIOUS",
+      "then": "SEND",
+      "else": "RESEND_NEW_SUBJECT"
+    },
+    "templateId": "comm_template_005"
+  },
+  {
+    "id": "campaign_step_003",
+    "campaignId": "campaign_006",
+    "tenantId": "tenant_001",
+    "stepOrder": 3,
+    "triggerType": "EVENT",
+    "delayHours": 168,
+    "condition": {
+      "if": "CLICKED_ANY",
+      "then": "CREATE_TASK_CALL",
+      "else": "CONTINUE"
+    },
+    "templateId": null
+  },
+  {
+    "id": "campaign_step_004",
+    "campaignId": "campaign_006",
+    "tenantId": "tenant_001",
+    "stepOrder": 4,
+    "triggerType": "TIME_DELAY",
+    "delayHours": 336,
+    "condition": null,
+    "templateId": "comm_template_011"
+  },
+  {
+    "id": "campaign_step_005",
+    "campaignId": "campaign_007",
+    "tenantId": "tenant_003",
+    "stepOrder": 1,
+    "triggerType": "TIME_DELAY",
+    "delayHours": 0,
+    "condition": null,
+    "templateId": "comm_template_018"
+  },
+  {
+    "id": "campaign_step_006",
+    "campaignId": "campaign_007",
+    "tenantId": "tenant_003",
+    "stepOrder": 2,
+    "triggerType": "TIME_DELAY",
+    "delayHours": 168,
+    "condition": null,
+    "templateId": "comm_template_018"
+  },
+  {
+    "id": "campaign_step_007",
+    "campaignId": "campaign_007",
+    "tenantId": "tenant_003",
+    "stepOrder": 3,
+    "triggerType": "EVENT",
+    "delayHours": 336,
+    "condition": {
+      "if": "REPLIED",
+      "then": "STOP",
+      "else": "CONTINUE"
+    },
+    "templateId": "comm_template_018"
+  },
+  {
+    "id": "campaign_step_008",
+    "campaignId": "campaign_008",
+    "tenantId": "tenant_004",
+    "stepOrder": 1,
+    "triggerType": "TIME_DELAY",
+    "delayHours": 0,
+    "condition": null,
+    "templateId": "comm_template_019"
+  },
+  {
+    "id": "campaign_step_009",
+    "campaignId": "campaign_008",
+    "tenantId": "tenant_004",
+    "stepOrder": 2,
+    "triggerType": "EVENT",
+    "delayHours": 96,
+    "condition": {
+      "if": "NOT_OPENED",
+      "then": "SMS_NUDGE",
+      "else": "STOP"
+    },
+    "templateId": null
+  }
+]

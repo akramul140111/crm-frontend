@@ -1,0 +1,254 @@
+[
+  {
+    "id": "source_agent_referral",
+    "name": "Agent-to-Agent Referral",
+    "category": "REFERRAL",
+    "verticals": ["REALTOR"],
+    "integrationId": null,
+    "isSystem": true,
+    "isActive": true
+  },
+  {
+    "id": "source_api_aggregator",
+    "name": "API Lead Intake (External Aggregator)",
+    "category": "API_INTAKE",
+    "verticals": ["MORTGAGE", "REALTOR"],
+    "integrationId": "integration_lead_aggregator_api",
+    "isSystem": true,
+    "isActive": true
+  },
+  {
+    "id": "source_bankrate",
+    "name": "Bankrate",
+    "category": "API_INTAKE",
+    "verticals": ["MORTGAGE"],
+    "integrationId": "integration_bankrate",
+    "isSystem": true,
+    "isActive": true
+  },
+  {
+    "id": "source_broker_referral",
+    "name": "Broker Referral (Partner Portal)",
+    "category": "REFERRAL",
+    "verticals": ["MORTGAGE"],
+    "integrationId": null,
+    "isSystem": true,
+    "isActive": true
+  },
+  {
+    "id": "source_client_referral",
+    "name": "Client-Initiated Referral",
+    "category": "REFERRAL",
+    "verticals": ["MORTGAGE", "REALTOR"],
+    "integrationId": null,
+    "isSystem": true,
+    "isActive": true
+  },
+  {
+    "id": "source_credit_karma",
+    "name": "Credit Karma",
+    "category": "API_INTAKE",
+    "verticals": ["MORTGAGE"],
+    "integrationId": "integration_credit_karma",
+    "isSystem": true,
+    "isActive": true
+  },
+  {
+    "id": "source_csv_import",
+    "name": "Bulk CSV Import",
+    "category": "IMPORT",
+    "verticals": ["MORTGAGE", "REALTOR"],
+    "integrationId": null,
+    "isSystem": true,
+    "isActive": true
+  },
+  {
+    "id": "source_facebook_ads",
+    "name": "Facebook Ads",
+    "category": "PAID_ADS",
+    "verticals": ["MORTGAGE", "REALTOR"],
+    "integrationId": "integration_facebook_ads",
+    "isSystem": true,
+    "isActive": true
+  },
+  {
+    "id": "source_google_ads",
+    "name": "Google Ads",
+    "category": "PAID_ADS",
+    "verticals": ["MORTGAGE", "REALTOR"],
+    "integrationId": "integration_google_ads",
+    "isSystem": true,
+    "isActive": true
+  },
+  {
+    "id": "source_homes_com",
+    "name": "Homes.com",
+    "category": "API_INTAKE",
+    "verticals": ["MORTGAGE", "REALTOR"],
+    "integrationId": "integration_homes_com",
+    "isSystem": true,
+    "isActive": true
+  },
+  {
+    "id": "source_idx_website",
+    "name": "IDX / MLS Property Search",
+    "category": "WIDGET",
+    "verticals": ["REALTOR", "MORTGAGE"],
+    "integrationId": "integration_idx_mls",
+    "isSystem": true,
+    "isActive": true
+  },
+  {
+    "id": "source_lendingtree",
+    "name": "LendingTree",
+    "category": "API_INTAKE",
+    "verticals": ["MORTGAGE"],
+    "integrationId": "integration_lendingtree",
+    "isSystem": true,
+    "isActive": true
+  },
+  {
+    "id": "source_linkedin",
+    "name": "LinkedIn Lead Gen",
+    "category": "PAID_ADS",
+    "verticals": ["MORTGAGE", "REALTOR"],
+    "integrationId": "integration_linkedin",
+    "isSystem": true,
+    "isActive": true
+  },
+  {
+    "id": "source_los_import",
+    "name": "LOS Import (Encompass, Calyx, LendingPad, Byte, Blend, Lending Box, ARIVE, Blue Sage)",
+    "category": "IMPORT",
+    "verticals": ["MORTGAGE"],
+    "integrationId": "integration_encompass",
+    "isSystem": true,
+    "isActive": true
+  },
+  {
+    "id": "source_nerdwallet",
+    "name": "NerdWallet",
+    "category": "API_INTAKE",
+    "verticals": ["MORTGAGE"],
+    "integrationId": "integration_nerdwallet",
+    "isSystem": true,
+    "isActive": true
+  },
+  {
+    "id": "source_open_house",
+    "name": "Open House Sign-In (Tablet Mode)",
+    "category": "EVENT",
+    "verticals": ["REALTOR"],
+    "integrationId": null,
+    "isSystem": true,
+    "isActive": true
+  },
+  {
+    "id": "source_past_client",
+    "name": "Past Client / Retention Playbook",
+    "category": "RETENTION",
+    "verticals": ["MORTGAGE", "REALTOR"],
+    "integrationId": null,
+    "isSystem": true,
+    "isActive": true
+  },
+  {
+    "id": "source_property_inquiry_widget",
+    "name": "Property Inquiry Widget",
+    "category": "WIDGET",
+    "verticals": ["MORTGAGE", "REALTOR"],
+    "integrationId": null,
+    "isSystem": true,
+    "isActive": true
+  },
+  {
+    "id": "source_real_geeks",
+    "name": "Real Geeks",
+    "category": "API_INTAKE",
+    "verticals": ["REALTOR"],
+    "integrationId": "integration_real_geeks",
+    "isSystem": true,
+    "isActive": true
+  },
+  {
+    "id": "source_realtor_com",
+    "name": "Realtor.com",
+    "category": "API_INTAKE",
+    "verticals": ["MORTGAGE", "REALTOR"],
+    "integrationId": "integration_realtor_com",
+    "isSystem": true,
+    "isActive": true
+  },
+  {
+    "id": "source_redfin",
+    "name": "Redfin",
+    "category": "API_INTAKE",
+    "verticals": ["REALTOR"],
+    "integrationId": "integration_redfin",
+    "isSystem": true,
+    "isActive": true
+  },
+  {
+    "id": "source_referral_partner",
+    "name": "Referral Partner (Partner Portal)",
+    "category": "REFERRAL",
+    "verticals": ["MORTGAGE", "REALTOR"],
+    "integrationId": null,
+    "isSystem": true,
+    "isActive": true
+  },
+  {
+    "id": "source_schedule_showing_widget",
+    "name": "Schedule Showing Widget",
+    "category": "WIDGET",
+    "verticals": ["REALTOR"],
+    "integrationId": null,
+    "isSystem": true,
+    "isActive": true
+  },
+  {
+    "id": "source_sierra",
+    "name": "Sierra Interactive",
+    "category": "API_INTAKE",
+    "verticals": ["REALTOR"],
+    "integrationId": "integration_sierra",
+    "isSystem": true,
+    "isActive": true
+  },
+  {
+    "id": "source_sms_keyword",
+    "name": "SMS Keyword Campaign",
+    "category": "SMS",
+    "verticals": ["MORTGAGE", "REALTOR"],
+    "integrationId": null,
+    "isSystem": true,
+    "isActive": true
+  },
+  {
+    "id": "source_tiktok_ads",
+    "name": "TikTok Ads",
+    "category": "PAID_ADS",
+    "verticals": ["MORTGAGE", "REALTOR"],
+    "integrationId": "integration_tiktok_ads",
+    "isSystem": true,
+    "isActive": false
+  },
+  {
+    "id": "source_website",
+    "name": "Website Form",
+    "category": "ORGANIC",
+    "verticals": ["MORTGAGE", "REALTOR"],
+    "integrationId": null,
+    "isSystem": true,
+    "isActive": true
+  },
+  {
+    "id": "source_zillow",
+    "name": "Zillow",
+    "category": "API_INTAKE",
+    "verticals": ["MORTGAGE", "REALTOR"],
+    "integrationId": "integration_zillow",
+    "isSystem": true,
+    "isActive": true
+  }
+]

@@ -1,0 +1,178 @@
+[
+  {
+    "id": "buyer_001",
+    "tenantId": "tenant_002",
+    "leadId": "lead_024",
+    "contactId": "contact_031",
+    "agentUserId": "user_022",
+    "status": "UNDER_CONTRACT",
+    "preApprovalStatus": "PRE_APPROVED",
+    "preApprovedAmount": 450000,
+    "mortgageLoanId": null,
+    "searchCriteria": {
+      "minPrice": 380000,
+      "maxPrice": 450000,
+      "beds": 3,
+      "baths": 2,
+      "areas": ["Englewood", "Littleton"],
+      "propertyTypes": ["SINGLE_FAMILY"]
+    },
+    "temperature": "HOT",
+    "engagementScore": 80,
+    "createdAt": "2026-08-15T16:00:00Z"
+  },
+  {
+    "id": "buyer_002",
+    "tenantId": "tenant_002",
+    "leadId": "lead_025",
+    "contactId": "contact_033",
+    "agentUserId": "user_022",
+    "status": "ACTIVE_SEARCH",
+    "preApprovalStatus": "PRE_APPROVED",
+    "preApprovedAmount": 520000,
+    "mortgageLoanId": null,
+    "searchCriteria": {
+      "minPrice": 420000,
+      "maxPrice": 520000,
+      "beds": 4,
+      "baths": 2.5,
+      "areas": ["Lakewood", "Thornton", "Aurora"],
+      "propertyTypes": ["SINGLE_FAMILY"]
+    },
+    "temperature": "HOT",
+    "engagementScore": 87,
+    "createdAt": "2026-08-07T16:00:00Z"
+  },
+  {
+    "id": "buyer_003",
+    "tenantId": "tenant_002",
+    "leadId": "lead_028",
+    "contactId": "contact_037",
+    "agentUserId": "user_022",
+    "status": "CLOSED",
+    "preApprovalStatus": "PRE_APPROVED",
+    "preApprovedAmount": 380000,
+    "mortgageLoanId": null,
+    "searchCriteria": {
+      "minPrice": 330000,
+      "maxPrice": 380000,
+      "beds": 3,
+      "baths": 2,
+      "areas": ["Arvada"],
+      "propertyTypes": ["SINGLE_FAMILY"]
+    },
+    "temperature": "WARM",
+    "engagementScore": 61,
+    "createdAt": "2026-06-24T16:00:00Z"
+  },
+  {
+    "id": "buyer_004",
+    "tenantId": "tenant_002",
+    "leadId": "lead_033",
+    "contactId": "contact_043",
+    "agentUserId": "user_022",
+    "status": "ACTIVE_SEARCH",
+    "preApprovalStatus": "PRE_QUALIFIED",
+    "preApprovedAmount": 360000,
+    "mortgageLoanId": null,
+    "searchCriteria": {
+      "minPrice": 280000,
+      "maxPrice": 360000,
+      "beds": 2,
+      "baths": 2,
+      "areas": ["Aurora", "Denver"],
+      "propertyTypes": ["CONDO", "TOWNHOUSE"]
+    },
+    "temperature": "WARM",
+    "engagementScore": 63,
+    "createdAt": "2026-09-09T16:00:00Z"
+  },
+  {
+    "id": "buyer_005",
+    "tenantId": "tenant_002",
+    "leadId": "lead_031",
+    "contactId": "contact_040",
+    "agentUserId": "user_021",
+    "status": "ACTIVE_SEARCH",
+    "preApprovalStatus": "NOT_STARTED",
+    "preApprovedAmount": 600000,
+    "mortgageLoanId": null,
+    "searchCriteria": {
+      "minPrice": 500000,
+      "maxPrice": 640000,
+      "beds": 5,
+      "baths": 3,
+      "areas": ["Centennial", "Parker"],
+      "propertyTypes": ["SINGLE_FAMILY"]
+    },
+    "temperature": "WARM",
+    "engagementScore": 60,
+    "createdAt": "2026-09-18T16:00:00Z"
+  },
+  {
+    "id": "buyer_006",
+    "tenantId": "tenant_002",
+    "leadId": "lead_041",
+    "contactId": "contact_052",
+    "agentUserId": "user_021",
+    "status": "CLOSED",
+    "preApprovalStatus": "PRE_APPROVED",
+    "preApprovedAmount": 530000,
+    "mortgageLoanId": null,
+    "searchCriteria": {
+      "minPrice": 450000,
+      "maxPrice": 530000,
+      "beds": 4,
+      "baths": 3,
+      "areas": ["Westminster"],
+      "propertyTypes": ["SINGLE_FAMILY"]
+    },
+    "temperature": "WARM",
+    "engagementScore": 64,
+    "createdAt": "2026-03-06T16:00:00Z"
+  },
+  {
+    "id": "buyer_007",
+    "tenantId": "tenant_004",
+    "leadId": "lead_021",
+    "contactId": "contact_027",
+    "agentUserId": "user_042",
+    "status": "UNDER_CONTRACT",
+    "preApprovalStatus": "PRE_APPROVED",
+    "preApprovedAmount": 430000,
+    "mortgageLoanId": "loan_012",
+    "searchCriteria": {
+      "minPrice": 350000,
+      "maxPrice": 430000,
+      "beds": 4,
+      "baths": 2,
+      "areas": ["Skokie", "Evanston"],
+      "propertyTypes": ["SINGLE_FAMILY"]
+    },
+    "temperature": "HOT",
+    "engagementScore": 81,
+    "createdAt": "2026-08-22T16:00:00Z"
+  },
+  {
+    "id": "buyer_008",
+    "tenantId": "tenant_004",
+    "leadId": "lead_022",
+    "contactId": "contact_029",
+    "agentUserId": "user_042",
+    "status": "ACTIVE_SEARCH",
+    "preApprovalStatus": "PRE_APPROVED",
+    "preApprovedAmount": 285000,
+    "mortgageLoanId": "loan_013",
+    "searchCriteria": {
+      "minPrice": 220000,
+      "maxPrice": 290000,
+      "beds": 2,
+      "baths": 1.5,
+      "areas": ["Wilmette", "Evanston"],
+      "propertyTypes": ["CONDO"]
+    },
+    "temperature": "WARM",
+    "engagementScore": 63,
+    "createdAt": "2026-10-04T16:00:00Z"
+  }
+]

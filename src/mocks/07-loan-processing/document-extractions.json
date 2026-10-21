@@ -1,0 +1,1227 @@
+[
+  {
+    "id": "doc_extraction_001",
+    "documentId": "loan_document_002",
+    "loanId": "loan_001",
+    "tenantId": "tenant_001",
+    "extractedFields": {
+      "employerName": "Alpine Ridge Engineering (Mock)",
+      "annualWages": 93600,
+      "taxYear": 2025
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "borrower.monthlyIncome",
+        "suggestedValue": 7800,
+        "currentValue": 7800,
+        "reference": "Box 1 - Wages / 12"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "PENDING_REVIEW",
+    "reviewedByUserId": null,
+    "aiExecutionLogId": "ai_exec_001",
+    "extractedAt": "2026-09-11T15:03:00Z"
+  },
+  {
+    "id": "doc_extraction_002",
+    "documentId": "loan_document_003",
+    "loanId": "loan_001",
+    "tenantId": "tenant_001",
+    "extractedFields": {
+      "endingBalance": 147520,
+      "averageDailyBalance": 119760,
+      "largeDepositsCount": 0,
+      "monthsCovered": 2
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "loan.verifiedAssets",
+        "suggestedValue": 147520,
+        "reference": "Statement page 1 - ending balance"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "PENDING_REVIEW",
+    "reviewedByUserId": null,
+    "aiExecutionLogId": "ai_exec_002",
+    "extractedAt": "2026-09-12T00:03:00Z"
+  },
+  {
+    "id": "doc_extraction_003",
+    "documentId": "loan_document_005",
+    "loanId": "loan_001",
+    "tenantId": "tenant_001",
+    "extractedFields": {
+      "employerName": "Front Range Dental Group (Mock)",
+      "annualWages": 50400,
+      "taxYear": 2025
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "coBorrower.monthlyIncome",
+        "suggestedValue": 4200,
+        "currentValue": 4200,
+        "reference": "Box 1 - Wages / 12"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_014",
+    "aiExecutionLogId": "ai_exec_003",
+    "extractedAt": "2026-09-10T21:03:00Z"
+  },
+  {
+    "id": "doc_extraction_004",
+    "documentId": "loan_document_006",
+    "loanId": "loan_001",
+    "tenantId": "tenant_001",
+    "extractedFields": {
+      "endingBalance": 143920,
+      "averageDailyBalance": 119760,
+      "largeDepositsCount": 0,
+      "monthsCovered": 2
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "loan.verifiedAssets",
+        "suggestedValue": 143920,
+        "reference": "Statement page 1 - ending balance"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "PENDING_REVIEW",
+    "reviewedByUserId": null,
+    "aiExecutionLogId": "ai_exec_004",
+    "extractedAt": "2026-09-11T06:03:00Z"
+  },
+  {
+    "id": "doc_extraction_005",
+    "documentId": "loan_document_009",
+    "loanId": "loan_002",
+    "tenantId": "tenant_001",
+    "extractedFields": {
+      "employerName": "Lone Star Logistics (Mock)",
+      "grossMonthlyIncome": 11500,
+      "payFrequency": "BI_WEEKLY"
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "borrower.monthlyIncome",
+        "suggestedValue": 11500,
+        "currentValue": 11500,
+        "reference": "Page 1 - Gross pay (annualized / 12)"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_014",
+    "aiExecutionLogId": "ai_exec_005",
+    "extractedAt": "2026-08-29T09:03:00Z"
+  },
+  {
+    "id": "doc_extraction_006",
+    "documentId": "loan_document_010",
+    "loanId": "loan_002",
+    "tenantId": "tenant_001",
+    "extractedFields": {
+      "employerName": "Lone Star Logistics (Mock)",
+      "annualWages": 138000,
+      "taxYear": 2025
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "borrower.monthlyIncome",
+        "suggestedValue": 11500,
+        "currentValue": 11500,
+        "reference": "Box 1 - Wages / 12"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_014",
+    "aiExecutionLogId": "ai_exec_006",
+    "extractedAt": "2026-08-27T21:03:00Z"
+  },
+  {
+    "id": "doc_extraction_007",
+    "documentId": "loan_document_011",
+    "loanId": "loan_002",
+    "tenantId": "tenant_001",
+    "extractedFields": {
+      "endingBalance": 21860,
+      "averageDailyBalance": 8880,
+      "largeDepositsCount": 1,
+      "monthsCovered": 2
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "loan.verifiedAssets",
+        "suggestedValue": 21860,
+        "reference": "Statement page 1 - ending balance"
+      }
+    ],
+    "fraudSignals": ["LARGE_DEPOSIT_REQUIRES_EXPLANATION"],
+    "completenessScore": 0.72,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_014",
+    "aiExecutionLogId": "ai_exec_007",
+    "extractedAt": "2026-08-28T06:03:00Z"
+  },
+  {
+    "id": "doc_extraction_008",
+    "documentId": "loan_document_017",
+    "loanId": "loan_003",
+    "tenantId": "tenant_001",
+    "extractedFields": {
+      "employerName": "Peachtree Community Hospital (Mock)",
+      "grossMonthlyIncome": 6200,
+      "payFrequency": "BI_WEEKLY"
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "borrower.monthlyIncome",
+        "suggestedValue": 6200,
+        "currentValue": 6200,
+        "reference": "Page 1 - Gross pay (annualized / 12)"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_014",
+    "aiExecutionLogId": "ai_exec_008",
+    "extractedAt": "2026-08-13T15:03:00Z"
+  },
+  {
+    "id": "doc_extraction_009",
+    "documentId": "loan_document_018",
+    "loanId": "loan_003",
+    "tenantId": "tenant_001",
+    "extractedFields": {
+      "employerName": "Peachtree Community Hospital (Mock)",
+      "annualWages": 74400,
+      "taxYear": 2025
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "borrower.monthlyIncome",
+        "suggestedValue": 6200,
+        "currentValue": 6200,
+        "reference": "Box 1 - Wages / 12"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_014",
+    "aiExecutionLogId": "ai_exec_009",
+    "extractedAt": "2026-08-14T00:03:00Z"
+  },
+  {
+    "id": "doc_extraction_010",
+    "documentId": "loan_document_019",
+    "loanId": "loan_003",
+    "tenantId": "tenant_001",
+    "extractedFields": {
+      "endingBalance": 33360,
+      "averageDailyBalance": 23280,
+      "largeDepositsCount": 0,
+      "monthsCovered": 2
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "loan.verifiedAssets",
+        "suggestedValue": 33360,
+        "reference": "Statement page 1 - ending balance"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_014",
+    "aiExecutionLogId": "ai_exec_010",
+    "extractedAt": "2026-08-14T09:03:00Z"
+  },
+  {
+    "id": "doc_extraction_011",
+    "documentId": "loan_document_032",
+    "loanId": "loan_005",
+    "tenantId": "tenant_001",
+    "extractedFields": {
+      "employerName": "Rocky Mountain Health Partners (Mock)",
+      "grossMonthlyIncome": 9100,
+      "payFrequency": "BI_WEEKLY"
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "borrower.monthlyIncome",
+        "suggestedValue": 9100,
+        "currentValue": 9100,
+        "reference": "Page 1 - Gross pay (annualized / 12)"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_014",
+    "aiExecutionLogId": "ai_exec_011",
+    "extractedAt": "2026-06-23T15:03:00Z"
+  },
+  {
+    "id": "doc_extraction_012",
+    "documentId": "loan_document_033",
+    "loanId": "loan_005",
+    "tenantId": "tenant_001",
+    "extractedFields": {
+      "employerName": "Rocky Mountain Health Partners (Mock)",
+      "annualWages": 109200,
+      "taxYear": 2025
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "borrower.monthlyIncome",
+        "suggestedValue": 9100,
+        "currentValue": 9100,
+        "reference": "Box 1 - Wages / 12"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_014",
+    "aiExecutionLogId": "ai_exec_012",
+    "extractedAt": "2026-06-24T00:03:00Z"
+  },
+  {
+    "id": "doc_extraction_013",
+    "documentId": "loan_document_034",
+    "loanId": "loan_005",
+    "tenantId": "tenant_001",
+    "extractedFields": {
+      "endingBalance": 128240,
+      "averageDailyBalance": 102120,
+      "largeDepositsCount": 0,
+      "monthsCovered": 2
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "loan.verifiedAssets",
+        "suggestedValue": 128240,
+        "reference": "Statement page 1 - ending balance"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_014",
+    "aiExecutionLogId": "ai_exec_013",
+    "extractedAt": "2026-06-24T09:03:00Z"
+  },
+  {
+    "id": "doc_extraction_014",
+    "documentId": "loan_document_042",
+    "loanId": "loan_006",
+    "tenantId": "tenant_001",
+    "extractedFields": {
+      "employerName": "Pinecrest Auto Group (Mock)",
+      "grossMonthlyIncome": 8400,
+      "payFrequency": "BI_WEEKLY"
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "borrower.monthlyIncome",
+        "suggestedValue": 8400,
+        "currentValue": 8400,
+        "reference": "Page 1 - Gross pay (annualized / 12)"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_014",
+    "aiExecutionLogId": "ai_exec_014",
+    "extractedAt": "2026-06-18T15:03:00Z"
+  },
+  {
+    "id": "doc_extraction_015",
+    "documentId": "loan_document_043",
+    "loanId": "loan_006",
+    "tenantId": "tenant_001",
+    "extractedFields": {
+      "employerName": "Pinecrest Auto Group (Mock)",
+      "annualWages": 100800,
+      "taxYear": 2025
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "borrower.monthlyIncome",
+        "suggestedValue": 8400,
+        "currentValue": 8400,
+        "reference": "Box 1 - Wages / 12"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "PENDING_REVIEW",
+    "reviewedByUserId": null,
+    "aiExecutionLogId": "ai_exec_015",
+    "extractedAt": "2026-06-19T00:03:00Z"
+  },
+  {
+    "id": "doc_extraction_016",
+    "documentId": "loan_document_044",
+    "loanId": "loan_006",
+    "tenantId": "tenant_001",
+    "extractedFields": {
+      "endingBalance": 99680,
+      "averageDailyBalance": 78240,
+      "largeDepositsCount": 0,
+      "monthsCovered": 2
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "loan.verifiedAssets",
+        "suggestedValue": 99680,
+        "reference": "Statement page 1 - ending balance"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "PENDING_REVIEW",
+    "reviewedByUserId": null,
+    "aiExecutionLogId": "ai_exec_016",
+    "extractedAt": "2026-06-19T09:03:00Z"
+  },
+  {
+    "id": "doc_extraction_017",
+    "documentId": "loan_document_050",
+    "loanId": "loan_008",
+    "tenantId": "tenant_003",
+    "extractedFields": {
+      "employerName": "Buckeye Analytics (Mock)",
+      "grossMonthlyIncome": 10200,
+      "payFrequency": "BI_WEEKLY"
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "borrower.monthlyIncome",
+        "suggestedValue": 10200,
+        "currentValue": 10200,
+        "reference": "Page 1 - Gross pay (annualized / 12)"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_032",
+    "aiExecutionLogId": "ai_exec_017",
+    "extractedAt": "2026-09-04T21:03:00Z"
+  },
+  {
+    "id": "doc_extraction_018",
+    "documentId": "loan_document_051",
+    "loanId": "loan_008",
+    "tenantId": "tenant_003",
+    "extractedFields": {
+      "employerName": "Buckeye Analytics (Mock)",
+      "annualWages": 122400,
+      "taxYear": 2025
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "borrower.monthlyIncome",
+        "suggestedValue": 10200,
+        "currentValue": 10200,
+        "reference": "Box 1 - Wages / 12"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_032",
+    "aiExecutionLogId": "ai_exec_018",
+    "extractedAt": "2026-09-05T06:03:00Z"
+  },
+  {
+    "id": "doc_extraction_019",
+    "documentId": "loan_document_052",
+    "loanId": "loan_008",
+    "tenantId": "tenant_003",
+    "extractedFields": {
+      "endingBalance": 156220,
+      "averageDailyBalance": 125160,
+      "largeDepositsCount": 0,
+      "monthsCovered": 2
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "loan.verifiedAssets",
+        "suggestedValue": 156220,
+        "reference": "Statement page 1 - ending balance"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_032",
+    "aiExecutionLogId": "ai_exec_019",
+    "extractedAt": "2026-09-05T15:03:00Z"
+  },
+  {
+    "id": "doc_extraction_020",
+    "documentId": "loan_document_053",
+    "loanId": "loan_008",
+    "tenantId": "tenant_003",
+    "extractedFields": {
+      "employerName": "Scioto Elementary (Mock)",
+      "grossMonthlyIncome": 3800,
+      "payFrequency": "BI_WEEKLY"
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "coBorrower.monthlyIncome",
+        "suggestedValue": 3800,
+        "currentValue": 3800,
+        "reference": "Page 1 - Gross pay (annualized / 12)"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_032",
+    "aiExecutionLogId": "ai_exec_020",
+    "extractedAt": "2026-09-06T00:03:00Z"
+  },
+  {
+    "id": "doc_extraction_021",
+    "documentId": "loan_document_054",
+    "loanId": "loan_008",
+    "tenantId": "tenant_003",
+    "extractedFields": {
+      "employerName": "Scioto Elementary (Mock)",
+      "annualWages": 45600,
+      "taxYear": 2025
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "coBorrower.monthlyIncome",
+        "suggestedValue": 3800,
+        "currentValue": 3800,
+        "reference": "Box 1 - Wages / 12"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_032",
+    "aiExecutionLogId": "ai_exec_021",
+    "extractedAt": "2026-09-06T09:03:00Z"
+  },
+  {
+    "id": "doc_extraction_022",
+    "documentId": "loan_document_055",
+    "loanId": "loan_008",
+    "tenantId": "tenant_003",
+    "extractedFields": {
+      "endingBalance": 149820,
+      "averageDailyBalance": 125160,
+      "largeDepositsCount": 0,
+      "monthsCovered": 2
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "loan.verifiedAssets",
+        "suggestedValue": 149820,
+        "reference": "Statement page 1 - ending balance"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_032",
+    "aiExecutionLogId": "ai_exec_022",
+    "extractedAt": "2026-09-04T21:03:00Z"
+  },
+  {
+    "id": "doc_extraction_023",
+    "documentId": "loan_document_056",
+    "loanId": "loan_008",
+    "tenantId": "tenant_003",
+    "extractedFields": {
+      "employerName": "Bell Family Hardware (Mock)",
+      "grossMonthlyIncome": 5200,
+      "payFrequency": "BI_WEEKLY"
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "coBorrower.monthlyIncome",
+        "suggestedValue": 5200,
+        "currentValue": 5200,
+        "reference": "Page 1 - Gross pay (annualized / 12)"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_032",
+    "aiExecutionLogId": "ai_exec_023",
+    "extractedAt": "2026-09-05T06:03:00Z"
+  },
+  {
+    "id": "doc_extraction_024",
+    "documentId": "loan_document_057",
+    "loanId": "loan_008",
+    "tenantId": "tenant_003",
+    "extractedFields": {
+      "employerName": "Bell Family Hardware (Mock)",
+      "annualWages": 62400,
+      "taxYear": 2025
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "coBorrower.monthlyIncome",
+        "suggestedValue": 5200,
+        "currentValue": 5200,
+        "reference": "Box 1 - Wages / 12"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_032",
+    "aiExecutionLogId": "ai_exec_024",
+    "extractedAt": "2026-09-05T15:03:00Z"
+  },
+  {
+    "id": "doc_extraction_025",
+    "documentId": "loan_document_058",
+    "loanId": "loan_008",
+    "tenantId": "tenant_003",
+    "extractedFields": {
+      "endingBalance": 151220,
+      "averageDailyBalance": 125160,
+      "largeDepositsCount": 0,
+      "monthsCovered": 2
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "loan.verifiedAssets",
+        "suggestedValue": 151220,
+        "reference": "Statement page 1 - ending balance"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_032",
+    "aiExecutionLogId": "ai_exec_025",
+    "extractedAt": "2026-09-06T00:03:00Z"
+  },
+  {
+    "id": "doc_extraction_026",
+    "documentId": "loan_document_067",
+    "loanId": "loan_009",
+    "tenantId": "tenant_003",
+    "extractedFields": {
+      "employerName": "Olentangy Marketing Co (Mock)",
+      "grossMonthlyIncome": 7400,
+      "payFrequency": "BI_WEEKLY"
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "borrower.monthlyIncome",
+        "suggestedValue": 7400,
+        "currentValue": 7400,
+        "reference": "Page 1 - Gross pay (annualized / 12)"
+      }
+    ],
+    "fraudSignals": ["EMPLOYER_NAME_MISMATCH_WITH_VOE", "ROUND_DOLLAR_DEPOSITS"],
+    "completenessScore": 0.72,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_032",
+    "aiExecutionLogId": "ai_exec_026",
+    "extractedAt": "2026-08-31T15:03:00Z"
+  },
+  {
+    "id": "doc_extraction_027",
+    "documentId": "loan_document_068",
+    "loanId": "loan_009",
+    "tenantId": "tenant_003",
+    "extractedFields": {
+      "employerName": "Olentangy Marketing Co (Mock)",
+      "annualWages": 88800,
+      "taxYear": 2025
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "borrower.monthlyIncome",
+        "suggestedValue": 7400,
+        "currentValue": 7400,
+        "reference": "Box 1 - Wages / 12"
+      }
+    ],
+    "fraudSignals": ["EMPLOYER_NAME_MISMATCH_WITH_VOE", "ROUND_DOLLAR_DEPOSITS"],
+    "completenessScore": 0.72,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_032",
+    "aiExecutionLogId": "ai_exec_027",
+    "extractedAt": "2026-09-01T00:03:00Z"
+  },
+  {
+    "id": "doc_extraction_028",
+    "documentId": "loan_document_069",
+    "loanId": "loan_009",
+    "tenantId": "tenant_003",
+    "extractedFields": {
+      "endingBalance": 64240,
+      "averageDailyBalance": 48720,
+      "largeDepositsCount": 0,
+      "monthsCovered": 2
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "loan.verifiedAssets",
+        "suggestedValue": 64240,
+        "reference": "Statement page 1 - ending balance"
+      }
+    ],
+    "fraudSignals": ["EMPLOYER_NAME_MISMATCH_WITH_VOE", "ROUND_DOLLAR_DEPOSITS"],
+    "completenessScore": 0.72,
+    "reviewStatus": "FLAGGED_FOR_REVIEW",
+    "reviewedByUserId": null,
+    "aiExecutionLogId": "ai_exec_028",
+    "extractedAt": "2026-09-01T09:03:00Z"
+  },
+  {
+    "id": "doc_extraction_029",
+    "documentId": "loan_document_078",
+    "loanId": "loan_010",
+    "tenantId": "tenant_003",
+    "extractedFields": {
+      "employerName": "Westerville Fitness (Mock)",
+      "grossMonthlyIncome": 6100,
+      "payFrequency": "BI_WEEKLY"
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "borrower.monthlyIncome",
+        "suggestedValue": 6100,
+        "currentValue": 6100,
+        "reference": "Page 1 - Gross pay (annualized / 12)"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_032",
+    "aiExecutionLogId": "ai_exec_029",
+    "extractedAt": "2026-08-09T00:03:00Z"
+  },
+  {
+    "id": "doc_extraction_030",
+    "documentId": "loan_document_079",
+    "loanId": "loan_010",
+    "tenantId": "tenant_003",
+    "extractedFields": {
+      "employerName": "Westerville Fitness (Mock)",
+      "annualWages": 73200,
+      "taxYear": 2025
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "borrower.monthlyIncome",
+        "suggestedValue": 6100,
+        "currentValue": 6100,
+        "reference": "Box 1 - Wages / 12"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_032",
+    "aiExecutionLogId": "ai_exec_030",
+    "extractedAt": "2026-08-09T09:03:00Z"
+  },
+  {
+    "id": "doc_extraction_031",
+    "documentId": "loan_document_080",
+    "loanId": "loan_010",
+    "tenantId": "tenant_003",
+    "extractedFields": {
+      "endingBalance": 15760,
+      "averageDailyBalance": 8280,
+      "largeDepositsCount": 0,
+      "monthsCovered": 2
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "loan.verifiedAssets",
+        "suggestedValue": 15760,
+        "reference": "Statement page 1 - ending balance"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_032",
+    "aiExecutionLogId": "ai_exec_031",
+    "extractedAt": "2026-08-07T21:03:00Z"
+  },
+  {
+    "id": "doc_extraction_032",
+    "documentId": "loan_document_088",
+    "loanId": "loan_011",
+    "tenantId": "tenant_003",
+    "extractedFields": {
+      "employerName": "Ohio Valley Rail (Mock)",
+      "grossMonthlyIncome": 8900,
+      "payFrequency": "BI_WEEKLY"
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "borrower.monthlyIncome",
+        "suggestedValue": 8900,
+        "currentValue": 8900,
+        "reference": "Page 1 - Gross pay (annualized / 12)"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_032",
+    "aiExecutionLogId": "ai_exec_032",
+    "extractedAt": "2026-04-26T00:03:00Z"
+  },
+  {
+    "id": "doc_extraction_033",
+    "documentId": "loan_document_089",
+    "loanId": "loan_011",
+    "tenantId": "tenant_003",
+    "extractedFields": {
+      "employerName": "Ohio Valley Rail (Mock)",
+      "annualWages": 106800,
+      "taxYear": 2025
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "borrower.monthlyIncome",
+        "suggestedValue": 8900,
+        "currentValue": 8900,
+        "reference": "Box 1 - Wages / 12"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_032",
+    "aiExecutionLogId": "ai_exec_033",
+    "extractedAt": "2026-04-26T09:03:00Z"
+  },
+  {
+    "id": "doc_extraction_034",
+    "documentId": "loan_document_090",
+    "loanId": "loan_011",
+    "tenantId": "tenant_003",
+    "extractedFields": {
+      "endingBalance": 20380,
+      "averageDailyBalance": 9840,
+      "largeDepositsCount": 0,
+      "monthsCovered": 2
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "loan.verifiedAssets",
+        "suggestedValue": 20380,
+        "reference": "Statement page 1 - ending balance"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_032",
+    "aiExecutionLogId": "ai_exec_034",
+    "extractedAt": "2026-04-24T21:03:00Z"
+  },
+  {
+    "id": "doc_extraction_035",
+    "documentId": "loan_document_091",
+    "loanId": "loan_011",
+    "tenantId": "tenant_003",
+    "extractedFields": {
+      "employerName": "Hilliard Clinic (Mock)",
+      "grossMonthlyIncome": 5100,
+      "payFrequency": "BI_WEEKLY"
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "coBorrower.monthlyIncome",
+        "suggestedValue": 5100,
+        "currentValue": 5100,
+        "reference": "Page 1 - Gross pay (annualized / 12)"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_032",
+    "aiExecutionLogId": "ai_exec_035",
+    "extractedAt": "2026-04-25T06:03:00Z"
+  },
+  {
+    "id": "doc_extraction_036",
+    "documentId": "loan_document_092",
+    "loanId": "loan_011",
+    "tenantId": "tenant_003",
+    "extractedFields": {
+      "employerName": "Hilliard Clinic (Mock)",
+      "annualWages": 61200,
+      "taxYear": 2025
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "coBorrower.monthlyIncome",
+        "suggestedValue": 5100,
+        "currentValue": 5100,
+        "reference": "Box 1 - Wages / 12"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_032",
+    "aiExecutionLogId": "ai_exec_036",
+    "extractedAt": "2026-04-25T15:03:00Z"
+  },
+  {
+    "id": "doc_extraction_037",
+    "documentId": "loan_document_093",
+    "loanId": "loan_011",
+    "tenantId": "tenant_003",
+    "extractedFields": {
+      "endingBalance": 16580,
+      "averageDailyBalance": 9840,
+      "largeDepositsCount": 0,
+      "monthsCovered": 2
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "loan.verifiedAssets",
+        "suggestedValue": 16580,
+        "reference": "Statement page 1 - ending balance"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_032",
+    "aiExecutionLogId": "ai_exec_037",
+    "extractedAt": "2026-04-26T00:03:00Z"
+  },
+  {
+    "id": "doc_extraction_038",
+    "documentId": "loan_document_094",
+    "loanId": "loan_011",
+    "tenantId": "tenant_003",
+    "extractedFields": {
+      "employerName": "Retired - pension (Mock)",
+      "grossMonthlyIncome": 2400,
+      "payFrequency": "BI_WEEKLY"
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "coBorrower.monthlyIncome",
+        "suggestedValue": 2400,
+        "currentValue": 2400,
+        "reference": "Page 1 - Gross pay (annualized / 12)"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_032",
+    "aiExecutionLogId": "ai_exec_038",
+    "extractedAt": "2026-04-26T09:03:00Z"
+  },
+  {
+    "id": "doc_extraction_039",
+    "documentId": "loan_document_095",
+    "loanId": "loan_011",
+    "tenantId": "tenant_003",
+    "extractedFields": {
+      "employerName": "Retired - pension (Mock)",
+      "annualWages": 28800,
+      "taxYear": 2025
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "coBorrower.monthlyIncome",
+        "suggestedValue": 2400,
+        "currentValue": 2400,
+        "reference": "Box 1 - Wages / 12"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_032",
+    "aiExecutionLogId": "ai_exec_039",
+    "extractedAt": "2026-04-24T21:03:00Z"
+  },
+  {
+    "id": "doc_extraction_040",
+    "documentId": "loan_document_096",
+    "loanId": "loan_011",
+    "tenantId": "tenant_003",
+    "extractedFields": {
+      "endingBalance": 13880,
+      "averageDailyBalance": 9840,
+      "largeDepositsCount": 0,
+      "monthsCovered": 2
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "loan.verifiedAssets",
+        "suggestedValue": 13880,
+        "reference": "Statement page 1 - ending balance"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_032",
+    "aiExecutionLogId": "ai_exec_040",
+    "extractedAt": "2026-04-25T06:03:00Z"
+  },
+  {
+    "id": "doc_extraction_041",
+    "documentId": "loan_document_097",
+    "loanId": "loan_011",
+    "tenantId": "tenant_003",
+    "extractedFields": {
+      "employerName": "Grove City Bakery (Mock)",
+      "grossMonthlyIncome": 3000,
+      "payFrequency": "BI_WEEKLY"
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "coBorrower.monthlyIncome",
+        "suggestedValue": 3000,
+        "currentValue": 3000,
+        "reference": "Page 1 - Gross pay (annualized / 12)"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_032",
+    "aiExecutionLogId": "ai_exec_041",
+    "extractedAt": "2026-04-25T15:03:00Z"
+  },
+  {
+    "id": "doc_extraction_042",
+    "documentId": "loan_document_098",
+    "loanId": "loan_011",
+    "tenantId": "tenant_003",
+    "extractedFields": {
+      "employerName": "Grove City Bakery (Mock)",
+      "annualWages": 36000,
+      "taxYear": 2025
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "coBorrower.monthlyIncome",
+        "suggestedValue": 3000,
+        "currentValue": 3000,
+        "reference": "Box 1 - Wages / 12"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_032",
+    "aiExecutionLogId": "ai_exec_042",
+    "extractedAt": "2026-04-26T00:03:00Z"
+  },
+  {
+    "id": "doc_extraction_043",
+    "documentId": "loan_document_099",
+    "loanId": "loan_011",
+    "tenantId": "tenant_003",
+    "extractedFields": {
+      "endingBalance": 14480,
+      "averageDailyBalance": 9840,
+      "largeDepositsCount": 0,
+      "monthsCovered": 2
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "loan.verifiedAssets",
+        "suggestedValue": 14480,
+        "reference": "Statement page 1 - ending balance"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_032",
+    "aiExecutionLogId": "ai_exec_043",
+    "extractedAt": "2026-04-26T09:03:00Z"
+  },
+  {
+    "id": "doc_extraction_044",
+    "documentId": "loan_document_110",
+    "loanId": "loan_012",
+    "tenantId": "tenant_004",
+    "extractedFields": {
+      "employerName": "North Shore Consulting (Mock)",
+      "grossMonthlyIncome": 9800,
+      "payFrequency": "BI_WEEKLY"
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "borrower.monthlyIncome",
+        "suggestedValue": 9800,
+        "currentValue": 9800,
+        "reference": "Page 1 - Gross pay (annualized / 12)"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_043",
+    "aiExecutionLogId": "ai_exec_044",
+    "extractedAt": "2026-10-01T21:03:00Z"
+  },
+  {
+    "id": "doc_extraction_045",
+    "documentId": "loan_document_111",
+    "loanId": "loan_012",
+    "tenantId": "tenant_004",
+    "extractedFields": {
+      "employerName": "North Shore Consulting (Mock)",
+      "annualWages": 117600,
+      "taxYear": 2025
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "borrower.monthlyIncome",
+        "suggestedValue": 9800,
+        "currentValue": 9800,
+        "reference": "Box 1 - Wages / 12"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "PENDING_REVIEW",
+    "reviewedByUserId": null,
+    "aiExecutionLogId": "ai_exec_045",
+    "extractedAt": "2026-10-02T06:03:00Z"
+  },
+  {
+    "id": "doc_extraction_046",
+    "documentId": "loan_document_112",
+    "loanId": "loan_012",
+    "tenantId": "tenant_004",
+    "extractedFields": {
+      "endingBalance": 80640,
+      "averageDailyBalance": 60720,
+      "largeDepositsCount": 0,
+      "monthsCovered": 2
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "loan.verifiedAssets",
+        "suggestedValue": 80640,
+        "reference": "Statement page 1 - ending balance"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "PENDING_REVIEW",
+    "reviewedByUserId": null,
+    "aiExecutionLogId": "ai_exec_046",
+    "extractedAt": "2026-10-02T15:03:00Z"
+  },
+  {
+    "id": "doc_extraction_047",
+    "documentId": "loan_document_114",
+    "loanId": "loan_012",
+    "tenantId": "tenant_004",
+    "extractedFields": {
+      "employerName": "Lakeside Library District (Mock)",
+      "annualWages": 43200,
+      "taxYear": 2025
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "coBorrower.monthlyIncome",
+        "suggestedValue": 3600,
+        "currentValue": 3600,
+        "reference": "Box 1 - Wages / 12"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "ACCEPTED",
+    "reviewedByUserId": "user_043",
+    "aiExecutionLogId": "ai_exec_047",
+    "extractedAt": "2026-10-03T09:03:00Z"
+  },
+  {
+    "id": "doc_extraction_048",
+    "documentId": "loan_document_115",
+    "loanId": "loan_012",
+    "tenantId": "tenant_004",
+    "extractedFields": {
+      "endingBalance": 74440,
+      "averageDailyBalance": 60720,
+      "largeDepositsCount": 0,
+      "monthsCovered": 2
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "loan.verifiedAssets",
+        "suggestedValue": 74440,
+        "reference": "Statement page 1 - ending balance"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "PENDING_REVIEW",
+    "reviewedByUserId": null,
+    "aiExecutionLogId": "ai_exec_048",
+    "extractedAt": "2026-10-01T21:03:00Z"
+  },
+  {
+    "id": "doc_extraction_049",
+    "documentId": "loan_document_126",
+    "loanId": "loan_001",
+    "tenantId": "tenant_001",
+    "extractedFields": {
+      "employerName": "Alpine Ridge Engineering (Mock)",
+      "grossMonthlyIncome": 7800,
+      "payFrequency": "BI_WEEKLY"
+    },
+    "crmFieldSuggestions": [
+      {
+        "crmField": "borrower.monthlyIncome",
+        "suggestedValue": 7800,
+        "currentValue": 7800,
+        "reference": "Page 1 - Gross pay (annualized / 12)"
+      }
+    ],
+    "fraudSignals": [],
+    "completenessScore": 0.96,
+    "reviewStatus": "PENDING_REVIEW",
+    "reviewedByUserId": null,
+    "aiExecutionLogId": "ai_exec_049",
+    "extractedAt": "2026-10-19T22:18:00Z"
+  }
+]

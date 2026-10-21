@@ -1,0 +1,53 @@
+[
+  {
+    "id": "attendance_correction_001",
+    "attendanceRecordId": "attendance_031",
+    "tenantId": "tenant_001",
+    "requestedByUserId": "user_014",
+    "reason": "Forgot to clock out",
+    "previousValues": {
+      "checkOutAt": null
+    },
+    "requestedValues": {
+      "checkOutAt": "2026-10-14T23:50:00Z"
+    },
+    "status": "PENDING",
+    "approverUserId": "user_010",
+    "requestedAt": "2026-10-15T14:00:00Z",
+    "decidedAt": null
+  },
+  {
+    "id": "attendance_correction_002",
+    "attendanceRecordId": "attendance_051",
+    "tenantId": "tenant_002",
+    "requestedByUserId": "user_021",
+    "reason": "Clock-in failed on mobile app",
+    "previousValues": {
+      "checkInAt": "2026-10-13T15:03:00Z"
+    },
+    "requestedValues": {
+      "checkInAt": "2026-10-13T15:00:00Z"
+    },
+    "status": "APPROVED",
+    "approverUserId": "user_020",
+    "requestedAt": "2026-10-14T14:00:00Z",
+    "decidedAt": "2026-10-15T15:00:00Z"
+  },
+  {
+    "id": "attendance_correction_003",
+    "attendanceRecordId": "attendance_081",
+    "tenantId": "tenant_003",
+    "requestedByUserId": "user_031",
+    "reason": "Requested remote status",
+    "previousValues": {
+      "status": "PRESENT"
+    },
+    "requestedValues": {
+      "status": "REMOTE"
+    },
+    "status": "REJECTED",
+    "approverUserId": "user_035",
+    "requestedAt": "2026-10-16T14:00:00Z",
+    "decidedAt": "2026-10-17T15:00:00Z"
+  }
+]

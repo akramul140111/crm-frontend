@@ -1,0 +1,58 @@
+[
+  {
+    "id": "open_house_001",
+    "tenantId": "tenant_002",
+    "propertyId": "property_002",
+    "listingId": "listing_002",
+    "hostUserId": "user_021",
+    "startsAt": "2026-10-04T18:00:00Z",
+    "endsAt": "2026-10-04T21:00:00Z",
+    "status": "COMPLETED",
+    "tabletModeEnabled": true,
+    "marketingCampaignId": null,
+    "followUpTemplateId": "comm_template_016",
+    "signInCount": 2
+  },
+  {
+    "id": "open_house_002",
+    "tenantId": "tenant_005",
+    "propertyId": "property_014",
+    "listingId": "listing_014",
+    "hostUserId": "user_051",
+    "startsAt": "2026-10-11T18:00:00Z",
+    "endsAt": "2026-10-11T21:00:00Z",
+    "status": "COMPLETED",
+    "tabletModeEnabled": true,
+    "marketingCampaignId": null,
+    "followUpTemplateId": null,
+    "signInCount": 3
+  },
+  {
+    "id": "open_house_003",
+    "tenantId": "tenant_004",
+    "propertyId": "property_011",
+    "listingId": "listing_011",
+    "hostUserId": "user_042",
+    "startsAt": "2026-10-18T18:00:00Z",
+    "endsAt": "2026-10-18T21:00:00Z",
+    "status": "COMPLETED",
+    "tabletModeEnabled": true,
+    "marketingCampaignId": null,
+    "followUpTemplateId": null,
+    "signInCount": 2
+  },
+  {
+    "id": "open_house_004",
+    "tenantId": "tenant_002",
+    "propertyId": "property_002",
+    "listingId": "listing_002",
+    "hostUserId": "user_021",
+    "startsAt": "2026-10-25T18:00:00Z",
+    "endsAt": "2026-10-25T21:00:00Z",
+    "status": "SCHEDULED",
+    "tabletModeEnabled": true,
+    "marketingCampaignId": "campaign_004",
+    "followUpTemplateId": "comm_template_016",
+    "signInCount": 0
+  }
+]

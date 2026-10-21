@@ -1,0 +1,1168 @@
+[
+  {
+    "id": "task_history_001",
+    "taskId": "task_017",
+    "tenantId": "tenant_003",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-05-19T16:00:00Z"
+  },
+  {
+    "id": "task_history_002",
+    "taskId": "task_058",
+    "tenantId": "tenant_002",
+    "event": "CREATED",
+    "actorUserId": "user_021",
+    "details": {
+      "status": "NEW",
+      "origin": "REALTOR"
+    },
+    "occurredAt": "2026-05-23T15:00:00Z"
+  },
+  {
+    "id": "task_history_003",
+    "taskId": "task_019",
+    "tenantId": "tenant_003",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-05-27T16:00:00Z"
+  },
+  {
+    "id": "task_history_004",
+    "taskId": "task_017",
+    "tenantId": "tenant_003",
+    "event": "COMPLETED",
+    "actorUserId": "user_032",
+    "details": {
+      "completedVia": "FEATURE"
+    },
+    "occurredAt": "2026-05-27T18:00:00Z"
+  },
+  {
+    "id": "task_history_005",
+    "taskId": "task_019",
+    "tenantId": "tenant_003",
+    "event": "COMPLETED",
+    "actorUserId": "user_034",
+    "details": {
+      "completedVia": "FEATURE"
+    },
+    "occurredAt": "2026-06-04T18:00:00Z"
+  },
+  {
+    "id": "task_history_006",
+    "taskId": "task_018",
+    "tenantId": "tenant_003",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-06-17T16:00:00Z"
+  },
+  {
+    "id": "task_history_007",
+    "taskId": "task_018",
+    "tenantId": "tenant_003",
+    "event": "COMPLETED",
+    "actorUserId": "user_034",
+    "details": {
+      "completedVia": "FEATURE"
+    },
+    "occurredAt": "2026-06-25T18:00:00Z"
+  },
+  {
+    "id": "task_history_008",
+    "taskId": "task_026",
+    "tenantId": "tenant_003",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-06-30T20:00:00Z"
+  },
+  {
+    "id": "task_history_009",
+    "taskId": "task_027",
+    "tenantId": "tenant_003",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-06-30T20:00:00Z"
+  },
+  {
+    "id": "task_history_010",
+    "taskId": "task_028",
+    "tenantId": "tenant_003",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-06-30T20:00:00Z"
+  },
+  {
+    "id": "task_history_011",
+    "taskId": "task_008",
+    "tenantId": "tenant_001",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-07-11T16:00:00Z"
+  },
+  {
+    "id": "task_history_012",
+    "taskId": "task_008",
+    "tenantId": "tenant_001",
+    "event": "COMPLETED",
+    "actorUserId": "user_014",
+    "details": {
+      "completedVia": "FEATURE"
+    },
+    "occurredAt": "2026-07-19T18:00:00Z"
+  },
+  {
+    "id": "task_history_013",
+    "taskId": "task_059",
+    "tenantId": "tenant_001",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-07-25T15:00:00Z"
+  },
+  {
+    "id": "task_history_014",
+    "taskId": "task_009",
+    "tenantId": "tenant_001",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-07-30T16:00:00Z"
+  },
+  {
+    "id": "task_history_015",
+    "taskId": "task_059",
+    "tenantId": "tenant_001",
+    "event": "CANCELLED",
+    "actorUserId": "user_014",
+    "details": {
+      "reason": "Loan withdrawn"
+    },
+    "occurredAt": "2026-07-30T16:30:00Z"
+  },
+  {
+    "id": "task_history_016",
+    "taskId": "task_027",
+    "tenantId": "tenant_003",
+    "event": "COMPLETED",
+    "actorUserId": "user_031",
+    "details": {
+      "completedVia": "TASK"
+    },
+    "occurredAt": "2026-07-30T17:00:00Z"
+  },
+  {
+    "id": "task_history_017",
+    "taskId": "task_009",
+    "tenantId": "tenant_001",
+    "event": "COMPLETED",
+    "actorUserId": "user_014",
+    "details": {
+      "completedVia": "FEATURE"
+    },
+    "occurredAt": "2026-08-07T18:00:00Z"
+  },
+  {
+    "id": "task_history_018",
+    "taskId": "task_023",
+    "tenantId": "tenant_001",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-08-14T20:00:00Z"
+  },
+  {
+    "id": "task_history_019",
+    "taskId": "task_024",
+    "tenantId": "tenant_001",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-08-14T20:00:00Z"
+  },
+  {
+    "id": "task_history_020",
+    "taskId": "task_025",
+    "tenantId": "tenant_001",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-08-14T20:00:00Z"
+  },
+  {
+    "id": "task_history_021",
+    "taskId": "task_026",
+    "tenantId": "tenant_003",
+    "event": "COMPLETED",
+    "actorUserId": "user_031",
+    "details": {
+      "completedVia": "TASK"
+    },
+    "occurredAt": "2026-08-29T17:00:00Z"
+  },
+  {
+    "id": "task_history_022",
+    "taskId": "task_062",
+    "tenantId": "tenant_006",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "ADMIN"
+    },
+    "occurredAt": "2026-09-01T06:00:00Z"
+  },
+  {
+    "id": "task_history_023",
+    "taskId": "task_005",
+    "tenantId": "tenant_001",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-09-11T16:00:00Z"
+  },
+  {
+    "id": "task_history_024",
+    "taskId": "task_024",
+    "tenantId": "tenant_001",
+    "event": "COMPLETED",
+    "actorUserId": "user_012",
+    "details": {
+      "completedVia": "TASK"
+    },
+    "occurredAt": "2026-09-13T17:00:00Z"
+  },
+  {
+    "id": "task_history_025",
+    "taskId": "task_005",
+    "tenantId": "tenant_001",
+    "event": "COMPLETED",
+    "actorUserId": "user_014",
+    "details": {
+      "completedVia": "FEATURE"
+    },
+    "occurredAt": "2026-09-19T18:00:00Z"
+  },
+  {
+    "id": "task_history_026",
+    "taskId": "task_035",
+    "tenantId": "tenant_001",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-09-20T15:00:00Z"
+  },
+  {
+    "id": "task_history_027",
+    "taskId": "task_035",
+    "tenantId": "tenant_001",
+    "event": "COMPLETED",
+    "actorUserId": "user_014",
+    "details": {
+      "completedVia": "FEATURE"
+    },
+    "occurredAt": "2026-09-21T17:00:00Z"
+  },
+  {
+    "id": "task_history_028",
+    "taskId": "task_022",
+    "tenantId": "tenant_003",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "SYSTEM_GENERATED"
+    },
+    "occurredAt": "2026-09-22T16:00:00Z"
+  },
+  {
+    "id": "task_history_029",
+    "taskId": "task_006",
+    "tenantId": "tenant_001",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-09-26T16:00:00Z"
+  },
+  {
+    "id": "task_history_030",
+    "taskId": "task_015",
+    "tenantId": "tenant_003",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-09-26T16:00:00Z"
+  },
+  {
+    "id": "task_history_031",
+    "taskId": "task_049",
+    "tenantId": "tenant_001",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "HR"
+    },
+    "occurredAt": "2026-09-27T06:00:00Z"
+  },
+  {
+    "id": "task_history_032",
+    "taskId": "task_049",
+    "tenantId": "tenant_001",
+    "event": "COMPLETED",
+    "actorUserId": "user_010",
+    "details": {
+      "completedVia": "TASK"
+    },
+    "occurredAt": "2026-09-28T21:00:00Z"
+  },
+  {
+    "id": "task_history_033",
+    "taskId": "task_047",
+    "tenantId": "tenant_003",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "ADMIN"
+    },
+    "occurredAt": "2026-10-01T06:00:00Z"
+  },
+  {
+    "id": "task_history_034",
+    "taskId": "task_051",
+    "tenantId": "tenant_002",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MARKETING"
+    },
+    "occurredAt": "2026-10-01T06:00:00Z"
+  },
+  {
+    "id": "task_history_035",
+    "taskId": "task_056",
+    "tenantId": "tenant_003",
+    "event": "CREATED",
+    "actorUserId": "user_030",
+    "details": {
+      "status": "NEW",
+      "origin": "ADMIN"
+    },
+    "occurredAt": "2026-10-01T14:00:00Z"
+  },
+  {
+    "id": "task_history_036",
+    "taskId": "task_034",
+    "tenantId": "tenant_002",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "REALTOR"
+    },
+    "occurredAt": "2026-10-02T15:00:00Z"
+  },
+  {
+    "id": "task_history_037",
+    "taskId": "task_047",
+    "tenantId": "tenant_003",
+    "event": "COMPLETED",
+    "actorUserId": "user_035",
+    "details": {
+      "completedVia": "TASK"
+    },
+    "occurredAt": "2026-10-02T21:00:00Z"
+  },
+  {
+    "id": "task_history_038",
+    "taskId": "task_051",
+    "tenantId": "tenant_002",
+    "event": "COMPLETED",
+    "actorUserId": "user_020",
+    "details": {
+      "completedVia": "TASK"
+    },
+    "occurredAt": "2026-10-02T21:00:00Z"
+  },
+  {
+    "id": "task_history_039",
+    "taskId": "task_016",
+    "tenantId": "tenant_003",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-10-03T16:00:00Z"
+  },
+  {
+    "id": "task_history_040",
+    "taskId": "task_006",
+    "tenantId": "tenant_001",
+    "event": "COMPLETED",
+    "actorUserId": "user_014",
+    "details": {
+      "completedVia": "FEATURE"
+    },
+    "occurredAt": "2026-10-04T18:00:00Z"
+  },
+  {
+    "id": "task_history_041",
+    "taskId": "task_015",
+    "tenantId": "tenant_003",
+    "event": "COMPLETED",
+    "actorUserId": "user_034",
+    "details": {
+      "completedVia": "FEATURE"
+    },
+    "occurredAt": "2026-10-04T18:00:00Z"
+  },
+  {
+    "id": "task_history_042",
+    "taskId": "task_036",
+    "tenantId": "tenant_002",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "REALTOR"
+    },
+    "occurredAt": "2026-10-04T18:00:00Z"
+  },
+  {
+    "id": "task_history_043",
+    "taskId": "task_036",
+    "tenantId": "tenant_002",
+    "event": "COMPLETED",
+    "actorUserId": "user_021",
+    "details": {
+      "completedVia": "TASK"
+    },
+    "occurredAt": "2026-10-05T14:00:00Z"
+  },
+  {
+    "id": "task_history_044",
+    "taskId": "task_004",
+    "tenantId": "tenant_001",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-10-06T16:00:00Z"
+  },
+  {
+    "id": "task_history_045",
+    "taskId": "task_014",
+    "tenantId": "tenant_003",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-10-07T16:00:00Z"
+  },
+  {
+    "id": "task_history_046",
+    "taskId": "task_063",
+    "tenantId": "tenant_007",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "SYSTEM_GENERATED"
+    },
+    "occurredAt": "2026-10-08T04:05:00Z"
+  },
+  {
+    "id": "task_history_047",
+    "taskId": "task_002",
+    "tenantId": "tenant_001",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-10-08T16:00:00Z"
+  },
+  {
+    "id": "task_history_048",
+    "taskId": "task_064",
+    "tenantId": "tenant_002",
+    "event": "CREATED",
+    "actorUserId": "user_021",
+    "details": {
+      "status": "NEW",
+      "origin": "REALTOR"
+    },
+    "occurredAt": "2026-10-08T18:00:00Z"
+  },
+  {
+    "id": "task_history_049",
+    "taskId": "task_021",
+    "tenantId": "tenant_004",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-10-09T16:00:00Z"
+  },
+  {
+    "id": "task_history_050",
+    "taskId": "task_064",
+    "tenantId": "tenant_002",
+    "event": "COMPLETED",
+    "actorUserId": "user_021",
+    "details": {
+      "completedVia": "TASK"
+    },
+    "occurredAt": "2026-10-09T16:00:00Z"
+  },
+  {
+    "id": "task_history_051",
+    "taskId": "task_010",
+    "tenantId": "tenant_003",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-10-10T16:00:00Z"
+  },
+  {
+    "id": "task_history_052",
+    "taskId": "task_054",
+    "tenantId": "tenant_001",
+    "event": "CREATED",
+    "actorUserId": "user_010",
+    "details": {
+      "status": "NEW",
+      "origin": "ADMIN"
+    },
+    "occurredAt": "2026-10-12T15:00:00Z"
+  },
+  {
+    "id": "task_history_053",
+    "taskId": "task_065",
+    "tenantId": "tenant_005",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MARKETING"
+    },
+    "occurredAt": "2026-10-12T15:00:00Z"
+  },
+  {
+    "id": "task_history_054",
+    "taskId": "task_003",
+    "tenantId": "tenant_001",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-10-12T16:00:00Z"
+  },
+  {
+    "id": "task_history_055",
+    "taskId": "task_012",
+    "tenantId": "tenant_003",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-10-12T16:00:00Z"
+  },
+  {
+    "id": "task_history_056",
+    "taskId": "task_020",
+    "tenantId": "tenant_001",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-10-12T16:00:00Z"
+  },
+  {
+    "id": "task_history_057",
+    "taskId": "task_016",
+    "tenantId": "tenant_003",
+    "event": "MARKED_OVERDUE",
+    "actorUserId": null,
+    "details": {
+      "dueAt": "2026-10-12T21:00:00Z"
+    },
+    "occurredAt": "2026-10-12T21:01:00Z"
+  },
+  {
+    "id": "task_history_058",
+    "taskId": "task_041",
+    "tenantId": "tenant_001",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "AI_GENERATED"
+    },
+    "occurredAt": "2026-10-13T06:30:00Z"
+  },
+  {
+    "id": "task_history_059",
+    "taskId": "task_029",
+    "tenantId": "tenant_004",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "REALTOR"
+    },
+    "occurredAt": "2026-10-13T15:00:00Z"
+  },
+  {
+    "id": "task_history_060",
+    "taskId": "task_023",
+    "tenantId": "tenant_001",
+    "event": "COMPLETED",
+    "actorUserId": "user_012",
+    "details": {
+      "completedVia": "TASK"
+    },
+    "occurredAt": "2026-10-13T17:00:00Z"
+  },
+  {
+    "id": "task_history_061",
+    "taskId": "task_007",
+    "tenantId": "tenant_001",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-10-14T16:00:00Z"
+  },
+  {
+    "id": "task_history_062",
+    "taskId": "task_041",
+    "tenantId": "tenant_001",
+    "event": "COMPLETED",
+    "actorUserId": "user_012",
+    "details": {
+      "completedVia": "TASK"
+    },
+    "occurredAt": "2026-10-14T17:00:00Z"
+  },
+  {
+    "id": "task_history_063",
+    "taskId": "task_004",
+    "tenantId": "tenant_001",
+    "event": "COMPLETED",
+    "actorUserId": "user_014",
+    "details": {
+      "completedVia": "FEATURE"
+    },
+    "occurredAt": "2026-10-14T18:00:00Z"
+  },
+  {
+    "id": "task_history_064",
+    "taskId": "task_045",
+    "tenantId": "tenant_002",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "REALTOR"
+    },
+    "occurredAt": "2026-10-15T06:00:00Z"
+  },
+  {
+    "id": "task_history_065",
+    "taskId": "task_011",
+    "tenantId": "tenant_003",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-10-15T16:00:00Z"
+  },
+  {
+    "id": "task_history_066",
+    "taskId": "task_053",
+    "tenantId": "tenant_001",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "HR"
+    },
+    "occurredAt": "2026-10-15T16:00:00Z"
+  },
+  {
+    "id": "task_history_067",
+    "taskId": "task_063",
+    "tenantId": "tenant_007",
+    "event": "MARKED_OVERDUE",
+    "actorUserId": null,
+    "details": {
+      "dueAt": "2026-10-15T22:00:00Z"
+    },
+    "occurredAt": "2026-10-15T22:01:00Z"
+  },
+  {
+    "id": "task_history_068",
+    "taskId": "task_057",
+    "tenantId": "tenant_001",
+    "event": "CREATED",
+    "actorUserId": "user_012",
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-10-16T15:00:00Z"
+  },
+  {
+    "id": "task_history_069",
+    "taskId": "task_013",
+    "tenantId": "tenant_003",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-10-16T16:00:00Z"
+  },
+  {
+    "id": "task_history_070",
+    "taskId": "task_038",
+    "tenantId": "tenant_001",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "AI_GENERATED"
+    },
+    "occurredAt": "2026-10-16T19:35:00Z"
+  },
+  {
+    "id": "task_history_071",
+    "taskId": "task_045",
+    "tenantId": "tenant_002",
+    "event": "COMPLETED",
+    "actorUserId": "user_021",
+    "details": {
+      "completedVia": "TASK"
+    },
+    "occurredAt": "2026-10-16T21:00:00Z"
+  },
+  {
+    "id": "task_history_072",
+    "taskId": "task_014",
+    "tenantId": "tenant_003",
+    "event": "MARKED_OVERDUE",
+    "actorUserId": null,
+    "details": {
+      "dueAt": "2026-10-16T21:00:00Z"
+    },
+    "occurredAt": "2026-10-16T21:01:00Z"
+  },
+  {
+    "id": "task_history_073",
+    "taskId": "task_038",
+    "tenantId": "tenant_001",
+    "event": "COMPLETED",
+    "actorUserId": "user_012",
+    "details": {
+      "completedVia": "FEATURE"
+    },
+    "occurredAt": "2026-10-17T15:10:00Z"
+  },
+  {
+    "id": "task_history_074",
+    "taskId": "task_040",
+    "tenantId": "tenant_001",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "AI_GENERATED"
+    },
+    "occurredAt": "2026-10-17T15:30:00Z"
+  },
+  {
+    "id": "task_history_075",
+    "taskId": "task_057",
+    "tenantId": "tenant_001",
+    "event": "SNOOZED",
+    "actorUserId": "user_012",
+    "details": {
+      "snoozeOption": "NEXT_BUSINESS_DAY",
+      "until": "2026-10-21T13:00:00Z"
+    },
+    "occurredAt": "2026-10-17T17:00:00Z"
+  },
+  {
+    "id": "task_history_076",
+    "taskId": "task_032",
+    "tenantId": "tenant_002",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "REALTOR"
+    },
+    "occurredAt": "2026-10-17T18:10:00Z"
+  },
+  {
+    "id": "task_history_077",
+    "taskId": "task_002",
+    "tenantId": "tenant_001",
+    "event": "MARKED_OVERDUE",
+    "actorUserId": null,
+    "details": {
+      "dueAt": "2026-10-17T21:00:00Z"
+    },
+    "occurredAt": "2026-10-17T21:01:00Z"
+  },
+  {
+    "id": "task_history_078",
+    "taskId": "task_043",
+    "tenantId": "tenant_001",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-10-18T06:00:00Z"
+  },
+  {
+    "id": "task_history_079",
+    "taskId": "task_029",
+    "tenantId": "tenant_004",
+    "event": "ESCALATED",
+    "actorUserId": null,
+    "details": {
+      "reason": "Overdue past SLA"
+    },
+    "occurredAt": "2026-10-18T15:00:00Z"
+  },
+  {
+    "id": "task_history_080",
+    "taskId": "task_001",
+    "tenantId": "tenant_001",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-10-18T16:00:00Z"
+  },
+  {
+    "id": "task_history_081",
+    "taskId": "task_040",
+    "tenantId": "tenant_001",
+    "event": "COMPLETED",
+    "actorUserId": "user_015",
+    "details": {
+      "completedVia": "TASK"
+    },
+    "occurredAt": "2026-10-18T16:00:00Z"
+  },
+  {
+    "id": "task_history_082",
+    "taskId": "task_055",
+    "tenantId": "tenant_002",
+    "event": "CREATED",
+    "actorUserId": "user_021",
+    "details": {
+      "status": "NEW",
+      "origin": "MARKETING"
+    },
+    "occurredAt": "2026-10-18T16:00:00Z"
+  },
+  {
+    "id": "task_history_083",
+    "taskId": "task_033",
+    "tenantId": "tenant_004",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "REALTOR"
+    },
+    "occurredAt": "2026-10-18T19:05:00Z"
+  },
+  {
+    "id": "task_history_084",
+    "taskId": "task_021",
+    "tenantId": "tenant_004",
+    "event": "MARKED_OVERDUE",
+    "actorUserId": null,
+    "details": {
+      "dueAt": "2026-10-18T21:00:00Z"
+    },
+    "occurredAt": "2026-10-18T21:01:00Z"
+  },
+  {
+    "id": "task_history_085",
+    "taskId": "task_039",
+    "tenantId": "tenant_001",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "AI_GENERATED"
+    },
+    "occurredAt": "2026-10-19T13:02:00Z"
+  },
+  {
+    "id": "task_history_086",
+    "taskId": "task_030",
+    "tenantId": "tenant_002",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "REALTOR"
+    },
+    "occurredAt": "2026-10-19T14:06:00Z"
+  },
+  {
+    "id": "task_history_087",
+    "taskId": "task_042",
+    "tenantId": "tenant_002",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "AI_GENERATED"
+    },
+    "occurredAt": "2026-10-19T14:06:00Z"
+  },
+  {
+    "id": "task_history_088",
+    "taskId": "task_037",
+    "tenantId": "tenant_002",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "REALTOR"
+    },
+    "occurredAt": "2026-10-19T15:00:00Z"
+  },
+  {
+    "id": "task_history_089",
+    "taskId": "task_060",
+    "tenantId": "tenant_003",
+    "event": "CREATED",
+    "actorUserId": "user_035",
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-10-19T15:00:00Z"
+  },
+  {
+    "id": "task_history_090",
+    "taskId": "task_039",
+    "tenantId": "tenant_001",
+    "event": "COMPLETED",
+    "actorUserId": "user_013",
+    "details": {
+      "completedVia": "FEATURE"
+    },
+    "occurredAt": "2026-10-19T17:05:00Z"
+  },
+  {
+    "id": "task_history_091",
+    "taskId": "task_042",
+    "tenantId": "tenant_002",
+    "event": "COMPLETED",
+    "actorUserId": "user_022",
+    "details": {
+      "completedVia": "TASK"
+    },
+    "occurredAt": "2026-10-19T17:05:00Z"
+  },
+  {
+    "id": "task_history_092",
+    "taskId": "task_031",
+    "tenantId": "tenant_002",
+    "event": "CREATED",
+    "actorUserId": "user_022",
+    "details": {
+      "status": "NEW",
+      "origin": "REALTOR"
+    },
+    "occurredAt": "2026-10-19T18:05:00Z"
+  },
+  {
+    "id": "task_history_093",
+    "taskId": "task_043",
+    "tenantId": "tenant_001",
+    "event": "COMPLETED",
+    "actorUserId": "user_011",
+    "details": {
+      "completedVia": "TASK"
+    },
+    "occurredAt": "2026-10-19T21:00:00Z"
+  },
+  {
+    "id": "task_history_094",
+    "taskId": "task_010",
+    "tenantId": "tenant_003",
+    "event": "MARKED_OVERDUE",
+    "actorUserId": null,
+    "details": {
+      "dueAt": "2026-10-19T21:00:00Z"
+    },
+    "occurredAt": "2026-10-19T21:01:00Z"
+  },
+  {
+    "id": "task_history_095",
+    "taskId": "task_044",
+    "tenantId": "tenant_001",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "task_history_096",
+    "taskId": "task_046",
+    "tenantId": "tenant_002",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "REALTOR"
+    },
+    "occurredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "task_history_097",
+    "taskId": "task_048",
+    "tenantId": "tenant_003",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "ADMIN"
+    },
+    "occurredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "task_history_098",
+    "taskId": "task_050",
+    "tenantId": "tenant_001",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "HR"
+    },
+    "occurredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "task_history_099",
+    "taskId": "task_052",
+    "tenantId": "tenant_002",
+    "event": "CREATED",
+    "actorUserId": null,
+    "details": {
+      "status": "NEW",
+      "origin": "MARKETING"
+    },
+    "occurredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "task_history_100",
+    "taskId": "task_061",
+    "tenantId": "tenant_001",
+    "event": "CREATED",
+    "actorUserId": "user_012",
+    "details": {
+      "status": "NEW",
+      "origin": "MORTGAGE"
+    },
+    "occurredAt": "2026-10-20T13:30:00Z"
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "tag_001",
+    "tenantId": null,
+    "name": "Buyer",
+    "category": "LEAD_TYPE",
+    "isSystem": true,
+    "color": "#2563EB"
+  },
+  {
+    "id": "tag_002",
+    "tenantId": null,
+    "name": "Co-Buyer",
+    "category": "LEAD_TYPE",
+    "isSystem": true,
+    "color": "#60A5FA"
+  },
+  {
+    "id": "tag_003",
+    "tenantId": null,
+    "name": "Seller",
+    "category": "LEAD_TYPE",
+    "isSystem": true,
+    "color": "#16A34A"
+  },
+  {
+    "id": "tag_004",
+    "tenantId": null,
+    "name": "Co-Seller",
+    "category": "LEAD_TYPE",
+    "isSystem": true,
+    "color": "#4ADE80"
+  },
+  {
+    "id": "tag_005",
+    "tenantId": null,
+    "name": "Mortgage Broker (LO)",
+    "category": "LEAD_TYPE",
+    "isSystem": true,
+    "color": "#7C3AED"
+  },
+  {
+    "id": "tag_006",
+    "tenantId": null,
+    "name": "Hot",
+    "category": "TEMPERATURE",
+    "isSystem": true,
+    "color": "#DC2626"
+  },
+  {
+    "id": "tag_007",
+    "tenantId": null,
+    "name": "Warm",
+    "category": "TEMPERATURE",
+    "isSystem": true,
+    "color": "#F59E0B"
+  },
+  {
+    "id": "tag_008",
+    "tenantId": null,
+    "name": "Cold",
+    "category": "TEMPERATURE",
+    "isSystem": true,
+    "color": "#0EA5E9"
+  },
+  {
+    "id": "tag_009",
+    "tenantId": null,
+    "name": "Dead",
+    "category": "TEMPERATURE",
+    "isSystem": true,
+    "color": "#6B7280"
+  },
+  {
+    "id": "tag_010",
+    "tenantId": null,
+    "name": "Borrower",
+    "category": "LEAD_TYPE",
+    "isSystem": true,
+    "color": "#9333EA"
+  },
+  {
+    "id": "tag_011",
+    "tenantId": null,
+    "name": "Renter",
+    "category": "LEAD_TYPE",
+    "isSystem": true,
+    "color": "#0D9488"
+  },
+  {
+    "id": "tag_012",
+    "tenantId": "tenant_001",
+    "name": "First-Time Buyer",
+    "category": "CUSTOM",
+    "isSystem": false,
+    "color": "#64748B"
+  },
+  {
+    "id": "tag_013",
+    "tenantId": "tenant_001",
+    "name": "Self-Employed",
+    "category": "CUSTOM",
+    "isSystem": false,
+    "color": "#64748B"
+  },
+  {
+    "id": "tag_014",
+    "tenantId": "tenant_001",
+    "name": "Rate Watch",
+    "category": "CUSTOM",
+    "isSystem": false,
+    "color": "#64748B"
+  },
+  {
+    "id": "tag_015",
+    "tenantId": "tenant_002",
+    "name": "Relocation",
+    "category": "CUSTOM",
+    "isSystem": false,
+    "color": "#64748B"
+  },
+  {
+    "id": "tag_016",
+    "tenantId": "tenant_002",
+    "name": "Investor",
+    "category": "CUSTOM",
+    "isSystem": false,
+    "color": "#64748B"
+  },
+  {
+    "id": "tag_017",
+    "tenantId": "tenant_003",
+    "name": "VA Eligible",
+    "category": "CUSTOM",
+    "isSystem": false,
+    "color": "#64748B"
+  },
+  {
+    "id": "tag_018",
+    "tenantId": "tenant_004",
+    "name": "Buy + Finance Bundle",
+    "category": "CUSTOM",
+    "isSystem": false,
+    "color": "#64748B"
+  }
+]

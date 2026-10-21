@@ -1,0 +1,133 @@
+[
+  {
+    "id": "counteroffer_001",
+    "offerId": "offer_001",
+    "tenantId": "tenant_002",
+    "versionNumber": 2,
+    "fromParty": "SELLER",
+    "amount": 432000,
+    "changedTerms": {
+      "closingDate": "2026-11-15",
+      "sellerCredit": 0
+    },
+    "status": "SUPERSEDED",
+    "createdAt": "2026-09-28T18:00:00Z",
+    "respondedAt": "2026-09-29T15:30:00Z"
+  },
+  {
+    "id": "counteroffer_002",
+    "offerId": "offer_001",
+    "tenantId": "tenant_002",
+    "versionNumber": 3,
+    "fromParty": "BUYER",
+    "amount": 428000,
+    "changedTerms": {
+      "inspectionPeriodDays": 7
+    },
+    "status": "ACCEPTED",
+    "createdAt": "2026-09-29T15:30:00Z",
+    "respondedAt": "2026-09-30T14:00:00Z"
+  },
+  {
+    "id": "counteroffer_003",
+    "offerId": "offer_002",
+    "tenantId": "tenant_002",
+    "versionNumber": 2,
+    "fromParty": "SELLER",
+    "amount": 485000,
+    "changedTerms": {
+      "closingDate": "2026-11-19",
+      "sellerCredit": 0
+    },
+    "status": "SUPERSEDED",
+    "createdAt": "2026-10-02T17:00:00Z",
+    "respondedAt": "2026-10-03T16:00:00Z"
+  },
+  {
+    "id": "counteroffer_004",
+    "offerId": "offer_002",
+    "tenantId": "tenant_002",
+    "versionNumber": 3,
+    "fromParty": "BUYER",
+    "amount": 482000,
+    "changedTerms": {
+      "inspectionPeriodDays": 7
+    },
+    "status": "ACCEPTED",
+    "createdAt": "2026-10-03T16:00:00Z",
+    "respondedAt": "2026-10-04T15:00:00Z"
+  },
+  {
+    "id": "counteroffer_005",
+    "offerId": "offer_006",
+    "tenantId": "tenant_002",
+    "versionNumber": 2,
+    "fromParty": "SELLER",
+    "amount": 515000,
+    "changedTerms": {
+      "closingDate": "2026-05-29",
+      "sellerCredit": 0
+    },
+    "status": "SUPERSEDED",
+    "createdAt": "2026-04-11T15:00:00Z",
+    "respondedAt": "2026-04-12T14:00:00Z"
+  },
+  {
+    "id": "counteroffer_006",
+    "offerId": "offer_006",
+    "tenantId": "tenant_002",
+    "versionNumber": 3,
+    "fromParty": "BUYER",
+    "amount": 512000,
+    "changedTerms": {
+      "inspectionPeriodDays": 7
+    },
+    "status": "ACCEPTED",
+    "createdAt": "2026-04-12T14:00:00Z",
+    "respondedAt": "2026-04-12T20:00:00Z"
+  },
+  {
+    "id": "counteroffer_007",
+    "offerId": "offer_008",
+    "tenantId": "tenant_004",
+    "versionNumber": 2,
+    "fromParty": "SELLER",
+    "amount": 418000,
+    "changedTerms": {
+      "closingDate": "2026-11-10",
+      "sellerCredit": 0
+    },
+    "status": "SUPERSEDED",
+    "createdAt": "2026-09-23T17:00:00Z",
+    "respondedAt": "2026-09-24T15:00:00Z"
+  },
+  {
+    "id": "counteroffer_008",
+    "offerId": "offer_008",
+    "tenantId": "tenant_004",
+    "versionNumber": 3,
+    "fromParty": "BUYER",
+    "amount": 415000,
+    "changedTerms": {
+      "inspectionPeriodDays": 7
+    },
+    "status": "ACCEPTED",
+    "createdAt": "2026-09-24T15:00:00Z",
+    "respondedAt": "2026-09-25T14:00:00Z"
+  },
+  {
+    "id": "counteroffer_009",
+    "offerId": "offer_011",
+    "tenantId": "tenant_002",
+    "versionNumber": 2,
+    "fromParty": "SELLER",
+    "amount": 618000,
+    "changedTerms": {
+      "closingDate": "2026-11-23",
+      "sellerCredit": 0
+    },
+    "status": "REJECTED",
+    "createdAt": "2026-10-06T17:00:00Z",
+    "respondedAt": "2026-10-08T15:00:00Z"
+  }
+]

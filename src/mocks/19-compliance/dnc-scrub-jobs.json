@@ -1,0 +1,50 @@
+[
+  {
+    "id": "dnc_scrub_001",
+    "tenantId": "tenant_001",
+    "requestedByUserId": "user_010",
+    "listsChecked": ["FEDERAL", "STATE", "INTERNAL"],
+    "totalRecords": 120,
+    "flaggedCount": 1,
+    "status": "COMPLETED",
+    "errorMessage": null,
+    "startedAt": "2026-09-20T06:00:00Z",
+    "completedAt": "2026-09-20T06:12:00Z"
+  },
+  {
+    "id": "dnc_scrub_002",
+    "tenantId": "tenant_002",
+    "requestedByUserId": "user_020",
+    "listsChecked": ["FEDERAL", "STATE", "INTERNAL"],
+    "totalRecords": 340,
+    "flaggedCount": 2,
+    "status": "COMPLETED",
+    "errorMessage": null,
+    "startedAt": "2026-10-01T06:00:00Z",
+    "completedAt": "2026-10-01T06:12:00Z"
+  },
+  {
+    "id": "dnc_scrub_003",
+    "tenantId": "tenant_003",
+    "requestedByUserId": "user_030",
+    "listsChecked": ["FEDERAL", "STATE", "INTERNAL"],
+    "totalRecords": 210,
+    "flaggedCount": 1,
+    "status": "COMPLETED",
+    "errorMessage": null,
+    "startedAt": "2026-10-05T06:00:00Z",
+    "completedAt": "2026-10-05T06:12:00Z"
+  },
+  {
+    "id": "dnc_scrub_004",
+    "tenantId": "tenant_005",
+    "requestedByUserId": "user_050",
+    "listsChecked": ["FEDERAL", "STATE", "INTERNAL"],
+    "totalRecords": 60,
+    "flaggedCount": 0,
+    "status": "FAILED",
+    "errorMessage": "Federal registry download timed out (mock)",
+    "startedAt": "2026-10-19T06:00:00Z",
+    "completedAt": null
+  }
+]

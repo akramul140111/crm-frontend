@@ -1,0 +1,189 @@
+[
+  {
+    "id": "lender_score_001",
+    "lenderId": "lender_001",
+    "tenantId": "tenant_001",
+    "period": "2026-YTD",
+    "submissions": 1,
+    "approvals": 1,
+    "approvalRatePercent": 100,
+    "avgTurnaroundDays": 12,
+    "relationScore": 88,
+    "aiRankByDealType": {
+      "PURCHASE": 1,
+      "REFINANCE": 2
+    },
+    "aiExecutionLogId": "ai_exec_083",
+    "computedAt": "2026-10-01T06:00:00Z"
+  },
+  {
+    "id": "lender_score_002",
+    "lenderId": "lender_002",
+    "tenantId": "tenant_001",
+    "period": "2026-YTD",
+    "submissions": 2,
+    "approvals": 0,
+    "approvalRatePercent": 0,
+    "avgTurnaroundDays": 2,
+    "relationScore": 82,
+    "aiRankByDealType": {
+      "PURCHASE": 2,
+      "REFINANCE": 3
+    },
+    "aiExecutionLogId": "ai_exec_084",
+    "computedAt": "2026-10-01T06:00:00Z"
+  },
+  {
+    "id": "lender_score_003",
+    "lenderId": "lender_003",
+    "tenantId": "tenant_001",
+    "period": "2026-YTD",
+    "submissions": 1,
+    "approvals": 1,
+    "approvalRatePercent": 100,
+    "avgTurnaroundDays": 12,
+    "relationScore": 91,
+    "aiRankByDealType": {
+      "PURCHASE": 3,
+      "REFINANCE": 1
+    },
+    "aiExecutionLogId": "ai_exec_085",
+    "computedAt": "2026-10-01T06:00:00Z"
+  },
+  {
+    "id": "lender_score_004",
+    "lenderId": "lender_004",
+    "tenantId": "tenant_001",
+    "period": "2026-YTD",
+    "submissions": 1,
+    "approvals": 1,
+    "approvalRatePercent": 100,
+    "avgTurnaroundDays": 11,
+    "relationScore": 76,
+    "aiRankByDealType": {
+      "PURCHASE": 1,
+      "REFINANCE": 2
+    },
+    "aiExecutionLogId": "ai_exec_086",
+    "computedAt": "2026-10-01T06:00:00Z"
+  },
+  {
+    "id": "lender_score_005",
+    "lenderId": "lender_005",
+    "tenantId": "tenant_001",
+    "period": "2026-YTD",
+    "submissions": 0,
+    "approvals": 0,
+    "approvalRatePercent": null,
+    "avgTurnaroundDays": null,
+    "relationScore": 69,
+    "aiRankByDealType": {
+      "PURCHASE": 2,
+      "REFINANCE": 3
+    },
+    "aiExecutionLogId": "ai_exec_087",
+    "computedAt": "2026-10-01T06:00:00Z"
+  },
+  {
+    "id": "lender_score_006",
+    "lenderId": "lender_006",
+    "tenantId": "tenant_001",
+    "period": "2026-YTD",
+    "submissions": 0,
+    "approvals": 0,
+    "approvalRatePercent": null,
+    "avgTurnaroundDays": null,
+    "relationScore": 54,
+    "aiRankByDealType": {
+      "PURCHASE": 3,
+      "REFINANCE": 1
+    },
+    "aiExecutionLogId": "ai_exec_088",
+    "computedAt": "2026-10-01T06:00:00Z"
+  },
+  {
+    "id": "lender_score_007",
+    "lenderId": "lender_007",
+    "tenantId": "tenant_004",
+    "period": "2026-YTD",
+    "submissions": 1,
+    "approvals": 1,
+    "approvalRatePercent": 100,
+    "avgTurnaroundDays": 1,
+    "relationScore": 84,
+    "aiRankByDealType": {
+      "PURCHASE": 1,
+      "REFINANCE": 2
+    },
+    "aiExecutionLogId": "ai_exec_089",
+    "computedAt": "2026-10-01T06:00:00Z"
+  },
+  {
+    "id": "lender_score_008",
+    "lenderId": "lender_008",
+    "tenantId": "tenant_004",
+    "period": "2026-YTD",
+    "submissions": 0,
+    "approvals": 0,
+    "approvalRatePercent": null,
+    "avgTurnaroundDays": null,
+    "relationScore": 72,
+    "aiRankByDealType": {
+      "PURCHASE": 2,
+      "REFINANCE": 3
+    },
+    "aiExecutionLogId": "ai_exec_090",
+    "computedAt": "2026-10-01T06:00:00Z"
+  },
+  {
+    "id": "lender_score_009",
+    "lenderId": "lender_009",
+    "tenantId": "tenant_004",
+    "period": "2026-YTD",
+    "submissions": 1,
+    "approvals": 0,
+    "approvalRatePercent": null,
+    "avgTurnaroundDays": null,
+    "relationScore": 86,
+    "aiRankByDealType": {
+      "PURCHASE": 3,
+      "REFINANCE": 1
+    },
+    "aiExecutionLogId": "ai_exec_091",
+    "computedAt": "2026-10-01T06:00:00Z"
+  },
+  {
+    "id": "lender_score_010",
+    "lenderId": "lender_010",
+    "tenantId": "tenant_006",
+    "period": "2026-YTD",
+    "submissions": 0,
+    "approvals": 0,
+    "approvalRatePercent": null,
+    "avgTurnaroundDays": null,
+    "relationScore": 80,
+    "aiRankByDealType": {
+      "PURCHASE": 1,
+      "REFINANCE": 2
+    },
+    "aiExecutionLogId": "ai_exec_092",
+    "computedAt": "2026-10-01T06:00:00Z"
+  },
+  {
+    "id": "lender_score_011",
+    "lenderId": "lender_011",
+    "tenantId": "tenant_006",
+    "period": "2026-YTD",
+    "submissions": 0,
+    "approvals": 0,
+    "approvalRatePercent": null,
+    "avgTurnaroundDays": null,
+    "relationScore": 74,
+    "aiRankByDealType": {
+      "PURCHASE": 2,
+      "REFINANCE": 3
+    },
+    "aiExecutionLogId": "ai_exec_093",
+    "computedAt": "2026-10-01T06:00:00Z"
+  }
+]

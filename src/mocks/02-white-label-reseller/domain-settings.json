@@ -1,0 +1,80 @@
+[
+  {
+    "id": "domain_001",
+    "resellerId": "reseller_001",
+    "tenantId": null,
+    "domain": "crm.summitlending.example.com",
+    "purpose": "CRM_APP",
+    "cnameTarget": "tenants.crm-platform.example.net",
+    "status": "VERIFIED",
+    "sslStatus": "ISSUED",
+    "verifiedAt": "2026-04-10T09:00:00Z",
+    "lastCheckedAt": "2026-10-20T06:00:00Z",
+    "lastError": null
+  },
+  {
+    "id": "domain_002",
+    "resellerId": "reseller_001",
+    "tenantId": "tenant_002",
+    "domain": "portal.keystonerealty.example.com",
+    "purpose": "CUSTOMER_PORTAL",
+    "cnameTarget": "tenants.crm-platform.example.net",
+    "status": "VERIFIED",
+    "sslStatus": "ISSUED",
+    "verifiedAt": "2026-04-15T09:00:00Z",
+    "lastCheckedAt": "2026-10-20T06:00:00Z",
+    "lastError": null
+  },
+  {
+    "id": "domain_003",
+    "resellerId": "reseller_001",
+    "tenantId": "tenant_004",
+    "domain": "clients.lakeshorehomes.example.com",
+    "purpose": "CUSTOMER_PORTAL",
+    "cnameTarget": "tenants.crm-platform.example.net",
+    "status": "PENDING_DNS",
+    "sslStatus": "PENDING",
+    "verifiedAt": null,
+    "lastCheckedAt": "2026-10-20T06:00:00Z",
+    "lastError": null
+  },
+  {
+    "id": "domain_004",
+    "resellerId": "reseller_002",
+    "tenantId": null,
+    "domain": "app.harborviewcrm.example.com",
+    "purpose": "CRM_APP",
+    "cnameTarget": "tenants.crm-platform.example.net",
+    "status": "VERIFIED",
+    "sslStatus": "ISSUED",
+    "verifiedAt": "2026-04-25T09:00:00Z",
+    "lastCheckedAt": "2026-10-20T06:00:00Z",
+    "lastError": null
+  },
+  {
+    "id": "domain_005",
+    "resellerId": "reseller_002",
+    "tenantId": "tenant_006",
+    "domain": "partners.pinnaclemortgage.example.com",
+    "purpose": "PARTNER_PORTAL",
+    "cnameTarget": "tenants.crm-platform.example.net",
+    "status": "FAILED",
+    "sslStatus": "PENDING",
+    "verifiedAt": null,
+    "lastCheckedAt": "2026-10-20T06:00:00Z",
+    "lastError": "CNAME record points to an unexpected target (mock)"
+  },
+  {
+    "id": "domain_006",
+    "resellerId": "reseller_003",
+    "tenantId": null,
+    "domain": "crm.prairierealty.example.com",
+    "purpose": "CRM_APP",
+    "cnameTarget": "tenants.crm-platform.example.net",
+    "status": "VERIFIED",
+    "sslStatus": "ISSUED",
+    "verifiedAt": "2026-05-05T09:00:00Z",
+    "lastCheckedAt": "2026-10-20T06:00:00Z",
+    "lastError": null
+  }
+]

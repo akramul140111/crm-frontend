@@ -1,0 +1,159 @@
+[
+  {
+    "id": "platform_setting_001",
+    "category": "SECURITY",
+    "key": "mfa.requiredForAdmins",
+    "value": true,
+    "description": "MFA mandatory for Super Admin, White Label Admin and Team Admin accounts",
+    "basis": "PDF",
+    "scope": "PLATFORM",
+    "updatedByUserId": "user_002",
+    "updatedAt": "2026-02-01T16:30:00Z"
+  },
+  {
+    "id": "platform_setting_002",
+    "category": "SECURITY",
+    "key": "session.idleTimeoutMinutes",
+    "value": 30,
+    "description": "Idle session timeout before forced logout",
+    "basis": "ASSUMPTION",
+    "scope": "PLATFORM",
+    "updatedByUserId": "user_001",
+    "updatedAt": "2026-02-10T16:30:00Z"
+  },
+  {
+    "id": "platform_setting_003",
+    "category": "SECURITY",
+    "key": "impersonation.requireReason",
+    "value": true,
+    "description": "Login-As sessions must capture a reason and are written to the immutable audit trail",
+    "basis": "PDF",
+    "scope": "PLATFORM",
+    "updatedByUserId": "user_001",
+    "updatedAt": "2026-02-19T16:30:00Z"
+  },
+  {
+    "id": "platform_setting_004",
+    "category": "DATA_ISOLATION",
+    "key": "queries.requireTenantScope",
+    "value": true,
+    "description": "Zero-Leakage Policy: every DB query scoped by tenant_id",
+    "basis": "PDF",
+    "scope": "PLATFORM",
+    "updatedByUserId": "user_002",
+    "updatedAt": "2026-02-28T16:30:00Z"
+  },
+  {
+    "id": "platform_setting_005",
+    "category": "API",
+    "key": "rateLimiter.defaultRequestsPerMinute",
+    "value": 600,
+    "description": "Platform default API rate limit per tenant (overridable per plan)",
+    "basis": "PDF",
+    "scope": "PLATFORM",
+    "updatedByUserId": "user_001",
+    "updatedAt": "2026-03-09T16:30:00Z"
+  },
+  {
+    "id": "platform_setting_006",
+    "category": "API",
+    "key": "uploads.maxFileSizeMb",
+    "value": 25,
+    "description": "Maximum single file upload size",
+    "basis": "ASSUMPTION",
+    "scope": "PLATFORM",
+    "updatedByUserId": "user_001",
+    "updatedAt": "2026-03-18T16:30:00Z"
+  },
+  {
+    "id": "platform_setting_007",
+    "category": "AUDIT",
+    "key": "auditLog.appendOnly",
+    "value": true,
+    "description": "Audit and financial tables are append-only (no UPDATE/DELETE)",
+    "basis": "PDF",
+    "scope": "PLATFORM",
+    "updatedByUserId": "user_002",
+    "updatedAt": "2026-03-27T16:30:00Z"
+  },
+  {
+    "id": "platform_setting_008",
+    "category": "COMPLIANCE",
+    "key": "consent.mandatoryCheckBeforeOutreach",
+    "value": true,
+    "description": "Mandatory consent check platform-wide; user-level overrides not permitted",
+    "basis": "PDF",
+    "scope": "PLATFORM",
+    "updatedByUserId": "user_001",
+    "updatedAt": "2026-04-05T16:30:00Z"
+  },
+  {
+    "id": "platform_setting_009",
+    "category": "COMPLIANCE",
+    "key": "callWindow.defaultLocalHours",
+    "value": {
+      "start": "08:00",
+      "end": "21:00"
+    },
+    "description": "Default permissible outreach window in the lead local time zone",
+    "basis": "ASSUMPTION",
+    "scope": "PLATFORM",
+    "updatedByUserId": "user_001",
+    "updatedAt": "2026-04-14T16:30:00Z"
+  },
+  {
+    "id": "platform_setting_010",
+    "category": "AI_GOVERNANCE",
+    "key": "ai.guardrails.blockRateQuotes",
+    "value": true,
+    "description": "AI may not quote rates",
+    "basis": "PDF",
+    "scope": "PLATFORM",
+    "updatedByUserId": "user_002",
+    "updatedAt": "2026-04-23T16:30:00Z"
+  },
+  {
+    "id": "platform_setting_011",
+    "category": "AI_GOVERNANCE",
+    "key": "ai.guardrails.blockUnderwritingDecisions",
+    "value": true,
+    "description": "AI may not make underwriting decisions",
+    "basis": "PDF",
+    "scope": "PLATFORM",
+    "updatedByUserId": "user_001",
+    "updatedAt": "2026-05-02T16:30:00Z"
+  },
+  {
+    "id": "platform_setting_012",
+    "category": "AI_GOVERNANCE",
+    "key": "ai.guardrails.blockLegalAdvice",
+    "value": true,
+    "description": "AI may not provide legal advice",
+    "basis": "PDF",
+    "scope": "PLATFORM",
+    "updatedByUserId": "user_001",
+    "updatedAt": "2026-05-11T16:30:00Z"
+  },
+  {
+    "id": "platform_setting_013",
+    "category": "BILLING",
+    "key": "billing.downgradeMode",
+    "value": "READ_ONLY_FOR_REMOVED_FEATURES",
+    "description": "On downgrade, features from the previous package become read-only",
+    "basis": "PDF",
+    "scope": "PLATFORM",
+    "updatedByUserId": "user_002",
+    "updatedAt": "2026-05-20T16:30:00Z"
+  },
+  {
+    "id": "platform_setting_014",
+    "category": "BILLING",
+    "key": "advanceCredit.alertThresholdsPercent",
+    "value": [80, 95, 100],
+    "description": "Risk alert thresholds for advance credit",
+    "basis": "PDF",
+    "scope": "PLATFORM",
+    "updatedByUserId": "user_001",
+    "updatedAt": "2026-05-29T16:30:00Z"
+  }
+]

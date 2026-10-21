@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ticket_message_001",
+    "ticketId": "support_ticket_001",
+    "tenantId": "tenant_001",
+    "authorUserId": "user_014",
+    "body": "Checklist items not syncing after document upload. Steps to reproduce attached.",
+    "isInternal": false,
+    "createdAt": "2026-10-14T14:30:00Z"
+  },
+  {
+    "id": "ticket_message_002",
+    "ticketId": "support_ticket_001",
+    "tenantId": "tenant_001",
+    "authorUserId": "user_007",
+    "body": "Thanks - we are looking into it.",
+    "isInternal": false,
+    "createdAt": "2026-10-14T14:55:00Z"
+  },
+  {
+    "id": "ticket_message_003",
+    "ticketId": "support_ticket_001",
+    "tenantId": "tenant_001",
+    "authorUserId": "user_007",
+    "body": "Fixed and verified.",
+    "isInternal": false,
+    "createdAt": "2026-10-15T16:30:00Z"
+  },
+  {
+    "id": "ticket_message_004",
+    "ticketId": "support_ticket_002",
+    "tenantId": "tenant_004",
+    "authorUserId": "user_040",
+    "body": "Custom portal domain stuck in pending DNS. Steps to reproduce attached.",
+    "isInternal": false,
+    "createdAt": "2026-10-15T15:00:00Z"
+  },
+  {
+    "id": "ticket_message_005",
+    "ticketId": "support_ticket_002",
+    "tenantId": "tenant_004",
+    "authorUserId": "user_004",
+    "body": "Thanks - we are looking into it.",
+    "isInternal": false,
+    "createdAt": "2026-10-15T15:32:00Z"
+  },
+  {
+    "id": "ticket_message_006",
+    "ticketId": "support_ticket_003",
+    "tenantId": "tenant_002",
+    "authorUserId": "user_022",
+    "body": "Seller portal offer comparison shows wrong contingencies. Steps to reproduce attached.",
+    "isInternal": false,
+    "createdAt": "2026-10-16T16:00:00Z"
+  },
+  {
+    "id": "ticket_message_007",
+    "ticketId": "support_ticket_003",
+    "tenantId": "tenant_002",
+    "authorUserId": "user_007",
+    "body": "Thanks - we are looking into it.",
+    "isInternal": false,
+    "createdAt": "2026-10-16T16:39:00Z"
+  },
+  {
+    "id": "ticket_message_008",
+    "ticketId": "support_ticket_003",
+    "tenantId": "tenant_002",
+    "authorUserId": "user_004",
+    "body": "Escalating to platform engineering (reproduced on reseller sandbox).",
+    "isInternal": true,
+    "createdAt": "2026-10-16T18:00:00Z"
+  },
+  {
+    "id": "ticket_message_009",
+    "ticketId": "support_ticket_004",
+    "tenantId": "tenant_005",
+    "authorUserId": "user_050",
+    "body": "How do I import my contacts during the trial?. Steps to reproduce attached.",
+    "isInternal": false,
+    "createdAt": "2026-10-03T15:00:00Z"
+  },
+  {
+    "id": "ticket_message_010",
+    "ticketId": "support_ticket_004",
+    "tenantId": "tenant_005",
+    "authorUserId": "user_005",
+    "body": "Thanks - we are looking into it.",
+    "isInternal": false,
+    "createdAt": "2026-10-03T15:46:00Z"
+  },
+  {
+    "id": "ticket_message_011",
+    "ticketId": "support_ticket_004",
+    "tenantId": "tenant_005",
+    "authorUserId": "user_005",
+    "body": "Fixed and verified.",
+    "isInternal": false,
+    "createdAt": "2026-10-04T17:00:00Z"
+  },
+  {
+    "id": "ticket_message_012",
+    "ticketId": "support_ticket_005",
+    "tenantId": "tenant_006",
+    "authorUserId": "user_060",
+    "body": "E-signature became read-only after downgrade. Steps to reproduce attached.",
+    "isInternal": false,
+    "createdAt": "2026-10-02T18:00:00Z"
+  },
+  {
+    "id": "ticket_message_013",
+    "ticketId": "support_ticket_005",
+    "tenantId": "tenant_006",
+    "authorUserId": "user_002",
+    "body": "Thanks - we are looking into it.",
+    "isInternal": false,
+    "createdAt": "2026-10-02T18:53:00Z"
+  },
+  {
+    "id": "ticket_message_014",
+    "ticketId": "support_ticket_005",
+    "tenantId": "tenant_006",
+    "authorUserId": "user_002",
+    "body": "Explained: features from the previous package are read-only after downgrade.",
+    "isInternal": false,
+    "createdAt": "2026-10-03T20:00:00Z"
+  },
+  {
+    "id": "ticket_message_015",
+    "ticketId": "support_ticket_006",
+    "tenantId": "tenant_004",
+    "authorUserId": "user_042",
+    "body": "Showing scheduler double-booked two buyers. Steps to reproduce attached.",
+    "isInternal": false,
+    "createdAt": "2026-10-20T14:30:00Z"
+  },
+  {
+    "id": "ticket_message_016",
+    "ticketId": "support_ticket_006",
+    "tenantId": "tenant_004",
+    "authorUserId": "user_002",
+    "body": "Thanks - we are looking into it.",
+    "isInternal": false,
+    "createdAt": "2026-10-20T15:30:00Z"
+  },
+  {
+    "id": "ticket_message_017",
+    "ticketId": "support_ticket_007",
+    "tenantId": "tenant_007",
+    "authorUserId": "user_070",
+    "body": "Account suspended - need a payment link. Steps to reproduce attached.",
+    "isInternal": false,
+    "createdAt": "2026-10-08T13:00:00Z"
+  },
+  {
+    "id": "ticket_message_018",
+    "ticketId": "support_ticket_007",
+    "tenantId": "tenant_007",
+    "authorUserId": "user_007",
+    "body": "Thanks - we are looking into it.",
+    "isInternal": false,
+    "createdAt": "2026-10-08T14:07:00Z"
+  },
+  {
+    "id": "ticket_message_019",
+    "ticketId": "support_ticket_008",
+    "tenantId": "tenant_003",
+    "authorUserId": "user_030",
+    "body": "Underwriting decision webhook failing. Steps to reproduce attached.",
+    "isInternal": false,
+    "createdAt": "2026-10-19T15:00:00Z"
+  },
+  {
+    "id": "ticket_message_020",
+    "ticketId": "support_ticket_008",
+    "tenantId": "tenant_003",
+    "authorUserId": "user_002",
+    "body": "Thanks - we are looking into it.",
+    "isInternal": false,
+    "createdAt": "2026-10-19T16:14:00Z"
+  }
+]

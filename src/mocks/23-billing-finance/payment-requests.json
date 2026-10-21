@@ -1,0 +1,41 @@
+[
+  {
+    "id": "payment_request_001",
+    "tenantId": "tenant_007",
+    "invoiceId": "invoice_024",
+    "sentByUserId": "user_007",
+    "recipientEmail": "billing@tenant007.example.com",
+    "amount": 149,
+    "paymentLinkUrl": "https://pay.example.com/mock/request/1",
+    "status": "PAID",
+    "sentAt": "2026-09-08T15:00:00Z",
+    "paidAt": "2026-09-12T17:00:00Z",
+    "note": null
+  },
+  {
+    "id": "payment_request_002",
+    "tenantId": "tenant_007",
+    "invoiceId": "invoice_025",
+    "sentByUserId": "user_007",
+    "recipientEmail": "billing@tenant007.example.com",
+    "amount": 163.5,
+    "paymentLinkUrl": "https://pay.example.com/mock/request/2",
+    "status": "SENT",
+    "sentAt": "2026-10-06T15:00:00Z",
+    "paidAt": null,
+    "note": null
+  },
+  {
+    "id": "payment_request_003",
+    "tenantId": "tenant_005",
+    "invoiceId": null,
+    "sentByUserId": "user_007",
+    "recipientEmail": "billing@tenant005.example.com",
+    "amount": 129,
+    "paymentLinkUrl": "https://pay.example.com/mock/request/3",
+    "status": "SENT",
+    "sentAt": "2026-10-18T15:00:00Z",
+    "paidAt": null,
+    "note": "Trial-to-paid conversion for November"
+  }
+]

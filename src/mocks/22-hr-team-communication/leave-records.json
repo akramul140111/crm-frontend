@@ -1,0 +1,42 @@
+[
+  {
+    "id": "leave_001",
+    "userId": "user_033",
+    "tenantId": "tenant_003",
+    "startDate": "2026-10-19",
+    "endDate": "2026-10-20",
+    "leaveType": "SICK",
+    "markedByUserId": "user_030",
+    "markedAt": "2026-10-18T15:00:00Z"
+  },
+  {
+    "id": "leave_002",
+    "userId": "user_022",
+    "tenantId": "tenant_002",
+    "startDate": "2026-10-16",
+    "endDate": "2026-10-16",
+    "leaveType": "PERSONAL",
+    "markedByUserId": "user_020",
+    "markedAt": "2026-10-15T15:00:00Z"
+  },
+  {
+    "id": "leave_003",
+    "userId": "user_043",
+    "tenantId": "tenant_004",
+    "startDate": "2026-10-15",
+    "endDate": "2026-10-15",
+    "leaveType": "PERSONAL",
+    "markedByUserId": "user_040",
+    "markedAt": "2026-10-14T15:00:00Z"
+  },
+  {
+    "id": "leave_004",
+    "userId": "user_013",
+    "tenantId": "tenant_001",
+    "startDate": "2026-11-03",
+    "endDate": "2026-11-05",
+    "leaveType": "VACATION",
+    "markedByUserId": "user_011",
+    "markedAt": "2026-11-02T15:00:00Z"
+  }
+]

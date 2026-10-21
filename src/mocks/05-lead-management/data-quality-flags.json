@@ -1,0 +1,79 @@
+[
+  {
+    "id": "dq_flag_001",
+    "tenantId": "tenant_001",
+    "leadId": "lead_013",
+    "contactId": "contact_015",
+    "flagType": "MISSING_EMAIL",
+    "status": "OPEN",
+    "detectedAt": "2026-10-18T13:00:00Z",
+    "resolvedByUserId": null,
+    "resolvedAt": null
+  },
+  {
+    "id": "dq_flag_002",
+    "tenantId": "tenant_001",
+    "leadId": "lead_014",
+    "contactId": "contact_016",
+    "flagType": "INVALID_PHONE",
+    "status": "OPEN",
+    "detectedAt": "2026-09-20T13:00:00Z",
+    "resolvedByUserId": null,
+    "resolvedAt": null
+  },
+  {
+    "id": "dq_flag_003",
+    "tenantId": "tenant_001",
+    "leadId": "lead_014",
+    "contactId": "contact_016",
+    "flagType": "BOUNCED_EMAIL",
+    "status": "OPEN",
+    "detectedAt": "2026-09-20T13:00:00Z",
+    "resolvedByUserId": null,
+    "resolvedAt": null
+  },
+  {
+    "id": "dq_flag_004",
+    "tenantId": "tenant_001",
+    "leadId": "lead_012",
+    "contactId": "contact_014",
+    "flagType": "DUPLICATE_SUSPECTED",
+    "status": "RESOLVED",
+    "detectedAt": "2026-10-19T13:00:00Z",
+    "resolvedByUserId": "user_013",
+    "resolvedAt": "2026-10-19T15:10:00Z"
+  },
+  {
+    "id": "dq_flag_005",
+    "tenantId": "tenant_002",
+    "leadId": "lead_032",
+    "contactId": "contact_042",
+    "flagType": "DNC_LISTED",
+    "status": "OPEN",
+    "detectedAt": "2025-02-10T13:00:00Z",
+    "resolvedByUserId": null,
+    "resolvedAt": null
+  },
+  {
+    "id": "dq_flag_006",
+    "tenantId": "tenant_001",
+    "leadId": "lead_014",
+    "contactId": "contact_016",
+    "flagType": "DNC_LISTED",
+    "status": "OPEN",
+    "detectedAt": "2026-09-20T13:00:00Z",
+    "resolvedByUserId": null,
+    "resolvedAt": null
+  },
+  {
+    "id": "dq_flag_007",
+    "tenantId": "tenant_004",
+    "leadId": "lead_043",
+    "contactId": "contact_029",
+    "flagType": "DUPLICATE_SUSPECTED",
+    "status": "OPEN",
+    "detectedAt": "2026-10-03T13:00:00Z",
+    "resolvedByUserId": null,
+    "resolvedAt": null
+  }
+]

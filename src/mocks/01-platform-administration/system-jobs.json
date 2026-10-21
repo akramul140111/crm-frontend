@@ -1,0 +1,90 @@
+[
+  {
+    "id": "system_job_001",
+    "name": "Billing activation / expiration cron",
+    "jobKey": "BILLING_ACCOUNT_STATUS",
+    "cronExpression": "0 * * * *",
+    "timezone": "UTC",
+    "isEnabled": true,
+    "lastRunStatus": "SUCCESS",
+    "lastRunAt": "2026-10-20T15:00:00Z",
+    "lastError": null
+  },
+  {
+    "id": "system_job_002",
+    "name": "Payment reminder dispatcher (SMS + email)",
+    "jobKey": "PAYMENT_REMINDERS",
+    "cronExpression": "0 13 * * *",
+    "timezone": "UTC",
+    "isEnabled": true,
+    "lastRunStatus": "SUCCESS",
+    "lastRunAt": "2026-10-20T13:00:00Z",
+    "lastError": null
+  },
+  {
+    "id": "system_job_003",
+    "name": "Advance credit threshold monitor",
+    "jobKey": "CREDIT_THRESHOLD_ALERTS",
+    "cronExpression": "*/15 * * * *",
+    "timezone": "UTC",
+    "isEnabled": true,
+    "lastRunStatus": "SUCCESS",
+    "lastRunAt": "2026-10-20T15:45:00Z",
+    "lastError": null
+  },
+  {
+    "id": "system_job_004",
+    "name": "SLA timer & stuck-file scanner",
+    "jobKey": "SLA_ESCALATION_SCAN",
+    "cronExpression": "*/30 * * * *",
+    "timezone": "UTC",
+    "isEnabled": true,
+    "lastRunStatus": "SUCCESS",
+    "lastRunAt": "2026-10-20T15:30:00Z",
+    "lastError": null
+  },
+  {
+    "id": "system_job_005",
+    "name": "Federal & State DNC list refresh",
+    "jobKey": "DNC_LIST_REFRESH",
+    "cronExpression": "0 6 * * 1",
+    "timezone": "UTC",
+    "isEnabled": true,
+    "lastRunStatus": "FAILED",
+    "lastRunAt": "2026-10-20T06:00:00Z",
+    "lastError": "Upstream DNC registry file download timed out after 3 retries (mock error)"
+  },
+  {
+    "id": "system_job_006",
+    "name": "AI lead resurrection candidate scan (6-24 months)",
+    "jobKey": "AI_LEAD_RESURRECTION",
+    "cronExpression": "0 9 * * 2",
+    "timezone": "UTC",
+    "isEnabled": true,
+    "lastRunStatus": "SUCCESS",
+    "lastRunAt": "2026-10-20T09:00:00Z",
+    "lastError": null
+  },
+  {
+    "id": "system_job_007",
+    "name": "Consent expiry & renewal scan",
+    "jobKey": "CONSENT_RENEWAL_SCAN",
+    "cronExpression": "0 7 * * *",
+    "timezone": "UTC",
+    "isEnabled": true,
+    "lastRunStatus": "SUCCESS",
+    "lastRunAt": "2026-10-20T07:00:00Z",
+    "lastError": null
+  },
+  {
+    "id": "system_job_008",
+    "name": "Scheduled / recurring task release",
+    "jobKey": "TASK_SCHEDULER",
+    "cronExpression": "*/5 * * * *",
+    "timezone": "UTC",
+    "isEnabled": true,
+    "lastRunStatus": "RUNNING",
+    "lastRunAt": "2026-10-20T15:55:00Z",
+    "lastError": null
+  }
+]

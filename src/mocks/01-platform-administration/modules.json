@@ -1,0 +1,242 @@
+[
+  {
+    "id": "module_ai_drafting",
+    "key": "AI_DRAFTING",
+    "name": "AI Drafting & Recommendations",
+    "category": "ADD_ON",
+    "globalStatus": "ACTIVE",
+    "verticals": ["MORTGAGE", "REALTOR"],
+    "pdfReference": "1.3 AI Safety; 4.2",
+    "defaultUsageCap": {
+      "unit": "ACTIONS_PER_MONTH",
+      "value": 5000
+    },
+    "updatedByUserId": "user_001",
+    "updatedAt": "2026-01-14T15:00:00Z"
+  },
+  {
+    "id": "module_ai_nurture_bot",
+    "key": "AI_NURTURE_BOT",
+    "name": "AI Nurture Bot",
+    "category": "ADD_ON",
+    "globalStatus": "ACTIVE",
+    "verticals": ["MORTGAGE", "REALTOR"],
+    "pdfReference": "4.2",
+    "defaultUsageCap": {
+      "unit": "ACTIONS_PER_MONTH",
+      "value": 5000
+    },
+    "updatedByUserId": "user_001",
+    "updatedAt": "2026-01-15T15:00:00Z"
+  },
+  {
+    "id": "module_ai_voice",
+    "key": "AI_VOICE",
+    "name": "AI Voice",
+    "category": "OPTIONAL",
+    "globalStatus": "TRIAL",
+    "verticals": ["MORTGAGE", "REALTOR"],
+    "pdfReference": "1.2 Tier A; 4.9",
+    "defaultUsageCap": {
+      "unit": "ACTIONS_PER_MONTH",
+      "value": 5000
+    },
+    "updatedByUserId": "user_001",
+    "updatedAt": "2026-01-13T15:00:00Z"
+  },
+  {
+    "id": "module_customer_portals",
+    "key": "CUSTOMER_PORTALS",
+    "name": "Customer & Partner Portals",
+    "category": "CORE",
+    "globalStatus": "ACTIVE",
+    "verticals": ["MORTGAGE", "REALTOR"],
+    "pdfReference": "Layer 6",
+    "defaultUsageCap": null,
+    "updatedByUserId": "user_001",
+    "updatedAt": "2026-01-21T15:00:00Z"
+  },
+  {
+    "id": "module_direct_lender_layer",
+    "key": "DIRECT_LENDER_LAYER",
+    "name": "Enterprise Extension - Bank / Direct Lender Layer",
+    "category": "ADD_ON",
+    "globalStatus": "ACTIVE",
+    "verticals": ["MORTGAGE"],
+    "pdfReference": "5.1 Enterprise Extension",
+    "defaultUsageCap": {
+      "unit": "ACTIONS_PER_MONTH",
+      "value": 5000
+    },
+    "updatedByUserId": "user_001",
+    "updatedAt": "2026-01-07T15:00:00Z"
+  },
+  {
+    "id": "module_dnc_scrubber",
+    "key": "DNC_SCRUBBER",
+    "name": "Bulk DNC Scrubber",
+    "category": "ADD_ON",
+    "globalStatus": "ACTIVE",
+    "verticals": ["MORTGAGE", "REALTOR"],
+    "pdfReference": "8.4",
+    "defaultUsageCap": {
+      "unit": "ACTIONS_PER_MONTH",
+      "value": 5000
+    },
+    "updatedByUserId": "user_001",
+    "updatedAt": "2026-01-16T15:00:00Z"
+  },
+  {
+    "id": "module_email_marketing",
+    "key": "EMAIL_MARKETING",
+    "name": "Email Marketing & Newsletter",
+    "category": "ADD_ON",
+    "globalStatus": "ACTIVE",
+    "verticals": ["MORTGAGE", "REALTOR"],
+    "pdfReference": "9.2",
+    "defaultUsageCap": {
+      "unit": "ACTIONS_PER_MONTH",
+      "value": 5000
+    },
+    "updatedByUserId": "user_001",
+    "updatedAt": "2026-01-10T15:00:00Z"
+  },
+  {
+    "id": "module_esignature",
+    "key": "ESIGNATURE",
+    "name": "E-Signature",
+    "category": "ADD_ON",
+    "globalStatus": "ACTIVE",
+    "verticals": ["MORTGAGE", "REALTOR"],
+    "pdfReference": "1.2 Tier A; 6.1; 6.3",
+    "defaultUsageCap": {
+      "unit": "ACTIONS_PER_MONTH",
+      "value": 5000
+    },
+    "updatedByUserId": "user_001",
+    "updatedAt": "2026-01-08T15:00:00Z"
+  },
+  {
+    "id": "module_hr_tracking",
+    "key": "HR_TRACKING",
+    "name": "Task Management & HR Tracking",
+    "category": "CORE",
+    "globalStatus": "ACTIVE",
+    "verticals": ["MORTGAGE", "REALTOR"],
+    "pdfReference": "8.2",
+    "defaultUsageCap": null,
+    "updatedByUserId": "user_001",
+    "updatedAt": "2026-01-17T15:00:00Z"
+  },
+  {
+    "id": "module_live_transfer",
+    "key": "LIVE_TRANSFER",
+    "name": "Live Transfer",
+    "category": "OPTIONAL",
+    "globalStatus": "TRIAL",
+    "verticals": ["MORTGAGE", "REALTOR"],
+    "pdfReference": "1.2 Tier A",
+    "defaultUsageCap": {
+      "unit": "ACTIONS_PER_MONTH",
+      "value": 5000
+    },
+    "updatedByUserId": "user_001",
+    "updatedAt": "2026-01-12T15:00:00Z"
+  },
+  {
+    "id": "module_marketing_tools",
+    "key": "MARKETING_TOOLS",
+    "name": "Marketing & Social Media",
+    "category": "ADD_ON",
+    "globalStatus": "ACTIVE",
+    "verticals": ["MORTGAGE", "REALTOR"],
+    "pdfReference": "9.1",
+    "defaultUsageCap": {
+      "unit": "ACTIONS_PER_MONTH",
+      "value": 5000
+    },
+    "updatedByUserId": "user_001",
+    "updatedAt": "2026-01-09T15:00:00Z"
+  },
+  {
+    "id": "module_mortgage_crm",
+    "key": "MORTGAGE_CRM",
+    "name": "Mortgage CRM",
+    "category": "CORE",
+    "globalStatus": "ACTIVE",
+    "verticals": ["MORTGAGE"],
+    "pdfReference": "Phase 1 intro; 1.2 Tier A",
+    "defaultUsageCap": null,
+    "updatedByUserId": "user_001",
+    "updatedAt": "2026-01-05T15:00:00Z"
+  },
+  {
+    "id": "module_outbound_dialing",
+    "key": "OUTBOUND_DIALING",
+    "name": "Outbound Dialing",
+    "category": "OPTIONAL",
+    "globalStatus": "ACTIVE",
+    "verticals": ["MORTGAGE", "REALTOR"],
+    "pdfReference": "1.2 Tier A",
+    "defaultUsageCap": {
+      "unit": "ACTIONS_PER_MONTH",
+      "value": 5000
+    },
+    "updatedByUserId": "user_001",
+    "updatedAt": "2026-01-11T15:00:00Z"
+  },
+  {
+    "id": "module_realtor_crm",
+    "key": "REALTOR_CRM",
+    "name": "Realtor CRM",
+    "category": "CORE",
+    "globalStatus": "ACTIVE",
+    "verticals": ["REALTOR"],
+    "pdfReference": "Phase 1 intro; 1.2 Tier A",
+    "defaultUsageCap": null,
+    "updatedByUserId": "user_001",
+    "updatedAt": "2026-01-06T15:00:00Z"
+  },
+  {
+    "id": "module_screen_share",
+    "key": "SCREEN_SHARE",
+    "name": "Customer Screen Sharing / Control",
+    "category": "OPTIONAL",
+    "globalStatus": "TRIAL",
+    "verticals": ["MORTGAGE", "REALTOR"],
+    "pdfReference": "2.5; 6.1; 6.3 4.1",
+    "defaultUsageCap": {
+      "unit": "ACTIONS_PER_MONTH",
+      "value": 5000
+    },
+    "updatedByUserId": "user_001",
+    "updatedAt": "2026-01-20T15:00:00Z"
+  },
+  {
+    "id": "module_team_communication",
+    "key": "TEAM_COMMUNICATION",
+    "name": "Team Communication",
+    "category": "CORE",
+    "globalStatus": "ACTIVE",
+    "verticals": ["MORTGAGE", "REALTOR"],
+    "pdfReference": "8.3",
+    "defaultUsageCap": null,
+    "updatedByUserId": "user_001",
+    "updatedAt": "2026-01-18T15:00:00Z"
+  },
+  {
+    "id": "module_vendor_marketplace",
+    "key": "VENDOR_MARKETPLACE",
+    "name": "Vendor & Service Marketplace",
+    "category": "ADD_ON",
+    "globalStatus": "ACTIVE",
+    "verticals": ["REALTOR", "MORTGAGE"],
+    "pdfReference": "3.4",
+    "defaultUsageCap": {
+      "unit": "ACTIONS_PER_MONTH",
+      "value": 5000
+    },
+    "updatedByUserId": "user_001",
+    "updatedAt": "2026-01-19T15:00:00Z"
+  }
+]

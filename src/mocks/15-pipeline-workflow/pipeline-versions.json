@@ -1,0 +1,98 @@
+[
+  {
+    "id": "pipeline_version_001",
+    "pipelineId": "pipeline_001",
+    "tenantId": null,
+    "version": 2,
+    "changedByUserId": "user_001",
+    "changeSummary": "Renamed \"Pre-Approval\" to \"Pre-Qualification\"",
+    "previousValues": {
+      "stageName": "Pre-Approval"
+    },
+    "changedAt": "2026-01-12T16:00:00Z"
+  },
+  {
+    "id": "pipeline_version_002",
+    "pipelineId": "pipeline_004",
+    "tenantId": null,
+    "version": 2,
+    "changedByUserId": "user_004",
+    "changeSummary": "Locked structure for Summit tenants",
+    "previousValues": {
+      "isLocked": false
+    },
+    "changedAt": "2026-02-11T16:00:00Z"
+  },
+  {
+    "id": "pipeline_version_003",
+    "pipelineId": "pipeline_004",
+    "tenantId": null,
+    "version": 3,
+    "changedByUserId": "user_004",
+    "changeSummary": "Pushed to tenant_004",
+    "previousValues": {
+      "pushedToTenantIds": []
+    },
+    "changedAt": "2026-02-12T16:00:00Z"
+  },
+  {
+    "id": "pipeline_version_004",
+    "pipelineId": "pipeline_005",
+    "tenantId": "tenant_001",
+    "version": 3,
+    "changedByUserId": "user_010",
+    "changeSummary": "Underwriting SLA 5 -> 7 days",
+    "previousValues": {
+      "slaDays": 5
+    },
+    "changedAt": "2026-05-03T16:00:00Z"
+  },
+  {
+    "id": "pipeline_version_005",
+    "pipelineId": "pipeline_005",
+    "tenantId": "tenant_001",
+    "version": 4,
+    "changedByUserId": "user_010",
+    "changeSummary": "Added mandatory stage task \"Order appraisal\"",
+    "previousValues": {
+      "stageTasks": 1
+    },
+    "changedAt": "2026-06-18T16:00:00Z"
+  },
+  {
+    "id": "pipeline_version_006",
+    "pipelineId": "pipeline_014",
+    "tenantId": "tenant_002",
+    "version": 2,
+    "changedByUserId": "user_020",
+    "changeSummary": "Active Buyer probability 30% -> 35%",
+    "previousValues": {
+      "probabilityPercent": 30
+    },
+    "changedAt": "2026-07-01T16:00:00Z"
+  },
+  {
+    "id": "pipeline_version_007",
+    "pipelineId": "pipeline_015",
+    "tenantId": "tenant_002",
+    "version": 2,
+    "changedByUserId": "user_020",
+    "changeSummary": "Added optional weekly feedback task",
+    "previousValues": {
+      "stageTasks": 0
+    },
+    "changedAt": "2026-07-02T16:00:00Z"
+  },
+  {
+    "id": "pipeline_version_008",
+    "pipelineId": "pipeline_011",
+    "tenantId": "tenant_004",
+    "version": 3,
+    "changedByUserId": "user_004",
+    "changeSummary": "Template update propagated from pipeline_004",
+    "previousValues": {
+      "version": 2
+    },
+    "changedAt": "2026-04-30T16:00:00Z"
+  }
+]

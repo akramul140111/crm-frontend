@@ -1,0 +1,214 @@
+[
+  {
+    "id": "fin_estimate_001",
+    "tenantId": "tenant_002",
+    "type": "PAYMENT_CALCULATOR",
+    "buyerId": "buyer_001",
+    "sellerId": null,
+    "propertyId": "property_005",
+    "inputs": {
+      "price": 428000,
+      "downPaymentPercent": 20,
+      "illustrativeRatePercent": 6.5,
+      "termMonths": 360
+    },
+    "outputs": {
+      "loanAmount": 342400,
+      "principalAndInterest": 2164.2,
+      "taxesMonthly": 258.33,
+      "insuranceMonthly": 120,
+      "hoaMonthly": 0,
+      "totalMonthlyPayment": 2542.53
+    },
+    "requestedVia": "PORTAL",
+    "computedAt": "2026-10-01T16:00:00Z"
+  },
+  {
+    "id": "fin_estimate_002",
+    "tenantId": "tenant_002",
+    "type": "CLOSING_COST_ESTIMATE",
+    "buyerId": "buyer_001",
+    "sellerId": null,
+    "propertyId": "property_005",
+    "inputs": {
+      "price": 428000,
+      "estimateRatePercent": 2.5
+    },
+    "outputs": {
+      "lenderFees": 3200,
+      "titleAndEscrow": 4100,
+      "prepaids": 2400,
+      "recording": 1000,
+      "total": 10700
+    },
+    "requestedVia": "AGENT",
+    "computedAt": "2026-10-03T16:00:00Z"
+  },
+  {
+    "id": "fin_estimate_003",
+    "tenantId": "tenant_002",
+    "type": "OFFER_SCENARIO_COMPARISON",
+    "buyerId": "buyer_002",
+    "sellerId": null,
+    "propertyId": "property_008",
+    "inputs": {
+      "scenarios": [485000, 498000, 510000],
+      "downPaymentPercent": 20,
+      "illustrativeRatePercent": 6.5
+    },
+    "outputs": {
+      "scenarios": [
+        {
+          "price": 485000,
+          "loanAmount": 388000,
+          "principalAndInterest": 2452.42,
+          "taxesMonthly": 341.67,
+          "insuranceMonthly": 120,
+          "hoaMonthly": 0,
+          "totalMonthlyPayment": 2914.09
+        },
+        {
+          "price": 498000,
+          "loanAmount": 398400,
+          "principalAndInterest": 2518.16,
+          "taxesMonthly": 341.67,
+          "insuranceMonthly": 120,
+          "hoaMonthly": 0,
+          "totalMonthlyPayment": 2979.83
+        },
+        {
+          "price": 510000,
+          "loanAmount": 408000,
+          "principalAndInterest": 2578.84,
+          "taxesMonthly": 341.67,
+          "insuranceMonthly": 120,
+          "hoaMonthly": 0,
+          "totalMonthlyPayment": 3040.51
+        }
+      ]
+    },
+    "requestedVia": "PORTAL",
+    "computedAt": "2026-10-05T16:00:00Z"
+  },
+  {
+    "id": "fin_estimate_004",
+    "tenantId": "tenant_002",
+    "type": "NET_PROCEEDS",
+    "buyerId": null,
+    "sellerId": "seller_001",
+    "propertyId": "property_001",
+    "inputs": {
+      "salePrice": 482000,
+      "mortgagePayoff": 210000,
+      "listingCommissionPercent": 2.75,
+      "buyerAgentCommissionPercent": 2.5,
+      "closingCostPercent": 1
+    },
+    "outputs": {
+      "salePrice": 482000,
+      "commissionTotal": 25305,
+      "listingSideCommission": 13255,
+      "buyerSideCommission": 12050,
+      "mortgagePayoff": 210000,
+      "estimatedClosingCosts": 4820,
+      "netProceeds": 241875
+    },
+    "requestedVia": "AGENT",
+    "computedAt": "2026-10-07T16:00:00Z"
+  },
+  {
+    "id": "fin_estimate_005",
+    "tenantId": "tenant_002",
+    "type": "NET_PROCEEDS",
+    "buyerId": null,
+    "sellerId": "seller_002",
+    "propertyId": "property_002",
+    "inputs": {
+      "salePrice": 610000,
+      "mortgagePayoff": 265000,
+      "listingCommissionPercent": 2.75,
+      "buyerAgentCommissionPercent": 2.5,
+      "closingCostPercent": 1
+    },
+    "outputs": {
+      "salePrice": 610000,
+      "commissionTotal": 32025,
+      "listingSideCommission": 16775,
+      "buyerSideCommission": 15250,
+      "mortgagePayoff": 265000,
+      "estimatedClosingCosts": 6100,
+      "netProceeds": 306875
+    },
+    "requestedVia": "PORTAL",
+    "computedAt": "2026-10-09T16:00:00Z"
+  },
+  {
+    "id": "fin_estimate_006",
+    "tenantId": "tenant_002",
+    "type": "COMMISSION_BREAKDOWN",
+    "buyerId": null,
+    "sellerId": "seller_001",
+    "propertyId": "property_001",
+    "inputs": {
+      "salePrice": 482000,
+      "listingCommissionPercent": 2.75,
+      "buyerAgentCommissionPercent": 2.5
+    },
+    "outputs": {
+      "listingBrokerage": 13255,
+      "buyerBrokerage": 12050,
+      "total": 25305
+    },
+    "requestedVia": "AGENT",
+    "computedAt": "2026-10-11T16:00:00Z"
+  },
+  {
+    "id": "fin_estimate_007",
+    "tenantId": "tenant_004",
+    "type": "PAYMENT_CALCULATOR",
+    "buyerId": "buyer_007",
+    "sellerId": null,
+    "propertyId": "property_012",
+    "inputs": {
+      "price": 415000,
+      "downPaymentPercent": 10,
+      "illustrativeRatePercent": 6.5,
+      "termMonths": 360,
+      "linkedLoanId": "loan_012"
+    },
+    "outputs": {
+      "loanAmount": 373500,
+      "principalAndInterest": 2360.77,
+      "escrowMonthly": 540,
+      "totalMonthlyPayment": 2900.77
+    },
+    "requestedVia": "PORTAL",
+    "computedAt": "2026-10-13T16:00:00Z"
+  },
+  {
+    "id": "fin_estimate_008",
+    "tenantId": "tenant_004",
+    "type": "NET_PROCEEDS",
+    "buyerId": null,
+    "sellerId": "seller_005",
+    "propertyId": "property_011",
+    "inputs": {
+      "salePrice": 389000,
+      "mortgagePayoff": 0,
+      "listingCommissionPercent": 2.75,
+      "buyerAgentCommissionPercent": 2.5,
+      "closingCostPercent": 1.2
+    },
+    "outputs": {
+      "salePrice": 389000,
+      "commissionTotal": 20422.5,
+      "listingSideCommission": 10697.5,
+      "buyerSideCommission": 9725,
+      "mortgagePayoff": 0,
+      "estimatedClosingCosts": 4668,
+      "netProceeds": 363909.5
+    },
+    "requestedVia": "AGENT",
+    "computedAt": "2026-10-15T16:00:00Z"
+  }
+]

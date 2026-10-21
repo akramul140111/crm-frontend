@@ -1,0 +1,200 @@
+[
+  {
+    "id": "lender_001",
+    "tenantId": "tenant_001",
+    "name": "Evergreen Wholesale Lending",
+    "lenderType": "WHOLESALE",
+    "status": "ACTIVE",
+    "licensedStates": ["CO", "TX", "GA", "AZ"],
+    "nmlsId": "MOCK-NMLS-10010",
+    "website": "https://evergreenwholesalelending.example.com",
+    "relationScore": 88,
+    "businessRequirements": {
+      "brokerCompPlan": "LENDER_PAID",
+      "minUnitsPerQuarter": 0
+    },
+    "notes": null,
+    "updatedByUserId": "user_010",
+    "createdAt": "2025-11-01T15:00:00Z"
+  },
+  {
+    "id": "lender_002",
+    "tenantId": "tenant_001",
+    "name": "Meridian Home Funding",
+    "lenderType": "WHOLESALE",
+    "status": "ACTIVE",
+    "licensedStates": ["CO", "TX"],
+    "nmlsId": "MOCK-NMLS-10011",
+    "website": "https://meridianhomefunding.example.com",
+    "relationScore": 82,
+    "businessRequirements": {
+      "brokerCompPlan": "LENDER_PAID",
+      "minUnitsPerQuarter": 3
+    },
+    "notes": null,
+    "updatedByUserId": "user_010",
+    "createdAt": "2025-11-11T15:00:00Z"
+  },
+  {
+    "id": "lender_003",
+    "tenantId": "tenant_001",
+    "name": "Atlas Capital Mortgage",
+    "lenderType": "CORRESPONDENT",
+    "status": "ACTIVE",
+    "licensedStates": ["CO", "TX", "GA", "AZ", "IL"],
+    "nmlsId": "MOCK-NMLS-10012",
+    "website": "https://atlascapitalmortgage.example.com",
+    "relationScore": 91,
+    "businessRequirements": {
+      "brokerCompPlan": "LENDER_PAID",
+      "minUnitsPerQuarter": 0
+    },
+    "notes": null,
+    "updatedByUserId": "user_010",
+    "createdAt": "2025-11-21T15:00:00Z"
+  },
+  {
+    "id": "lender_004",
+    "tenantId": "tenant_001",
+    "name": "Bayside FHA Partners",
+    "lenderType": "WHOLESALE",
+    "status": "ACTIVE",
+    "licensedStates": ["GA", "FL", "CO", "TX"],
+    "nmlsId": "MOCK-NMLS-10013",
+    "website": "https://baysidefhapartners.example.com",
+    "relationScore": 76,
+    "businessRequirements": {
+      "brokerCompPlan": "LENDER_PAID",
+      "minUnitsPerQuarter": 3
+    },
+    "notes": null,
+    "updatedByUserId": "user_010",
+    "createdAt": "2025-12-01T15:00:00Z"
+  },
+  {
+    "id": "lender_005",
+    "tenantId": "tenant_001",
+    "name": "Northgate Commercial Capital",
+    "lenderType": "COMMERCIAL",
+    "status": "ACTIVE",
+    "licensedStates": ["CO", "TX", "AZ"],
+    "nmlsId": "MOCK-NMLS-10014",
+    "website": "https://northgatecommercialcapital.example.com",
+    "relationScore": 69,
+    "businessRequirements": {
+      "brokerCompPlan": "LENDER_PAID",
+      "minUnitsPerQuarter": 0
+    },
+    "notes": null,
+    "updatedByUserId": "user_010",
+    "createdAt": "2025-12-11T15:00:00Z"
+  },
+  {
+    "id": "lender_006",
+    "tenantId": "tenant_001",
+    "name": "Cobalt Non-QM Lending",
+    "lenderType": "NON_QM",
+    "status": "ON_HOLD",
+    "licensedStates": ["CO", "TX", "GA", "AZ"],
+    "nmlsId": "MOCK-NMLS-10015",
+    "website": "https://cobaltnonqmlending.example.com",
+    "relationScore": 54,
+    "businessRequirements": {
+      "brokerCompPlan": "LENDER_PAID",
+      "minUnitsPerQuarter": 3
+    },
+    "notes": "Submissions paused while compensation agreement is renewed (mock).",
+    "updatedByUserId": "user_010",
+    "createdAt": "2025-12-21T15:00:00Z"
+  },
+  {
+    "id": "lender_007",
+    "tenantId": "tenant_004",
+    "name": "Lakefront Wholesale",
+    "lenderType": "WHOLESALE",
+    "status": "ACTIVE",
+    "licensedStates": ["IL", "WI"],
+    "nmlsId": "MOCK-NMLS-10016",
+    "website": "https://lakefrontwholesale.example.com",
+    "relationScore": 84,
+    "businessRequirements": {
+      "brokerCompPlan": "LENDER_PAID",
+      "minUnitsPerQuarter": 0
+    },
+    "notes": null,
+    "updatedByUserId": "user_040",
+    "createdAt": "2025-12-31T15:00:00Z"
+  },
+  {
+    "id": "lender_008",
+    "tenantId": "tenant_004",
+    "name": "Prairie Mortgage Investors",
+    "lenderType": "CORRESPONDENT",
+    "status": "ACTIVE",
+    "licensedStates": ["IL"],
+    "nmlsId": "MOCK-NMLS-10017",
+    "website": "https://prairiemortgageinvestors.example.com",
+    "relationScore": 72,
+    "businessRequirements": {
+      "brokerCompPlan": "LENDER_PAID",
+      "minUnitsPerQuarter": 3
+    },
+    "notes": null,
+    "updatedByUserId": "user_040",
+    "createdAt": "2026-01-10T15:00:00Z"
+  },
+  {
+    "id": "lender_009",
+    "tenantId": "tenant_004",
+    "name": "Evergreen Wholesale Lending",
+    "lenderType": "WHOLESALE",
+    "status": "ACTIVE",
+    "licensedStates": ["IL", "IN"],
+    "nmlsId": "MOCK-NMLS-10018",
+    "website": "https://evergreenwholesalelending.example.com",
+    "relationScore": 86,
+    "businessRequirements": {
+      "brokerCompPlan": "LENDER_PAID",
+      "minUnitsPerQuarter": 0
+    },
+    "notes": null,
+    "updatedByUserId": "user_040",
+    "createdAt": "2026-01-20T15:00:00Z"
+  },
+  {
+    "id": "lender_010",
+    "tenantId": "tenant_006",
+    "name": "Sunset Correspondent Lending",
+    "lenderType": "CORRESPONDENT",
+    "status": "ACTIVE",
+    "licensedStates": ["AZ"],
+    "nmlsId": "MOCK-NMLS-10019",
+    "website": "https://sunsetcorrespondentlending.example.com",
+    "relationScore": 80,
+    "businessRequirements": {
+      "brokerCompPlan": "LENDER_PAID",
+      "minUnitsPerQuarter": 3
+    },
+    "notes": null,
+    "updatedByUserId": "user_060",
+    "createdAt": "2026-01-30T15:00:00Z"
+  },
+  {
+    "id": "lender_011",
+    "tenantId": "tenant_006",
+    "name": "Harborline Wholesale",
+    "lenderType": "WHOLESALE",
+    "status": "ACTIVE",
+    "licensedStates": ["AZ", "NV"],
+    "nmlsId": "MOCK-NMLS-10020",
+    "website": "https://harborlinewholesale.example.com",
+    "relationScore": 74,
+    "businessRequirements": {
+      "brokerCompPlan": "LENDER_PAID",
+      "minUnitsPerQuarter": 0
+    },
+    "notes": null,
+    "updatedByUserId": "user_060",
+    "createdAt": "2026-02-09T15:00:00Z"
+  }
+]

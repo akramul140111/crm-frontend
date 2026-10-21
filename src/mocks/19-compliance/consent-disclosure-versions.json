@@ -1,0 +1,38 @@
+[
+  {
+    "id": "consent_version_001",
+    "tenantId": null,
+    "version": "v2025.2",
+    "channels": ["SMS", "CALL", "EMAIL"],
+    "summary": "Mock disclosure v2025.2: consent to be contacted via SMS, CALL, EMAIL; message/data rates may apply; reply STOP to opt out.",
+    "effectiveFrom": "2025-06-01",
+    "effectiveTo": "2025-12-31",
+    "status": "RETIRED",
+    "validityMonths": 12,
+    "publishedByUserId": "user_001"
+  },
+  {
+    "id": "consent_version_002",
+    "tenantId": null,
+    "version": "v2026.1",
+    "channels": ["SMS", "CALL", "EMAIL", "RECORDING", "AI_VOICE", "DOC_SHARING", "SCREEN_CONTROL"],
+    "summary": "Mock disclosure v2026.1: consent to be contacted via SMS, CALL, EMAIL, RECORDING, AI_VOICE, DOC_SHARING, SCREEN_CONTROL; message/data rates may apply; reply STOP to opt out.",
+    "effectiveFrom": "2026-01-01",
+    "effectiveTo": null,
+    "status": "ACTIVE",
+    "validityMonths": 12,
+    "publishedByUserId": "user_001"
+  },
+  {
+    "id": "consent_version_003",
+    "tenantId": "tenant_003",
+    "version": "RB-2026.1",
+    "channels": ["SMS", "CALL", "EMAIL", "RECORDING"],
+    "summary": "Mock disclosure RB-2026.1: consent to be contacted via SMS, CALL, EMAIL, RECORDING; message/data rates may apply; reply STOP to opt out.",
+    "effectiveFrom": "2026-02-01",
+    "effectiveTo": null,
+    "status": "ACTIVE",
+    "validityMonths": 12,
+    "publishedByUserId": "user_030"
+  }
+]

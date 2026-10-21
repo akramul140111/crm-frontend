@@ -1,0 +1,46 @@
+[
+  {
+    "id": "ip_rule_001",
+    "tenantId": null,
+    "ruleType": "ALLOW",
+    "cidr": "192.0.2.0/24",
+    "appliesTo": "PLATFORM_STAFF",
+    "description": "Platform operations VPN",
+    "isActive": true,
+    "createdByUserId": "user_001",
+    "createdAt": "2026-05-05T13:00:00Z"
+  },
+  {
+    "id": "ip_rule_002",
+    "tenantId": "tenant_003",
+    "ruleType": "ALLOW",
+    "cidr": "198.51.100.0/24",
+    "appliesTo": "ALL_USERS",
+    "description": "Riverbend branch network",
+    "isActive": true,
+    "createdByUserId": "user_030",
+    "createdAt": "2026-05-25T13:00:00Z"
+  },
+  {
+    "id": "ip_rule_003",
+    "tenantId": "tenant_003",
+    "ruleType": "ALLOW",
+    "cidr": "203.0.113.64/27",
+    "appliesTo": "ADMINS_ONLY",
+    "description": "Riverbend admin VPN",
+    "isActive": true,
+    "createdByUserId": "user_030",
+    "createdAt": "2026-06-14T13:00:00Z"
+  },
+  {
+    "id": "ip_rule_004",
+    "tenantId": "tenant_001",
+    "ruleType": "DENY",
+    "cidr": "203.0.113.200/32",
+    "appliesTo": "ALL_USERS",
+    "description": "Blocked after repeated failed logins",
+    "isActive": true,
+    "createdByUserId": "user_010",
+    "createdAt": "2026-07-04T13:00:00Z"
+  }
+]

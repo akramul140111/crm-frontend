@@ -1,0 +1,202 @@
+[
+  {
+    "id": "task_comment_001",
+    "taskId": "task_001",
+    "tenantId": "tenant_001",
+    "authorUserId": "user_014",
+    "body": "Borrower says upload will happen tonight.",
+    "isInternalNote": true,
+    "isCompletionNote": false,
+    "createdAt": "2026-10-18T19:00:00Z"
+  },
+  {
+    "id": "task_comment_002",
+    "taskId": "task_002",
+    "tenantId": "tenant_001",
+    "authorUserId": "user_014",
+    "body": "Waiting on lender response.",
+    "isInternalNote": false,
+    "isCompletionNote": false,
+    "createdAt": "2026-10-08T20:00:00Z"
+  },
+  {
+    "id": "task_comment_003",
+    "taskId": "task_003",
+    "tenantId": "tenant_001",
+    "authorUserId": "user_014",
+    "body": "Escalated to branch manager.",
+    "isInternalNote": false,
+    "isCompletionNote": false,
+    "createdAt": "2026-10-12T21:00:00Z"
+  },
+  {
+    "id": "task_comment_004",
+    "taskId": "task_007",
+    "tenantId": "tenant_001",
+    "authorUserId": "user_014",
+    "body": "Client prefers text updates.",
+    "isInternalNote": true,
+    "isCompletionNote": false,
+    "createdAt": "2026-10-14T22:00:00Z"
+  },
+  {
+    "id": "task_comment_005",
+    "taskId": "task_010",
+    "tenantId": "tenant_003",
+    "authorUserId": "user_033",
+    "body": "Internal note: double-check employer name spelling.",
+    "isInternalNote": false,
+    "isCompletionNote": false,
+    "createdAt": "2026-10-10T23:00:00Z"
+  },
+  {
+    "id": "task_comment_006",
+    "taskId": "task_011",
+    "tenantId": "tenant_003",
+    "authorUserId": "user_033",
+    "body": "Done on my side - please review.",
+    "isInternalNote": false,
+    "isCompletionNote": false,
+    "createdAt": "2026-10-16T00:00:00Z"
+  },
+  {
+    "id": "task_comment_007",
+    "taskId": "task_029",
+    "tenantId": "tenant_004",
+    "authorUserId": "user_042",
+    "body": "Need manager approval before proceeding.",
+    "isInternalNote": true,
+    "isCompletionNote": false,
+    "createdAt": "2026-10-14T00:00:00Z"
+  },
+  {
+    "id": "task_comment_008",
+    "taskId": "task_030",
+    "tenantId": "tenant_002",
+    "authorUserId": "user_022",
+    "body": "Borrower says upload will happen tonight.",
+    "isInternalNote": false,
+    "isCompletionNote": false,
+    "createdAt": "2026-10-20T00:06:00Z"
+  },
+  {
+    "id": "task_comment_009",
+    "taskId": "task_031",
+    "tenantId": "tenant_002",
+    "authorUserId": "user_022",
+    "body": "Waiting on lender response.",
+    "isInternalNote": false,
+    "isCompletionNote": false,
+    "createdAt": "2026-10-20T05:05:00Z"
+  },
+  {
+    "id": "task_comment_010",
+    "taskId": "task_032",
+    "tenantId": "tenant_002",
+    "authorUserId": "user_021",
+    "body": "Escalated to branch manager.",
+    "isInternalNote": true,
+    "isCompletionNote": false,
+    "createdAt": "2026-10-18T06:10:00Z"
+  },
+  {
+    "id": "task_comment_011",
+    "taskId": "task_038",
+    "tenantId": "tenant_001",
+    "authorUserId": "user_012",
+    "body": "Client prefers text updates.",
+    "isInternalNote": false,
+    "isCompletionNote": false,
+    "createdAt": "2026-10-17T08:35:00Z"
+  },
+  {
+    "id": "task_comment_012",
+    "taskId": "task_039",
+    "tenantId": "tenant_001",
+    "authorUserId": "user_013",
+    "body": "Internal note: double-check employer name spelling.",
+    "isInternalNote": false,
+    "isCompletionNote": false,
+    "createdAt": "2026-10-20T03:02:00Z"
+  },
+  {
+    "id": "task_comment_013",
+    "taskId": "task_047",
+    "tenantId": "tenant_003",
+    "authorUserId": "user_035",
+    "body": "Done on my side - please review.",
+    "isInternalNote": true,
+    "isCompletionNote": false,
+    "createdAt": "2026-10-01T21:00:00Z"
+  },
+  {
+    "id": "task_comment_014",
+    "taskId": "task_048",
+    "tenantId": "tenant_003",
+    "authorUserId": "user_035",
+    "body": "Need manager approval before proceeding.",
+    "isInternalNote": false,
+    "isCompletionNote": false,
+    "createdAt": "2026-10-20T06:05:00Z"
+  },
+  {
+    "id": "task_comment_015",
+    "taskId": "task_049",
+    "tenantId": "tenant_001",
+    "authorUserId": "user_010",
+    "body": "Borrower says upload will happen tonight.",
+    "isInternalNote": false,
+    "isCompletionNote": false,
+    "createdAt": "2026-09-27T23:00:00Z"
+  },
+  {
+    "id": "task_comment_016",
+    "taskId": "task_004",
+    "tenantId": "tenant_001",
+    "authorUserId": "user_014",
+    "body": "Condition cleared in loan file",
+    "isInternalNote": false,
+    "isCompletionNote": true,
+    "createdAt": "2026-10-14T18:00:00Z"
+  },
+  {
+    "id": "task_comment_017",
+    "taskId": "task_005",
+    "tenantId": "tenant_001",
+    "authorUserId": "user_014",
+    "body": "Condition cleared in loan file",
+    "isInternalNote": false,
+    "isCompletionNote": true,
+    "createdAt": "2026-09-19T18:00:00Z"
+  },
+  {
+    "id": "task_comment_018",
+    "taskId": "task_006",
+    "tenantId": "tenant_001",
+    "authorUserId": "user_014",
+    "body": "Condition cleared in loan file",
+    "isInternalNote": false,
+    "isCompletionNote": true,
+    "createdAt": "2026-10-04T18:00:00Z"
+  },
+  {
+    "id": "task_comment_019",
+    "taskId": "task_008",
+    "tenantId": "tenant_001",
+    "authorUserId": "user_014",
+    "body": "Condition cleared in loan file",
+    "isInternalNote": false,
+    "isCompletionNote": true,
+    "createdAt": "2026-07-19T18:00:00Z"
+  },
+  {
+    "id": "task_comment_020",
+    "taskId": "task_009",
+    "tenantId": "tenant_001",
+    "authorUserId": "user_014",
+    "body": "Condition cleared in loan file",
+    "isInternalNote": false,
+    "isCompletionNote": true,
+    "createdAt": "2026-08-07T18:00:00Z"
+  }
+]

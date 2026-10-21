@@ -1,0 +1,67 @@
+[
+  {
+    "id": "impersonation_001",
+    "adminUserId": "user_001",
+    "targetUserId": "user_014",
+    "targetTenantId": "tenant_001",
+    "supportTicketId": "support_ticket_001",
+    "reason": "Investigate checklist items not syncing for loan_001",
+    "startedAt": "2026-10-14T15:02:00Z",
+    "endedAt": "2026-10-14T15:24:00Z",
+    "status": "ENDED",
+    "ipAddress": "192.0.2.3",
+    "actionsPerformed": 3
+  },
+  {
+    "id": "impersonation_002",
+    "adminUserId": "user_002",
+    "targetUserId": "user_022",
+    "targetTenantId": "tenant_002",
+    "supportTicketId": "support_ticket_003",
+    "reason": "Reproduce portal offer comparison display issue",
+    "startedAt": "2026-10-16T17:40:00Z",
+    "endedAt": "2026-10-16T17:55:00Z",
+    "status": "ENDED",
+    "ipAddress": "192.0.2.4",
+    "actionsPerformed": 4
+  },
+  {
+    "id": "impersonation_003",
+    "adminUserId": "user_001",
+    "targetUserId": "user_031",
+    "targetTenantId": "tenant_003",
+    "supportTicketId": null,
+    "reason": "Verify AUS findings upload permissions after role change",
+    "startedAt": "2026-09-29T13:10:00Z",
+    "endedAt": "2026-09-29T13:19:00Z",
+    "status": "ENDED",
+    "ipAddress": "192.0.2.5",
+    "actionsPerformed": 5
+  },
+  {
+    "id": "impersonation_004",
+    "adminUserId": "user_002",
+    "targetUserId": "user_061",
+    "targetTenantId": "tenant_006",
+    "supportTicketId": "support_ticket_005",
+    "reason": "Confirm read-only mode after plan downgrade",
+    "startedAt": "2026-10-02T19:25:00Z",
+    "endedAt": "2026-10-02T19:56:00Z",
+    "status": "ENDED",
+    "ipAddress": "192.0.2.6",
+    "actionsPerformed": 6
+  },
+  {
+    "id": "impersonation_005",
+    "adminUserId": "user_001",
+    "targetUserId": "user_042",
+    "targetTenantId": "tenant_004",
+    "supportTicketId": "support_ticket_006",
+    "reason": "Live troubleshooting of showing scheduler",
+    "startedAt": "2026-10-20T14:50:00Z",
+    "endedAt": null,
+    "status": "ACTIVE",
+    "ipAddress": "192.0.2.7",
+    "actionsPerformed": 1
+  }
+]

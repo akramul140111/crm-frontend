@@ -1,0 +1,874 @@
+[
+  {
+    "id": "lead_tag_assign_001",
+    "leadId": "lead_001",
+    "tagId": "tag_010",
+    "tenantId": "tenant_001",
+    "appliedBy": "BULK_ACTION",
+    "appliedAt": "2026-09-02T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_002",
+    "leadId": "lead_001",
+    "tagId": "tag_006",
+    "tenantId": "tenant_001",
+    "appliedBy": "USER",
+    "appliedAt": "2026-09-02T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_003",
+    "leadId": "lead_001",
+    "tagId": "tag_002",
+    "tenantId": "tenant_001",
+    "appliedBy": "USER",
+    "appliedAt": "2026-09-02T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_004",
+    "leadId": "lead_002",
+    "tagId": "tag_010",
+    "tenantId": "tenant_001",
+    "appliedBy": "USER",
+    "appliedAt": "2026-08-20T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_005",
+    "leadId": "lead_002",
+    "tagId": "tag_007",
+    "tenantId": "tenant_001",
+    "appliedBy": "USER",
+    "appliedAt": "2026-08-20T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_006",
+    "leadId": "lead_002",
+    "tagId": "tag_002",
+    "tenantId": "tenant_001",
+    "appliedBy": "BULK_ACTION",
+    "appliedAt": "2026-08-20T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_007",
+    "leadId": "lead_003",
+    "tagId": "tag_010",
+    "tenantId": "tenant_001",
+    "appliedBy": "USER",
+    "appliedAt": "2026-08-04T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_008",
+    "leadId": "lead_003",
+    "tagId": "tag_006",
+    "tenantId": "tenant_001",
+    "appliedBy": "USER",
+    "appliedAt": "2026-08-04T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_009",
+    "leadId": "lead_004",
+    "tagId": "tag_010",
+    "tenantId": "tenant_001",
+    "appliedBy": "USER",
+    "appliedAt": "2026-10-09T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_010",
+    "leadId": "lead_004",
+    "tagId": "tag_007",
+    "tenantId": "tenant_001",
+    "appliedBy": "USER",
+    "appliedAt": "2026-10-09T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_011",
+    "leadId": "lead_005",
+    "tagId": "tag_010",
+    "tenantId": "tenant_001",
+    "appliedBy": "BULK_ACTION",
+    "appliedAt": "2026-06-12T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_012",
+    "leadId": "lead_005",
+    "tagId": "tag_007",
+    "tenantId": "tenant_001",
+    "appliedBy": "USER",
+    "appliedAt": "2026-06-12T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_013",
+    "leadId": "lead_005",
+    "tagId": "tag_005",
+    "tenantId": "tenant_001",
+    "appliedBy": "USER",
+    "appliedAt": "2026-06-12T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_014",
+    "leadId": "lead_006",
+    "tagId": "tag_010",
+    "tenantId": "tenant_001",
+    "appliedBy": "USER",
+    "appliedAt": "2026-06-10T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_015",
+    "leadId": "lead_006",
+    "tagId": "tag_008",
+    "tenantId": "tenant_001",
+    "appliedBy": "USER",
+    "appliedAt": "2026-06-10T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_016",
+    "leadId": "lead_007",
+    "tagId": "tag_010",
+    "tenantId": "tenant_001",
+    "appliedBy": "BULK_ACTION",
+    "appliedAt": "2026-09-26T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_017",
+    "leadId": "lead_007",
+    "tagId": "tag_007",
+    "tenantId": "tenant_001",
+    "appliedBy": "USER",
+    "appliedAt": "2026-09-26T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_018",
+    "leadId": "lead_008",
+    "tagId": "tag_010",
+    "tenantId": "tenant_001",
+    "appliedBy": "USER",
+    "appliedAt": "2026-10-19T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_019",
+    "leadId": "lead_008",
+    "tagId": "tag_006",
+    "tenantId": "tenant_001",
+    "appliedBy": "USER",
+    "appliedAt": "2026-10-19T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_020",
+    "leadId": "lead_009",
+    "tagId": "tag_010",
+    "tenantId": "tenant_001",
+    "appliedBy": "USER",
+    "appliedAt": "2026-10-10T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_021",
+    "leadId": "lead_009",
+    "tagId": "tag_007",
+    "tenantId": "tenant_001",
+    "appliedBy": "BULK_ACTION",
+    "appliedAt": "2026-10-10T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_022",
+    "leadId": "lead_010",
+    "tagId": "tag_010",
+    "tenantId": "tenant_001",
+    "appliedBy": "USER",
+    "appliedAt": "2026-07-15T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_023",
+    "leadId": "lead_010",
+    "tagId": "tag_008",
+    "tenantId": "tenant_001",
+    "appliedBy": "USER",
+    "appliedAt": "2026-07-15T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_024",
+    "leadId": "lead_011",
+    "tagId": "tag_010",
+    "tenantId": "tenant_001",
+    "appliedBy": "USER",
+    "appliedAt": "2025-08-12T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_025",
+    "leadId": "lead_011",
+    "tagId": "tag_009",
+    "tenantId": "tenant_001",
+    "appliedBy": "USER",
+    "appliedAt": "2025-08-12T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_026",
+    "leadId": "lead_012",
+    "tagId": "tag_010",
+    "tenantId": "tenant_001",
+    "appliedBy": "BULK_ACTION",
+    "appliedAt": "2026-10-19T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_027",
+    "leadId": "lead_012",
+    "tagId": "tag_006",
+    "tenantId": "tenant_001",
+    "appliedBy": "USER",
+    "appliedAt": "2026-10-19T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_028",
+    "leadId": "lead_013",
+    "tagId": "tag_010",
+    "tenantId": "tenant_001",
+    "appliedBy": "USER",
+    "appliedAt": "2026-10-18T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_029",
+    "leadId": "lead_013",
+    "tagId": "tag_007",
+    "tenantId": "tenant_001",
+    "appliedBy": "USER",
+    "appliedAt": "2026-10-18T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_030",
+    "leadId": "lead_014",
+    "tagId": "tag_010",
+    "tenantId": "tenant_001",
+    "appliedBy": "USER",
+    "appliedAt": "2026-09-20T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_031",
+    "leadId": "lead_014",
+    "tagId": "tag_008",
+    "tenantId": "tenant_001",
+    "appliedBy": "BULK_ACTION",
+    "appliedAt": "2026-09-20T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_032",
+    "leadId": "lead_015",
+    "tagId": "tag_010",
+    "tenantId": "tenant_001",
+    "appliedBy": "USER",
+    "appliedAt": "2026-10-15T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_033",
+    "leadId": "lead_015",
+    "tagId": "tag_007",
+    "tenantId": "tenant_001",
+    "appliedBy": "USER",
+    "appliedAt": "2026-10-15T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_034",
+    "leadId": "lead_016",
+    "tagId": "tag_010",
+    "tenantId": "tenant_003",
+    "appliedBy": "USER",
+    "appliedAt": "2026-08-27T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_035",
+    "leadId": "lead_016",
+    "tagId": "tag_006",
+    "tenantId": "tenant_003",
+    "appliedBy": "USER",
+    "appliedAt": "2026-08-27T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_036",
+    "leadId": "lead_016",
+    "tagId": "tag_002",
+    "tenantId": "tenant_003",
+    "appliedBy": "BULK_ACTION",
+    "appliedAt": "2026-08-27T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_037",
+    "leadId": "lead_017",
+    "tagId": "tag_010",
+    "tenantId": "tenant_003",
+    "appliedBy": "USER",
+    "appliedAt": "2026-08-22T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_038",
+    "leadId": "lead_017",
+    "tagId": "tag_007",
+    "tenantId": "tenant_003",
+    "appliedBy": "USER",
+    "appliedAt": "2026-08-22T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_039",
+    "leadId": "lead_018",
+    "tagId": "tag_010",
+    "tenantId": "tenant_003",
+    "appliedBy": "USER",
+    "appliedAt": "2026-07-30T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_040",
+    "leadId": "lead_018",
+    "tagId": "tag_008",
+    "tenantId": "tenant_003",
+    "appliedBy": "USER",
+    "appliedAt": "2026-07-30T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_041",
+    "leadId": "lead_019",
+    "tagId": "tag_010",
+    "tenantId": "tenant_003",
+    "appliedBy": "BULK_ACTION",
+    "appliedAt": "2026-04-15T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_042",
+    "leadId": "lead_019",
+    "tagId": "tag_007",
+    "tenantId": "tenant_003",
+    "appliedBy": "USER",
+    "appliedAt": "2026-04-15T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_043",
+    "leadId": "lead_019",
+    "tagId": "tag_002",
+    "tenantId": "tenant_003",
+    "appliedBy": "USER",
+    "appliedAt": "2026-04-15T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_044",
+    "leadId": "lead_020",
+    "tagId": "tag_010",
+    "tenantId": "tenant_003",
+    "appliedBy": "USER",
+    "appliedAt": "2026-10-13T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_045",
+    "leadId": "lead_020",
+    "tagId": "tag_006",
+    "tenantId": "tenant_003",
+    "appliedBy": "USER",
+    "appliedAt": "2026-10-13T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_046",
+    "leadId": "lead_021",
+    "tagId": "tag_001",
+    "tenantId": "tenant_004",
+    "appliedBy": "BULK_ACTION",
+    "appliedAt": "2026-08-18T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_047",
+    "leadId": "lead_021",
+    "tagId": "tag_006",
+    "tenantId": "tenant_004",
+    "appliedBy": "USER",
+    "appliedAt": "2026-08-18T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_048",
+    "leadId": "lead_021",
+    "tagId": "tag_002",
+    "tenantId": "tenant_004",
+    "appliedBy": "USER",
+    "appliedAt": "2026-08-18T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_049",
+    "leadId": "lead_022",
+    "tagId": "tag_001",
+    "tenantId": "tenant_004",
+    "appliedBy": "USER",
+    "appliedAt": "2026-09-30T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_050",
+    "leadId": "lead_022",
+    "tagId": "tag_007",
+    "tenantId": "tenant_004",
+    "appliedBy": "USER",
+    "appliedAt": "2026-09-30T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_051",
+    "leadId": "lead_023",
+    "tagId": "tag_003",
+    "tenantId": "tenant_004",
+    "appliedBy": "BULK_ACTION",
+    "appliedAt": "2026-09-01T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_052",
+    "leadId": "lead_023",
+    "tagId": "tag_007",
+    "tenantId": "tenant_004",
+    "appliedBy": "USER",
+    "appliedAt": "2026-09-01T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_053",
+    "leadId": "lead_024",
+    "tagId": "tag_001",
+    "tenantId": "tenant_002",
+    "appliedBy": "USER",
+    "appliedAt": "2026-08-11T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_054",
+    "leadId": "lead_024",
+    "tagId": "tag_006",
+    "tenantId": "tenant_002",
+    "appliedBy": "USER",
+    "appliedAt": "2026-08-11T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_055",
+    "leadId": "lead_024",
+    "tagId": "tag_002",
+    "tenantId": "tenant_002",
+    "appliedBy": "USER",
+    "appliedAt": "2026-08-11T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_056",
+    "leadId": "lead_025",
+    "tagId": "tag_001",
+    "tenantId": "tenant_002",
+    "appliedBy": "BULK_ACTION",
+    "appliedAt": "2026-08-03T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_057",
+    "leadId": "lead_025",
+    "tagId": "tag_006",
+    "tenantId": "tenant_002",
+    "appliedBy": "USER",
+    "appliedAt": "2026-08-03T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_058",
+    "leadId": "lead_026",
+    "tagId": "tag_003",
+    "tenantId": "tenant_002",
+    "appliedBy": "USER",
+    "appliedAt": "2026-08-25T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_059",
+    "leadId": "lead_026",
+    "tagId": "tag_006",
+    "tenantId": "tenant_002",
+    "appliedBy": "USER",
+    "appliedAt": "2026-08-25T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_060",
+    "leadId": "lead_026",
+    "tagId": "tag_004",
+    "tenantId": "tenant_002",
+    "appliedBy": "USER",
+    "appliedAt": "2026-08-25T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_061",
+    "leadId": "lead_027",
+    "tagId": "tag_003",
+    "tenantId": "tenant_002",
+    "appliedBy": "BULK_ACTION",
+    "appliedAt": "2026-09-10T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_062",
+    "leadId": "lead_027",
+    "tagId": "tag_007",
+    "tenantId": "tenant_002",
+    "appliedBy": "USER",
+    "appliedAt": "2026-09-10T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_063",
+    "leadId": "lead_028",
+    "tagId": "tag_001",
+    "tenantId": "tenant_002",
+    "appliedBy": "USER",
+    "appliedAt": "2026-06-20T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_064",
+    "leadId": "lead_028",
+    "tagId": "tag_007",
+    "tenantId": "tenant_002",
+    "appliedBy": "USER",
+    "appliedAt": "2026-06-20T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_065",
+    "leadId": "lead_029",
+    "tagId": "tag_001",
+    "tenantId": "tenant_002",
+    "appliedBy": "USER",
+    "appliedAt": "2026-10-19T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_066",
+    "leadId": "lead_029",
+    "tagId": "tag_006",
+    "tenantId": "tenant_002",
+    "appliedBy": "BULK_ACTION",
+    "appliedAt": "2026-10-19T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_067",
+    "leadId": "lead_030",
+    "tagId": "tag_003",
+    "tenantId": "tenant_002",
+    "appliedBy": "USER",
+    "appliedAt": "2026-10-08T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_068",
+    "leadId": "lead_030",
+    "tagId": "tag_007",
+    "tenantId": "tenant_002",
+    "appliedBy": "USER",
+    "appliedAt": "2026-10-08T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_069",
+    "leadId": "lead_031",
+    "tagId": "tag_001",
+    "tenantId": "tenant_002",
+    "appliedBy": "USER",
+    "appliedAt": "2026-09-14T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_070",
+    "leadId": "lead_031",
+    "tagId": "tag_007",
+    "tenantId": "tenant_002",
+    "appliedBy": "USER",
+    "appliedAt": "2026-09-14T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_071",
+    "leadId": "lead_031",
+    "tagId": "tag_002",
+    "tenantId": "tenant_002",
+    "appliedBy": "BULK_ACTION",
+    "appliedAt": "2026-09-14T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_072",
+    "leadId": "lead_032",
+    "tagId": "tag_001",
+    "tenantId": "tenant_002",
+    "appliedBy": "USER",
+    "appliedAt": "2025-02-10T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_073",
+    "leadId": "lead_032",
+    "tagId": "tag_009",
+    "tenantId": "tenant_002",
+    "appliedBy": "USER",
+    "appliedAt": "2025-02-10T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_074",
+    "leadId": "lead_033",
+    "tagId": "tag_001",
+    "tenantId": "tenant_002",
+    "appliedBy": "USER",
+    "appliedAt": "2026-09-05T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_075",
+    "leadId": "lead_033",
+    "tagId": "tag_007",
+    "tenantId": "tenant_002",
+    "appliedBy": "USER",
+    "appliedAt": "2026-09-05T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_076",
+    "leadId": "lead_034",
+    "tagId": "tag_003",
+    "tenantId": "tenant_002",
+    "appliedBy": "BULK_ACTION",
+    "appliedAt": "2026-03-28T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_077",
+    "leadId": "lead_034",
+    "tagId": "tag_008",
+    "tenantId": "tenant_002",
+    "appliedBy": "USER",
+    "appliedAt": "2026-03-28T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_078",
+    "leadId": "lead_035",
+    "tagId": "tag_003",
+    "tenantId": "tenant_002",
+    "appliedBy": "USER",
+    "appliedAt": "2026-09-22T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_079",
+    "leadId": "lead_035",
+    "tagId": "tag_007",
+    "tenantId": "tenant_002",
+    "appliedBy": "USER",
+    "appliedAt": "2026-09-22T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_080",
+    "leadId": "lead_036",
+    "tagId": "tag_001",
+    "tenantId": "tenant_005",
+    "appliedBy": "USER",
+    "appliedAt": "2026-10-11T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_081",
+    "leadId": "lead_036",
+    "tagId": "tag_007",
+    "tenantId": "tenant_005",
+    "appliedBy": "BULK_ACTION",
+    "appliedAt": "2026-10-11T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_082",
+    "leadId": "lead_037",
+    "tagId": "tag_003",
+    "tenantId": "tenant_005",
+    "appliedBy": "USER",
+    "appliedAt": "2026-09-24T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_083",
+    "leadId": "lead_037",
+    "tagId": "tag_006",
+    "tenantId": "tenant_005",
+    "appliedBy": "USER",
+    "appliedAt": "2026-09-24T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_084",
+    "leadId": "lead_037",
+    "tagId": "tag_004",
+    "tenantId": "tenant_005",
+    "appliedBy": "USER",
+    "appliedAt": "2026-09-24T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_085",
+    "leadId": "lead_038",
+    "tagId": "tag_010",
+    "tenantId": "tenant_006",
+    "appliedBy": "USER",
+    "appliedAt": "2026-10-11T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_086",
+    "leadId": "lead_038",
+    "tagId": "tag_007",
+    "tenantId": "tenant_006",
+    "appliedBy": "BULK_ACTION",
+    "appliedAt": "2026-10-11T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_087",
+    "leadId": "lead_039",
+    "tagId": "tag_010",
+    "tenantId": "tenant_006",
+    "appliedBy": "USER",
+    "appliedAt": "2026-10-16T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_088",
+    "leadId": "lead_039",
+    "tagId": "tag_008",
+    "tenantId": "tenant_006",
+    "appliedBy": "USER",
+    "appliedAt": "2026-10-16T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_089",
+    "leadId": "lead_040",
+    "tagId": "tag_010",
+    "tenantId": "tenant_007",
+    "appliedBy": "USER",
+    "appliedAt": "2026-10-05T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_090",
+    "leadId": "lead_040",
+    "tagId": "tag_007",
+    "tenantId": "tenant_007",
+    "appliedBy": "USER",
+    "appliedAt": "2026-10-05T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_091",
+    "leadId": "lead_041",
+    "tagId": "tag_001",
+    "tenantId": "tenant_002",
+    "appliedBy": "BULK_ACTION",
+    "appliedAt": "2026-03-02T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_092",
+    "leadId": "lead_041",
+    "tagId": "tag_007",
+    "tenantId": "tenant_002",
+    "appliedBy": "USER",
+    "appliedAt": "2026-03-02T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_093",
+    "leadId": "lead_042",
+    "tagId": "tag_010",
+    "tenantId": "tenant_004",
+    "appliedBy": "USER",
+    "appliedAt": "2026-09-23T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_094",
+    "leadId": "lead_042",
+    "tagId": "tag_006",
+    "tenantId": "tenant_004",
+    "appliedBy": "USER",
+    "appliedAt": "2026-09-23T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_095",
+    "leadId": "lead_042",
+    "tagId": "tag_002",
+    "tenantId": "tenant_004",
+    "appliedBy": "USER",
+    "appliedAt": "2026-09-23T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_096",
+    "leadId": "lead_043",
+    "tagId": "tag_010",
+    "tenantId": "tenant_004",
+    "appliedBy": "BULK_ACTION",
+    "appliedAt": "2026-10-03T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_097",
+    "leadId": "lead_043",
+    "tagId": "tag_007",
+    "tenantId": "tenant_004",
+    "appliedBy": "USER",
+    "appliedAt": "2026-10-03T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_098",
+    "leadId": "lead_044",
+    "tagId": "tag_011",
+    "tenantId": "tenant_002",
+    "appliedBy": "USER",
+    "appliedAt": "2026-10-12T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_099",
+    "leadId": "lead_044",
+    "tagId": "tag_007",
+    "tenantId": "tenant_002",
+    "appliedBy": "USER",
+    "appliedAt": "2026-10-12T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_100",
+    "leadId": "lead_001",
+    "tagId": "tag_012",
+    "tenantId": "tenant_001",
+    "appliedBy": "USER",
+    "appliedAt": "2026-09-02T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_101",
+    "leadId": "lead_007",
+    "tagId": "tag_013",
+    "tenantId": "tenant_001",
+    "appliedBy": "BULK_ACTION",
+    "appliedAt": "2026-09-26T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_102",
+    "leadId": "lead_009",
+    "tagId": "tag_014",
+    "tenantId": "tenant_001",
+    "appliedBy": "USER",
+    "appliedAt": "2026-10-10T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_103",
+    "leadId": "lead_015",
+    "tagId": "tag_014",
+    "tenantId": "tenant_001",
+    "appliedBy": "USER",
+    "appliedAt": "2026-10-15T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_104",
+    "leadId": "lead_026",
+    "tagId": "tag_015",
+    "tenantId": "tenant_002",
+    "appliedBy": "USER",
+    "appliedAt": "2026-08-25T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_105",
+    "leadId": "lead_031",
+    "tagId": "tag_015",
+    "tenantId": "tenant_002",
+    "appliedBy": "USER",
+    "appliedAt": "2026-09-14T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_106",
+    "leadId": "lead_027",
+    "tagId": "tag_016",
+    "tenantId": "tenant_002",
+    "appliedBy": "BULK_ACTION",
+    "appliedAt": "2026-09-10T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_107",
+    "leadId": "lead_019",
+    "tagId": "tag_017",
+    "tenantId": "tenant_003",
+    "appliedBy": "USER",
+    "appliedAt": "2026-04-15T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_108",
+    "leadId": "lead_021",
+    "tagId": "tag_018",
+    "tenantId": "tenant_004",
+    "appliedBy": "USER",
+    "appliedAt": "2026-08-18T13:00:00Z"
+  },
+  {
+    "id": "lead_tag_assign_109",
+    "leadId": "lead_042",
+    "tagId": "tag_018",
+    "tenantId": "tenant_004",
+    "appliedBy": "USER",
+    "appliedAt": "2026-09-23T13:00:00Z"
+  }
+]

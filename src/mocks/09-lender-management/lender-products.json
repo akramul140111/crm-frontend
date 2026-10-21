@@ -1,0 +1,359 @@
+[
+  {
+    "id": "lender_product_001",
+    "lenderId": "lender_001",
+    "tenantId": "tenant_001",
+    "name": "Conventional 30 Fixed",
+    "loanProgram": "CONV_30_FIXED",
+    "eligibility": {
+      "loanTypes": ["CONVENTIONAL"],
+      "transactionTypes": ["PURCHASE", "REFINANCE"],
+      "propertyTypes": ["SINGLE_FAMILY", "CONDO", "TOWNHOUSE"],
+      "occupancyTypes": ["PRIMARY_RESIDENCE", "SECOND_HOME", "INVESTMENT"],
+      "states": ["CO", "TX", "GA", "AZ"],
+      "minCreditScore": 680,
+      "maxLtv": 97,
+      "maxDti": 45,
+      "minLoanAmount": 50000,
+      "maxLoanAmount": 806500,
+      "ltvAppliesTo": "LTV"
+    },
+    "isActive": true
+  },
+  {
+    "id": "lender_product_002",
+    "lenderId": "lender_001",
+    "tenantId": "tenant_001",
+    "name": "FHA 30 Fixed",
+    "loanProgram": "FHA_30_FIXED",
+    "eligibility": {
+      "loanTypes": ["FHA"],
+      "transactionTypes": ["PURCHASE", "REFINANCE"],
+      "propertyTypes": ["SINGLE_FAMILY", "CONDO", "TOWNHOUSE"],
+      "occupancyTypes": ["PRIMARY_RESIDENCE"],
+      "states": ["CO", "TX", "GA"],
+      "minCreditScore": 600,
+      "maxLtv": 96.5,
+      "maxDti": 50,
+      "minLoanAmount": 50000,
+      "maxLoanAmount": 524225,
+      "ltvAppliesTo": "LTV"
+    },
+    "isActive": true
+  },
+  {
+    "id": "lender_product_003",
+    "lenderId": "lender_002",
+    "tenantId": "tenant_001",
+    "name": "Conventional Prime",
+    "loanProgram": "CONV_30_FIXED",
+    "eligibility": {
+      "loanTypes": ["CONVENTIONAL"],
+      "transactionTypes": ["PURCHASE", "REFINANCE"],
+      "propertyTypes": ["SINGLE_FAMILY", "TOWNHOUSE"],
+      "occupancyTypes": ["PRIMARY_RESIDENCE", "SECOND_HOME"],
+      "states": ["CO", "TX"],
+      "minCreditScore": 720,
+      "maxLtv": 95,
+      "maxDti": 43,
+      "minLoanAmount": 100000,
+      "maxLoanAmount": 806500,
+      "ltvAppliesTo": "LTV"
+    },
+    "isActive": true
+  },
+  {
+    "id": "lender_product_004",
+    "lenderId": "lender_002",
+    "tenantId": "tenant_001",
+    "name": "HELOC Flex",
+    "loanProgram": "HELOC_20_VARIABLE",
+    "eligibility": {
+      "loanTypes": ["HELOC"],
+      "transactionTypes": ["HELOC"],
+      "propertyTypes": ["SINGLE_FAMILY", "TOWNHOUSE"],
+      "occupancyTypes": ["PRIMARY_RESIDENCE"],
+      "states": ["CO", "TX"],
+      "minCreditScore": 700,
+      "maxLtv": 85,
+      "maxDti": 43,
+      "minLoanAmount": 25000,
+      "maxLoanAmount": 250000,
+      "ltvAppliesTo": "CLTV"
+    },
+    "isActive": true
+  },
+  {
+    "id": "lender_product_005",
+    "lenderId": "lender_003",
+    "tenantId": "tenant_001",
+    "name": "Conventional 30 Fixed",
+    "loanProgram": "CONV_30_FIXED",
+    "eligibility": {
+      "loanTypes": ["CONVENTIONAL"],
+      "transactionTypes": ["PURCHASE", "REFINANCE", "CASH_OUT_REFINANCE"],
+      "propertyTypes": ["SINGLE_FAMILY", "CONDO", "TOWNHOUSE", "MULTI_FAMILY"],
+      "occupancyTypes": ["PRIMARY_RESIDENCE", "SECOND_HOME", "INVESTMENT"],
+      "states": ["CO", "TX", "GA", "AZ", "IL"],
+      "minCreditScore": 660,
+      "maxLtv": 95,
+      "maxDti": 50,
+      "minLoanAmount": 75000,
+      "maxLoanAmount": 806500,
+      "ltvAppliesTo": "LTV"
+    },
+    "isActive": true
+  },
+  {
+    "id": "lender_product_006",
+    "lenderId": "lender_003",
+    "tenantId": "tenant_001",
+    "name": "Jumbo 30 Fixed",
+    "loanProgram": "JUMBO_30_FIXED",
+    "eligibility": {
+      "loanTypes": ["JUMBO"],
+      "transactionTypes": ["PURCHASE", "REFINANCE"],
+      "propertyTypes": ["SINGLE_FAMILY"],
+      "occupancyTypes": ["PRIMARY_RESIDENCE", "SECOND_HOME"],
+      "states": ["CO", "TX", "GA", "AZ", "IL"],
+      "minCreditScore": 740,
+      "maxLtv": 80,
+      "maxDti": 43,
+      "minLoanAmount": 806501,
+      "maxLoanAmount": 3000000,
+      "ltvAppliesTo": "LTV"
+    },
+    "isActive": true
+  },
+  {
+    "id": "lender_product_007",
+    "lenderId": "lender_004",
+    "tenantId": "tenant_001",
+    "name": "FHA Standard",
+    "loanProgram": "FHA_30_FIXED",
+    "eligibility": {
+      "loanTypes": ["FHA"],
+      "transactionTypes": ["PURCHASE", "REFINANCE"],
+      "propertyTypes": ["SINGLE_FAMILY", "CONDO", "TOWNHOUSE", "MULTI_FAMILY"],
+      "occupancyTypes": ["PRIMARY_RESIDENCE"],
+      "states": ["GA", "FL", "CO", "TX"],
+      "minCreditScore": 580,
+      "maxLtv": 96.5,
+      "maxDti": 55,
+      "minLoanAmount": 50000,
+      "maxLoanAmount": 524225,
+      "ltvAppliesTo": "LTV"
+    },
+    "isActive": true
+  },
+  {
+    "id": "lender_product_008",
+    "lenderId": "lender_004",
+    "tenantId": "tenant_001",
+    "name": "VA 30 Fixed",
+    "loanProgram": "VA_30_FIXED",
+    "eligibility": {
+      "loanTypes": ["VA"],
+      "transactionTypes": ["PURCHASE", "REFINANCE"],
+      "propertyTypes": ["SINGLE_FAMILY", "CONDO", "TOWNHOUSE"],
+      "occupancyTypes": ["PRIMARY_RESIDENCE"],
+      "states": ["GA", "CO", "TX"],
+      "minCreditScore": 600,
+      "maxLtv": 100,
+      "maxDti": 60,
+      "minLoanAmount": 50000,
+      "maxLoanAmount": 1500000,
+      "ltvAppliesTo": "LTV"
+    },
+    "isActive": true
+  },
+  {
+    "id": "lender_product_009",
+    "lenderId": "lender_005",
+    "tenantId": "tenant_001",
+    "name": "Commercial Mixed-Use 25",
+    "loanProgram": "COMMERCIAL_25_BALLOON",
+    "eligibility": {
+      "loanTypes": ["COMMERCIAL"],
+      "transactionTypes": ["PURCHASE", "REFINANCE"],
+      "propertyTypes": ["MIXED_USE", "MULTI_FAMILY"],
+      "occupancyTypes": ["INVESTMENT"],
+      "states": ["CO", "TX", "AZ"],
+      "minCreditScore": 680,
+      "maxLtv": 75,
+      "maxDti": 50,
+      "minLoanAmount": 250000,
+      "maxLoanAmount": 5000000,
+      "ltvAppliesTo": "LTV"
+    },
+    "isActive": true
+  },
+  {
+    "id": "lender_product_010",
+    "lenderId": "lender_006",
+    "tenantId": "tenant_001",
+    "name": "Bank Statement Non-QM",
+    "loanProgram": "NON_QM_BANK_STATEMENT",
+    "eligibility": {
+      "loanTypes": ["CONVENTIONAL", "NON_QM"],
+      "transactionTypes": ["PURCHASE", "REFINANCE"],
+      "propertyTypes": ["SINGLE_FAMILY", "CONDO"],
+      "occupancyTypes": ["PRIMARY_RESIDENCE", "INVESTMENT"],
+      "states": ["CO", "TX", "GA", "AZ"],
+      "minCreditScore": 640,
+      "maxLtv": 90,
+      "maxDti": 55,
+      "minLoanAmount": 100000,
+      "maxLoanAmount": 2000000,
+      "ltvAppliesTo": "LTV"
+    },
+    "isActive": true
+  },
+  {
+    "id": "lender_product_011",
+    "lenderId": "lender_007",
+    "tenantId": "tenant_004",
+    "name": "Conventional 30 Fixed",
+    "loanProgram": "CONV_30_FIXED",
+    "eligibility": {
+      "loanTypes": ["CONVENTIONAL"],
+      "transactionTypes": ["PURCHASE", "REFINANCE"],
+      "propertyTypes": ["SINGLE_FAMILY", "CONDO"],
+      "occupancyTypes": ["PRIMARY_RESIDENCE"],
+      "states": ["IL", "WI"],
+      "minCreditScore": 680,
+      "maxLtv": 97,
+      "maxDti": 45,
+      "minLoanAmount": 50000,
+      "maxLoanAmount": 806500,
+      "ltvAppliesTo": "LTV"
+    },
+    "isActive": true
+  },
+  {
+    "id": "lender_product_012",
+    "lenderId": "lender_007",
+    "tenantId": "tenant_004",
+    "name": "FHA 30 Fixed",
+    "loanProgram": "FHA_30_FIXED",
+    "eligibility": {
+      "loanTypes": ["FHA"],
+      "transactionTypes": ["PURCHASE"],
+      "propertyTypes": ["SINGLE_FAMILY", "CONDO"],
+      "occupancyTypes": ["PRIMARY_RESIDENCE"],
+      "states": ["IL", "WI"],
+      "minCreditScore": 580,
+      "maxLtv": 96.5,
+      "maxDti": 55,
+      "minLoanAmount": 50000,
+      "maxLoanAmount": 524225,
+      "ltvAppliesTo": "LTV"
+    },
+    "isActive": true
+  },
+  {
+    "id": "lender_product_013",
+    "lenderId": "lender_008",
+    "tenantId": "tenant_004",
+    "name": "Conventional Elite",
+    "loanProgram": "CONV_30_FIXED",
+    "eligibility": {
+      "loanTypes": ["CONVENTIONAL"],
+      "transactionTypes": ["PURCHASE", "REFINANCE"],
+      "propertyTypes": ["SINGLE_FAMILY"],
+      "occupancyTypes": ["PRIMARY_RESIDENCE", "SECOND_HOME"],
+      "states": ["IL"],
+      "minCreditScore": 740,
+      "maxLtv": 90,
+      "maxDti": 43,
+      "minLoanAmount": 100000,
+      "maxLoanAmount": 806500,
+      "ltvAppliesTo": "LTV"
+    },
+    "isActive": true
+  },
+  {
+    "id": "lender_product_014",
+    "lenderId": "lender_009",
+    "tenantId": "tenant_004",
+    "name": "Conventional 30 Fixed",
+    "loanProgram": "CONV_30_FIXED",
+    "eligibility": {
+      "loanTypes": ["CONVENTIONAL"],
+      "transactionTypes": ["PURCHASE", "REFINANCE"],
+      "propertyTypes": ["SINGLE_FAMILY", "CONDO", "TOWNHOUSE"],
+      "occupancyTypes": ["PRIMARY_RESIDENCE", "SECOND_HOME"],
+      "states": ["IL", "IN"],
+      "minCreditScore": 700,
+      "maxLtv": 95,
+      "maxDti": 45,
+      "minLoanAmount": 50000,
+      "maxLoanAmount": 806500,
+      "ltvAppliesTo": "LTV"
+    },
+    "isActive": true
+  },
+  {
+    "id": "lender_product_015",
+    "lenderId": "lender_009",
+    "tenantId": "tenant_004",
+    "name": "FHA 30 Fixed",
+    "loanProgram": "FHA_30_FIXED",
+    "eligibility": {
+      "loanTypes": ["FHA"],
+      "transactionTypes": ["PURCHASE"],
+      "propertyTypes": ["SINGLE_FAMILY", "CONDO"],
+      "occupancyTypes": ["PRIMARY_RESIDENCE"],
+      "states": ["IL", "IN"],
+      "minCreditScore": 620,
+      "maxLtv": 96.5,
+      "maxDti": 50,
+      "minLoanAmount": 50000,
+      "maxLoanAmount": 524225,
+      "ltvAppliesTo": "LTV"
+    },
+    "isActive": true
+  },
+  {
+    "id": "lender_product_016",
+    "lenderId": "lender_010",
+    "tenantId": "tenant_006",
+    "name": "Conventional 30 Fixed",
+    "loanProgram": "CONV_30_FIXED",
+    "eligibility": {
+      "loanTypes": ["CONVENTIONAL"],
+      "transactionTypes": ["PURCHASE", "REFINANCE"],
+      "propertyTypes": ["SINGLE_FAMILY", "CONDO", "TOWNHOUSE"],
+      "occupancyTypes": ["PRIMARY_RESIDENCE", "SECOND_HOME"],
+      "states": ["AZ"],
+      "minCreditScore": 680,
+      "maxLtv": 95,
+      "maxDti": 45,
+      "minLoanAmount": 50000,
+      "maxLoanAmount": 806500,
+      "ltvAppliesTo": "LTV"
+    },
+    "isActive": true
+  },
+  {
+    "id": "lender_product_017",
+    "lenderId": "lender_011",
+    "tenantId": "tenant_006",
+    "name": "Conventional Select",
+    "loanProgram": "CONV_30_FIXED",
+    "eligibility": {
+      "loanTypes": ["CONVENTIONAL", "FHA"],
+      "transactionTypes": ["PURCHASE"],
+      "propertyTypes": ["SINGLE_FAMILY"],
+      "occupancyTypes": ["PRIMARY_RESIDENCE"],
+      "states": ["AZ", "NV"],
+      "minCreditScore": 700,
+      "maxLtv": 80,
+      "maxDti": 40,
+      "minLoanAmount": 75000,
+      "maxLoanAmount": 806500,
+      "ltvAppliesTo": "LTV"
+    },
+    "isActive": true
+  }
+]

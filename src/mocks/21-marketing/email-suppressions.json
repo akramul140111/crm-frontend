@@ -1,0 +1,66 @@
+[
+  {
+    "id": "email_suppression_001",
+    "tenantId": "tenant_002",
+    "email": "grace.liu@example.com",
+    "reason": "HARD_BOUNCE",
+    "contactId": "contact_036",
+    "addedAt": "2026-10-01T15:15:00Z"
+  },
+  {
+    "id": "email_suppression_002",
+    "tenantId": "tenant_002",
+    "email": "andre.wallace@example.com",
+    "reason": "UNSUBSCRIBE",
+    "contactId": "contact_037",
+    "addedAt": "2026-10-01T15:18:00Z"
+  },
+  {
+    "id": "email_suppression_003",
+    "tenantId": "tenant_002",
+    "email": "celia.ward@example.com",
+    "reason": "HARD_BOUNCE",
+    "contactId": "contact_052",
+    "addedAt": "2026-10-01T15:45:00Z"
+  },
+  {
+    "id": "email_suppression_004",
+    "tenantId": "tenant_003",
+    "email": "nina.ramos@example.com",
+    "reason": "HARD_BOUNCE",
+    "contactId": "contact_022",
+    "addedAt": "2026-08-01T15:15:00Z"
+  },
+  {
+    "id": "email_suppression_005",
+    "tenantId": "tenant_003",
+    "email": "diego.ramos@example.com",
+    "reason": "UNSUBSCRIBE",
+    "contactId": "contact_023",
+    "addedAt": "2026-08-01T15:18:00Z"
+  },
+  {
+    "id": "email_suppression_006",
+    "tenantId": "tenant_002",
+    "email": "complaint.sender@example.test",
+    "reason": "SPAM_COMPLAINT",
+    "contactId": null,
+    "addedAt": "2026-09-12T15:00:00Z"
+  },
+  {
+    "id": "email_suppression_007",
+    "tenantId": "tenant_001",
+    "email": "old.address@example.test",
+    "reason": "MANUAL",
+    "contactId": null,
+    "addedAt": "2026-05-20T15:00:00Z"
+  },
+  {
+    "id": "email_suppression_008",
+    "tenantId": "tenant_001",
+    "email": "greg.sanders@example.com",
+    "reason": "HARD_BOUNCE",
+    "contactId": "contact_016",
+    "addedAt": "2026-09-20T17:12:00Z"
+  }
+]

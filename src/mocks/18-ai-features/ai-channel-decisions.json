@@ -1,0 +1,107 @@
+[
+  {
+    "id": "ai_channel_001",
+    "tenantId": "tenant_001",
+    "leadId": "lead_008",
+    "recommendedChannel": "EMAIL",
+    "escalationPath": ["EMAIL"],
+    "consentSnapshot": {
+      "EMAIL": true,
+      "CALL": false,
+      "SMS": false
+    },
+    "reason": "Highest-response channel with valid permission first; escalate only within permitted channels.",
+    "aiExecutionLogId": "ai_exec_213",
+    "decidedAt": "2026-10-20T07:00:00Z"
+  },
+  {
+    "id": "ai_channel_002",
+    "tenantId": "tenant_001",
+    "leadId": "lead_009",
+    "recommendedChannel": "EMAIL",
+    "escalationPath": ["EMAIL", "CALL", "VOICEMAIL", "SMS"],
+    "consentSnapshot": {
+      "EMAIL": true,
+      "CALL": true,
+      "SMS": true
+    },
+    "reason": "Highest-response channel with valid permission first; escalate only within permitted channels.",
+    "aiExecutionLogId": "ai_exec_214",
+    "decidedAt": "2026-10-20T07:00:00Z"
+  },
+  {
+    "id": "ai_channel_003",
+    "tenantId": "tenant_001",
+    "leadId": "lead_013",
+    "recommendedChannel": "EMAIL",
+    "escalationPath": ["EMAIL", "CALL", "VOICEMAIL", "SMS"],
+    "consentSnapshot": {
+      "EMAIL": true,
+      "CALL": true,
+      "SMS": true
+    },
+    "reason": "Highest-response channel with valid permission first; escalate only within permitted channels.",
+    "aiExecutionLogId": "ai_exec_215",
+    "decidedAt": "2026-10-20T07:00:00Z"
+  },
+  {
+    "id": "ai_channel_004",
+    "tenantId": "tenant_002",
+    "leadId": "lead_029",
+    "recommendedChannel": "EMAIL",
+    "escalationPath": ["EMAIL", "CALL", "VOICEMAIL", "SMS"],
+    "consentSnapshot": {
+      "EMAIL": true,
+      "CALL": true,
+      "SMS": true
+    },
+    "reason": "Highest-response channel with valid permission first; escalate only within permitted channels.",
+    "aiExecutionLogId": "ai_exec_216",
+    "decidedAt": "2026-10-20T07:00:00Z"
+  },
+  {
+    "id": "ai_channel_005",
+    "tenantId": "tenant_003",
+    "leadId": "lead_020",
+    "recommendedChannel": "EMAIL",
+    "escalationPath": ["EMAIL", "CALL", "VOICEMAIL", "SMS"],
+    "consentSnapshot": {
+      "EMAIL": true,
+      "CALL": true,
+      "SMS": true
+    },
+    "reason": "Highest-response channel with valid permission first; escalate only within permitted channels.",
+    "aiExecutionLogId": "ai_exec_217",
+    "decidedAt": "2026-10-20T07:00:00Z"
+  },
+  {
+    "id": "ai_channel_006",
+    "tenantId": "tenant_005",
+    "leadId": "lead_036",
+    "recommendedChannel": "EMAIL",
+    "escalationPath": ["EMAIL", "SMS"],
+    "consentSnapshot": {
+      "EMAIL": true,
+      "CALL": false,
+      "SMS": true
+    },
+    "reason": "Highest-response channel with valid permission first; escalate only within permitted channels.",
+    "aiExecutionLogId": "ai_exec_218",
+    "decidedAt": "2026-10-20T07:00:00Z"
+  },
+  {
+    "id": "ai_channel_007",
+    "tenantId": "tenant_001",
+    "leadId": "lead_011",
+    "recommendedChannel": "EMAIL",
+    "escalationPath": [],
+    "consentSnapshot": {
+      "EMAIL": false,
+      "CALL": false,
+      "SMS": false
+    },
+    "reason": "No valid consent - only an ask-permission email is allowed.",
+    "aiExecutionLogId": "ai_exec_219",
+    "decidedAt": "2026-10-20T07:00:00Z"
+  }
+]

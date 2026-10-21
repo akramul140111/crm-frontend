@@ -1,0 +1,92 @@
+[
+  {
+    "id": "credit_alert_001",
+    "walletId": "wallet_019",
+    "tenantId": "tenant_007",
+    "thresholdPercent": 80,
+    "triggeredAt": "2026-10-06T04:00:00Z",
+    "notificationId": "notification_023",
+    "notifiedUserIds": ["user_070", "user_001"],
+    "actionTaken": "NOTIFY_ONLY"
+  },
+  {
+    "id": "credit_alert_002",
+    "walletId": "wallet_020",
+    "tenantId": "tenant_007",
+    "thresholdPercent": 80,
+    "triggeredAt": "2026-10-06T04:00:00Z",
+    "notificationId": "notification_029",
+    "notifiedUserIds": ["user_070", "user_001"],
+    "actionTaken": "NOTIFY_ONLY"
+  },
+  {
+    "id": "credit_alert_003",
+    "walletId": "wallet_019",
+    "tenantId": "tenant_007",
+    "thresholdPercent": 95,
+    "triggeredAt": "2026-10-07T04:00:00Z",
+    "notificationId": "notification_025",
+    "notifiedUserIds": ["user_070", "user_001"],
+    "actionTaken": "NOTIFY_ONLY"
+  },
+  {
+    "id": "credit_alert_004",
+    "walletId": "wallet_020",
+    "tenantId": "tenant_007",
+    "thresholdPercent": 95,
+    "triggeredAt": "2026-10-07T04:00:00Z",
+    "notificationId": "notification_031",
+    "notifiedUserIds": ["user_070", "user_001"],
+    "actionTaken": "NOTIFY_ONLY"
+  },
+  {
+    "id": "credit_alert_005",
+    "walletId": "wallet_019",
+    "tenantId": "tenant_007",
+    "thresholdPercent": 100,
+    "triggeredAt": "2026-10-08T04:00:00Z",
+    "notificationId": "notification_027",
+    "notifiedUserIds": ["user_070", "user_001"],
+    "actionTaken": "AUTO_LOCK_OUTGOING_SMS_AND_CALLS"
+  },
+  {
+    "id": "credit_alert_006",
+    "walletId": "wallet_020",
+    "tenantId": "tenant_007",
+    "thresholdPercent": 100,
+    "triggeredAt": "2026-10-08T04:00:00Z",
+    "notificationId": "notification_033",
+    "notifiedUserIds": ["user_070", "user_001"],
+    "actionTaken": "AUTO_LOCK_OUTGOING_SMS_AND_CALLS"
+  },
+  {
+    "id": "credit_alert_007",
+    "walletId": "wallet_016",
+    "tenantId": "tenant_006",
+    "thresholdPercent": 80,
+    "triggeredAt": "2026-10-09T04:00:00Z",
+    "notificationId": "notification_019",
+    "notifiedUserIds": ["user_060", "user_001"],
+    "actionTaken": "NOTIFY_ONLY"
+  },
+  {
+    "id": "credit_alert_008",
+    "walletId": "wallet_016",
+    "tenantId": "tenant_006",
+    "thresholdPercent": 95,
+    "triggeredAt": "2026-10-16T04:00:00Z",
+    "notificationId": "notification_021",
+    "notifiedUserIds": ["user_060", "user_001"],
+    "actionTaken": "NOTIFY_ONLY"
+  },
+  {
+    "id": "credit_alert_009",
+    "walletId": "wallet_002",
+    "tenantId": "tenant_001",
+    "thresholdPercent": 80,
+    "triggeredAt": "2026-10-18T04:00:00Z",
+    "notificationId": "notification_017",
+    "notifiedUserIds": ["user_010", "user_001"],
+    "actionTaken": "NOTIFY_ONLY"
+  }
+]

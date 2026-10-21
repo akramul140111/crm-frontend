@@ -1,0 +1,80 @@
+[
+  {
+    "id": "lo_profile_001",
+    "userId": "user_012",
+    "tenantId": "tenant_001",
+    "nmlsId": "MOCK-NMLS-55500",
+    "licensedStates": ["CO", "TX", "GA"],
+    "routingWeight": 1.2,
+    "maxActiveLeads": 40,
+    "isAcceptingLeads": true,
+    "activeLoanCount": 3,
+    "closedLoanCountYtd": 1,
+    "avgSpeedToLeadMinutes": 4
+  },
+  {
+    "id": "lo_profile_002",
+    "userId": "user_013",
+    "tenantId": "tenant_001",
+    "nmlsId": "MOCK-NMLS-55501",
+    "licensedStates": ["CO", "TX", "GA"],
+    "routingWeight": 1,
+    "maxActiveLeads": 40,
+    "isAcceptingLeads": true,
+    "activeLoanCount": 2,
+    "closedLoanCountYtd": 0,
+    "avgSpeedToLeadMinutes": 7
+  },
+  {
+    "id": "lo_profile_003",
+    "userId": "user_031",
+    "tenantId": "tenant_003",
+    "nmlsId": "MOCK-NMLS-55502",
+    "licensedStates": ["OH", "KY"],
+    "routingWeight": 1,
+    "maxActiveLeads": 40,
+    "isAcceptingLeads": true,
+    "activeLoanCount": 2,
+    "closedLoanCountYtd": 1,
+    "avgSpeedToLeadMinutes": 6
+  },
+  {
+    "id": "lo_profile_004",
+    "userId": "user_041",
+    "tenantId": "tenant_004",
+    "nmlsId": "MOCK-NMLS-55503",
+    "licensedStates": ["IL", "WI"],
+    "routingWeight": 1,
+    "maxActiveLeads": 40,
+    "isAcceptingLeads": true,
+    "activeLoanCount": 2,
+    "closedLoanCountYtd": 0,
+    "avgSpeedToLeadMinutes": 9
+  },
+  {
+    "id": "lo_profile_005",
+    "userId": "user_061",
+    "tenantId": "tenant_006",
+    "nmlsId": "MOCK-NMLS-55504",
+    "licensedStates": ["AZ"],
+    "routingWeight": 1,
+    "maxActiveLeads": 40,
+    "isAcceptingLeads": true,
+    "activeLoanCount": 1,
+    "closedLoanCountYtd": 0,
+    "avgSpeedToLeadMinutes": 12
+  },
+  {
+    "id": "lo_profile_006",
+    "userId": "user_071",
+    "tenantId": "tenant_007",
+    "nmlsId": "MOCK-NMLS-55505",
+    "licensedStates": ["NH", "MA"],
+    "routingWeight": 1,
+    "maxActiveLeads": 40,
+    "isAcceptingLeads": false,
+    "activeLoanCount": 0,
+    "closedLoanCountYtd": 0,
+    "avgSpeedToLeadMinutes": 15
+  }
+]

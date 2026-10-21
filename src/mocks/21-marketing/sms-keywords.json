@@ -1,0 +1,46 @@
+[
+  {
+    "id": "sms_keyword_001",
+    "tenantId": "tenant_002",
+    "keyword": "HOME",
+    "shortCode": "55501",
+    "campaignId": "campaign_001",
+    "leadSourceId": "source_sms_keyword",
+    "autoReplyTemplate": "Thanks! Reply YES to receive updates. Msg & data rates may apply. Reply STOP to opt out.",
+    "status": "ACTIVE",
+    "leadsCapturedCount": 1
+  },
+  {
+    "id": "sms_keyword_002",
+    "tenantId": "tenant_001",
+    "keyword": "RATES",
+    "shortCode": "55502",
+    "campaignId": "campaign_002",
+    "leadSourceId": "source_sms_keyword",
+    "autoReplyTemplate": "Thanks! Reply YES to receive updates. Msg & data rates may apply. Reply STOP to opt out.",
+    "status": "ACTIVE",
+    "leadsCapturedCount": 1
+  },
+  {
+    "id": "sms_keyword_003",
+    "tenantId": "tenant_002",
+    "keyword": "OPENHOUSE",
+    "shortCode": "55501",
+    "campaignId": "campaign_004",
+    "leadSourceId": "source_sms_keyword",
+    "autoReplyTemplate": "Thanks! Reply YES to receive updates. Msg & data rates may apply. Reply STOP to opt out.",
+    "status": "ACTIVE",
+    "leadsCapturedCount": 0
+  },
+  {
+    "id": "sms_keyword_004",
+    "tenantId": "tenant_005",
+    "keyword": "LISTINGS",
+    "shortCode": "55503",
+    "campaignId": null,
+    "leadSourceId": "source_sms_keyword",
+    "autoReplyTemplate": "Thanks! Reply YES to receive updates. Msg & data rates may apply. Reply STOP to opt out.",
+    "status": "INACTIVE",
+    "leadsCapturedCount": 42
+  }
+]

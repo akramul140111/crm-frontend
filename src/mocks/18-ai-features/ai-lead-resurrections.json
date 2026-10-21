@@ -1,0 +1,54 @@
+[
+  {
+    "id": "ai_resurrection_001",
+    "tenantId": "tenant_001",
+    "leadId": "lead_011",
+    "monthsDormant": 14,
+    "eligibleWindow": "6-24 months",
+    "status": "BLOCKED_NO_CONSENT",
+    "outreachPlan": null,
+    "reason": "Call/SMS consent expired; ask-permission email sent",
+    "consentRequestId": "consent_request_024",
+    "aiExecutionLogId": "ai_exec_220",
+    "evaluatedAt": "2026-10-13T09:00:00Z"
+  },
+  {
+    "id": "ai_resurrection_002",
+    "tenantId": "tenant_002",
+    "leadId": "lead_032",
+    "monthsDormant": 20,
+    "eligibleWindow": "6-24 months",
+    "status": "BLOCKED_DNC",
+    "outreachPlan": null,
+    "reason": "Contact on Federal DNC list",
+    "consentRequestId": null,
+    "aiExecutionLogId": "ai_exec_221",
+    "evaluatedAt": "2026-10-13T09:00:00Z"
+  },
+  {
+    "id": "ai_resurrection_003",
+    "tenantId": "tenant_001",
+    "leadId": "lead_006",
+    "monthsDormant": 4,
+    "eligibleWindow": "6-24 months",
+    "status": "NOT_ELIGIBLE",
+    "outreachPlan": null,
+    "reason": "Dormant less than 6 months",
+    "consentRequestId": null,
+    "aiExecutionLogId": "ai_exec_222",
+    "evaluatedAt": "2026-10-13T09:00:00Z"
+  },
+  {
+    "id": "ai_resurrection_004",
+    "tenantId": "tenant_001",
+    "leadId": "lead_010",
+    "monthsDormant": 3,
+    "eligibleWindow": "6-24 months",
+    "status": "NOT_ELIGIBLE",
+    "outreachPlan": null,
+    "reason": "Dormant less than 6 months",
+    "consentRequestId": null,
+    "aiExecutionLogId": "ai_exec_223",
+    "evaluatedAt": "2026-10-13T09:00:00Z"
+  }
+]

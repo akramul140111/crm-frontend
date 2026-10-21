@@ -1,0 +1,3072 @@
+[
+  {
+    "id": "attendance_001",
+    "userId": "user_010",
+    "tenantId": "tenant_001",
+    "roleId": "role_team_admin",
+    "teamId": "team_001",
+    "date": "2026-10-12",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-12T15:00:00Z",
+    "checkOutAt": "2026-10-12T23:46:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-12T18:30:00Z",
+        "end": "2026-10-12T19:14:00Z"
+      }
+    ],
+    "breakMinutes": 44,
+    "totalWorkMinutes": 482,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_002",
+    "userId": "user_010",
+    "tenantId": "tenant_001",
+    "roleId": "role_team_admin",
+    "teamId": "team_001",
+    "date": "2026-10-13",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-13T15:06:00Z",
+    "checkOutAt": "2026-10-14T00:03:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-13T18:36:00Z",
+        "end": "2026-10-13T19:12:00Z"
+      }
+    ],
+    "breakMinutes": 36,
+    "totalWorkMinutes": 501,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_003",
+    "userId": "user_010",
+    "tenantId": "tenant_001",
+    "roleId": "role_team_admin",
+    "teamId": "team_001",
+    "date": "2026-10-14",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-14T15:06:00Z",
+    "checkOutAt": "2026-10-15T00:12:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-14T18:36:00Z",
+        "end": "2026-10-14T19:09:00Z"
+      }
+    ],
+    "breakMinutes": 33,
+    "totalWorkMinutes": 513,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_004",
+    "userId": "user_010",
+    "tenantId": "tenant_001",
+    "roleId": "role_team_admin",
+    "teamId": "team_001",
+    "date": "2026-10-15",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-15T15:09:00Z",
+    "checkOutAt": "2026-10-16T00:09:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-15T18:39:00Z",
+        "end": "2026-10-15T19:11:00Z"
+      }
+    ],
+    "breakMinutes": 32,
+    "totalWorkMinutes": 508,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_005",
+    "userId": "user_010",
+    "tenantId": "tenant_001",
+    "roleId": "role_team_admin",
+    "teamId": "team_001",
+    "date": "2026-10-16",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-16T15:03:00Z",
+    "checkOutAt": "2026-10-17T00:04:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-16T18:33:00Z",
+        "end": "2026-10-16T19:07:00Z"
+      }
+    ],
+    "breakMinutes": 34,
+    "totalWorkMinutes": 507,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_006",
+    "userId": "user_010",
+    "tenantId": "tenant_001",
+    "roleId": "role_team_admin",
+    "teamId": "team_001",
+    "date": "2026-10-19",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-19T15:02:00Z",
+    "checkOutAt": "2026-10-20T00:13:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-19T18:32:00Z",
+        "end": "2026-10-19T19:04:00Z"
+      }
+    ],
+    "breakMinutes": 32,
+    "totalWorkMinutes": 519,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_007",
+    "userId": "user_010",
+    "tenantId": "tenant_001",
+    "roleId": "role_team_admin",
+    "teamId": "team_001",
+    "date": "2026-10-20",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-20T15:01:00Z",
+    "checkOutAt": null,
+    "breaks": [],
+    "breakMinutes": 0,
+    "totalWorkMinutes": null,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_008",
+    "userId": "user_011",
+    "tenantId": "tenant_001",
+    "roleId": "role_branch_manager",
+    "teamId": "team_002",
+    "date": "2026-10-12",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-12T15:00:00Z",
+    "checkOutAt": "2026-10-13T00:12:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-12T18:30:00Z",
+        "end": "2026-10-12T19:08:00Z"
+      }
+    ],
+    "breakMinutes": 38,
+    "totalWorkMinutes": 514,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_009",
+    "userId": "user_011",
+    "tenantId": "tenant_001",
+    "roleId": "role_branch_manager",
+    "teamId": "team_002",
+    "date": "2026-10-13",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-13T15:08:00Z",
+    "checkOutAt": "2026-10-14T00:21:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-13T18:38:00Z",
+        "end": "2026-10-13T19:17:00Z"
+      }
+    ],
+    "breakMinutes": 39,
+    "totalWorkMinutes": 514,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_010",
+    "userId": "user_011",
+    "tenantId": "tenant_001",
+    "roleId": "role_branch_manager",
+    "teamId": "team_002",
+    "date": "2026-10-14",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-14T15:09:00Z",
+    "checkOutAt": "2026-10-14T23:55:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-14T18:39:00Z",
+        "end": "2026-10-14T19:11:00Z"
+      }
+    ],
+    "breakMinutes": 32,
+    "totalWorkMinutes": 494,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_011",
+    "userId": "user_011",
+    "tenantId": "tenant_001",
+    "roleId": "role_branch_manager",
+    "teamId": "team_002",
+    "date": "2026-10-15",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-15T15:05:00Z",
+    "checkOutAt": "2026-10-15T23:50:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-15T18:35:00Z",
+        "end": "2026-10-15T19:06:00Z"
+      }
+    ],
+    "breakMinutes": 31,
+    "totalWorkMinutes": 494,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_012",
+    "userId": "user_011",
+    "tenantId": "tenant_001",
+    "roleId": "role_branch_manager",
+    "teamId": "team_002",
+    "date": "2026-10-16",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-16T15:04:00Z",
+    "checkOutAt": "2026-10-17T00:01:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-16T18:34:00Z",
+        "end": "2026-10-16T19:11:00Z"
+      }
+    ],
+    "breakMinutes": 37,
+    "totalWorkMinutes": 500,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_013",
+    "userId": "user_011",
+    "tenantId": "tenant_001",
+    "roleId": "role_branch_manager",
+    "teamId": "team_002",
+    "date": "2026-10-19",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-19T15:08:00Z",
+    "checkOutAt": "2026-10-20T00:13:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-19T18:38:00Z",
+        "end": "2026-10-19T19:12:00Z"
+      }
+    ],
+    "breakMinutes": 34,
+    "totalWorkMinutes": 511,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_014",
+    "userId": "user_011",
+    "tenantId": "tenant_001",
+    "roleId": "role_branch_manager",
+    "teamId": "team_002",
+    "date": "2026-10-20",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-20T15:01:00Z",
+    "checkOutAt": null,
+    "breaks": [],
+    "breakMinutes": 0,
+    "totalWorkMinutes": null,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_015",
+    "userId": "user_012",
+    "tenantId": "tenant_001",
+    "roleId": "role_loan_officer",
+    "teamId": "team_002",
+    "date": "2026-10-12",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-12T15:02:00Z",
+    "checkOutAt": "2026-10-13T00:05:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-12T18:32:00Z",
+        "end": "2026-10-12T19:07:00Z"
+      }
+    ],
+    "breakMinutes": 35,
+    "totalWorkMinutes": 508,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_016",
+    "userId": "user_012",
+    "tenantId": "tenant_001",
+    "roleId": "role_loan_officer",
+    "teamId": "team_002",
+    "date": "2026-10-13",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-13T15:08:00Z",
+    "checkOutAt": "2026-10-14T00:20:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-13T18:38:00Z",
+        "end": "2026-10-13T19:16:00Z"
+      }
+    ],
+    "breakMinutes": 38,
+    "totalWorkMinutes": 514,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_017",
+    "userId": "user_012",
+    "tenantId": "tenant_001",
+    "roleId": "role_loan_officer",
+    "teamId": "team_002",
+    "date": "2026-10-14",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-14T15:07:00Z",
+    "checkOutAt": "2026-10-15T00:19:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-14T18:37:00Z",
+        "end": "2026-10-14T19:08:00Z"
+      }
+    ],
+    "breakMinutes": 31,
+    "totalWorkMinutes": 521,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_018",
+    "userId": "user_012",
+    "tenantId": "tenant_001",
+    "roleId": "role_loan_officer",
+    "teamId": "team_002",
+    "date": "2026-10-15",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-15T15:07:00Z",
+    "checkOutAt": "2026-10-16T00:18:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-15T18:37:00Z",
+        "end": "2026-10-15T19:21:00Z"
+      }
+    ],
+    "breakMinutes": 44,
+    "totalWorkMinutes": 507,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_019",
+    "userId": "user_012",
+    "tenantId": "tenant_001",
+    "roleId": "role_loan_officer",
+    "teamId": "team_002",
+    "date": "2026-10-16",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-16T15:07:00Z",
+    "checkOutAt": "2026-10-17T00:20:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-16T18:37:00Z",
+        "end": "2026-10-16T19:21:00Z"
+      }
+    ],
+    "breakMinutes": 44,
+    "totalWorkMinutes": 509,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_020",
+    "userId": "user_012",
+    "tenantId": "tenant_001",
+    "roleId": "role_loan_officer",
+    "teamId": "team_002",
+    "date": "2026-10-19",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-19T15:09:00Z",
+    "checkOutAt": "2026-10-19T23:54:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-19T18:39:00Z",
+        "end": "2026-10-19T19:16:00Z"
+      }
+    ],
+    "breakMinutes": 37,
+    "totalWorkMinutes": 488,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_021",
+    "userId": "user_012",
+    "tenantId": "tenant_001",
+    "roleId": "role_loan_officer",
+    "teamId": "team_002",
+    "date": "2026-10-20",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-20T15:08:00Z",
+    "checkOutAt": null,
+    "breaks": [],
+    "breakMinutes": 0,
+    "totalWorkMinutes": null,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_022",
+    "userId": "user_013",
+    "tenantId": "tenant_001",
+    "roleId": "role_loan_officer",
+    "teamId": "team_002",
+    "date": "2026-10-12",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-12T15:06:00Z",
+    "checkOutAt": "2026-10-13T00:15:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-12T18:36:00Z",
+        "end": "2026-10-12T19:12:00Z"
+      }
+    ],
+    "breakMinutes": 36,
+    "totalWorkMinutes": 513,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_023",
+    "userId": "user_013",
+    "tenantId": "tenant_001",
+    "roleId": "role_loan_officer",
+    "teamId": "team_002",
+    "date": "2026-10-13",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-13T15:08:00Z",
+    "checkOutAt": "2026-10-14T00:09:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-13T18:38:00Z",
+        "end": "2026-10-13T19:12:00Z"
+      }
+    ],
+    "breakMinutes": 34,
+    "totalWorkMinutes": 507,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_024",
+    "userId": "user_013",
+    "tenantId": "tenant_001",
+    "roleId": "role_loan_officer",
+    "teamId": "team_002",
+    "date": "2026-10-14",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-14T15:00:00Z",
+    "checkOutAt": "2026-10-14T23:45:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-14T18:30:00Z",
+        "end": "2026-10-14T19:14:00Z"
+      }
+    ],
+    "breakMinutes": 44,
+    "totalWorkMinutes": 481,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_025",
+    "userId": "user_013",
+    "tenantId": "tenant_001",
+    "roleId": "role_loan_officer",
+    "teamId": "team_002",
+    "date": "2026-10-15",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-15T15:07:00Z",
+    "checkOutAt": "2026-10-15T23:52:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-15T18:37:00Z",
+        "end": "2026-10-15T19:16:00Z"
+      }
+    ],
+    "breakMinutes": 39,
+    "totalWorkMinutes": 486,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_026",
+    "userId": "user_013",
+    "tenantId": "tenant_001",
+    "roleId": "role_loan_officer",
+    "teamId": "team_002",
+    "date": "2026-10-16",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-16T15:08:00Z",
+    "checkOutAt": "2026-10-17T00:22:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-16T18:38:00Z",
+        "end": "2026-10-16T19:12:00Z"
+      }
+    ],
+    "breakMinutes": 34,
+    "totalWorkMinutes": 520,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_027",
+    "userId": "user_013",
+    "tenantId": "tenant_001",
+    "roleId": "role_loan_officer",
+    "teamId": "team_002",
+    "date": "2026-10-19",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-19T15:07:00Z",
+    "checkOutAt": "2026-10-20T00:16:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-19T18:37:00Z",
+        "end": "2026-10-19T19:16:00Z"
+      }
+    ],
+    "breakMinutes": 39,
+    "totalWorkMinutes": 510,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_028",
+    "userId": "user_013",
+    "tenantId": "tenant_001",
+    "roleId": "role_loan_officer",
+    "teamId": "team_002",
+    "date": "2026-10-20",
+    "status": "ON_BREAK",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-20T15:01:00Z",
+    "checkOutAt": null,
+    "breaks": [
+      {
+        "start": "2026-10-20T15:46:00Z",
+        "end": null
+      }
+    ],
+    "breakMinutes": 0,
+    "totalWorkMinutes": null,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_029",
+    "userId": "user_014",
+    "tenantId": "tenant_001",
+    "roleId": "role_loan_processor",
+    "teamId": "team_003",
+    "date": "2026-10-12",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-12T15:01:00Z",
+    "checkOutAt": "2026-10-12T23:57:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-12T18:31:00Z",
+        "end": "2026-10-12T19:04:00Z"
+      }
+    ],
+    "breakMinutes": 33,
+    "totalWorkMinutes": 503,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_030",
+    "userId": "user_014",
+    "tenantId": "tenant_001",
+    "roleId": "role_loan_processor",
+    "teamId": "team_003",
+    "date": "2026-10-13",
+    "status": "LATE",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-13T15:10:00Z",
+    "checkOutAt": "2026-10-14T00:17:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-13T18:40:00Z",
+        "end": "2026-10-13T19:19:00Z"
+      }
+    ],
+    "breakMinutes": 39,
+    "totalWorkMinutes": 508,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_031",
+    "userId": "user_014",
+    "tenantId": "tenant_001",
+    "roleId": "role_loan_processor",
+    "teamId": "team_003",
+    "date": "2026-10-14",
+    "status": "MANUAL_CORRECTION_PENDING",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-14T15:07:00Z",
+    "checkOutAt": null,
+    "breaks": [
+      {
+        "start": "2026-10-14T18:37:00Z",
+        "end": "2026-10-14T19:21:00Z"
+      }
+    ],
+    "breakMinutes": 44,
+    "totalWorkMinutes": null,
+    "remarks": "Forgot to clock out",
+    "correctionId": "attendance_correction_001",
+    "approverUserId": "user_010"
+  },
+  {
+    "id": "attendance_032",
+    "userId": "user_014",
+    "tenantId": "tenant_001",
+    "roleId": "role_loan_processor",
+    "teamId": "team_003",
+    "date": "2026-10-15",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-15T15:02:00Z",
+    "checkOutAt": "2026-10-16T00:04:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-15T18:32:00Z",
+        "end": "2026-10-15T19:13:00Z"
+      }
+    ],
+    "breakMinutes": 41,
+    "totalWorkMinutes": 501,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_033",
+    "userId": "user_014",
+    "tenantId": "tenant_001",
+    "roleId": "role_loan_processor",
+    "teamId": "team_003",
+    "date": "2026-10-16",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-16T15:02:00Z",
+    "checkOutAt": "2026-10-17T00:03:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-16T18:32:00Z",
+        "end": "2026-10-16T19:09:00Z"
+      }
+    ],
+    "breakMinutes": 37,
+    "totalWorkMinutes": 504,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_034",
+    "userId": "user_014",
+    "tenantId": "tenant_001",
+    "roleId": "role_loan_processor",
+    "teamId": "team_003",
+    "date": "2026-10-19",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-19T15:02:00Z",
+    "checkOutAt": "2026-10-19T23:54:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-19T18:32:00Z",
+        "end": "2026-10-19T19:08:00Z"
+      }
+    ],
+    "breakMinutes": 36,
+    "totalWorkMinutes": 496,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_035",
+    "userId": "user_014",
+    "tenantId": "tenant_001",
+    "roleId": "role_loan_processor",
+    "teamId": "team_003",
+    "date": "2026-10-20",
+    "status": "LATE",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-20T15:47:00Z",
+    "checkOutAt": null,
+    "breaks": [],
+    "breakMinutes": 0,
+    "totalWorkMinutes": null,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_036",
+    "userId": "user_015",
+    "tenantId": "tenant_001",
+    "roleId": "role_assistant_lo",
+    "teamId": "team_002",
+    "date": "2026-10-12",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-12T15:01:00Z",
+    "checkOutAt": "2026-10-13T00:12:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-12T18:31:00Z",
+        "end": "2026-10-12T19:15:00Z"
+      }
+    ],
+    "breakMinutes": 44,
+    "totalWorkMinutes": 507,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_037",
+    "userId": "user_015",
+    "tenantId": "tenant_001",
+    "roleId": "role_assistant_lo",
+    "teamId": "team_002",
+    "date": "2026-10-13",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-13T15:02:00Z",
+    "checkOutAt": "2026-10-13T23:59:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-13T18:32:00Z",
+        "end": "2026-10-13T19:09:00Z"
+      }
+    ],
+    "breakMinutes": 37,
+    "totalWorkMinutes": 500,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_038",
+    "userId": "user_015",
+    "tenantId": "tenant_001",
+    "roleId": "role_assistant_lo",
+    "teamId": "team_002",
+    "date": "2026-10-14",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-14T15:04:00Z",
+    "checkOutAt": "2026-10-14T23:59:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-14T18:34:00Z",
+        "end": "2026-10-14T19:15:00Z"
+      }
+    ],
+    "breakMinutes": 41,
+    "totalWorkMinutes": 494,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_039",
+    "userId": "user_015",
+    "tenantId": "tenant_001",
+    "roleId": "role_assistant_lo",
+    "teamId": "team_002",
+    "date": "2026-10-15",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-15T15:09:00Z",
+    "checkOutAt": "2026-10-16T00:09:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-15T18:39:00Z",
+        "end": "2026-10-15T19:20:00Z"
+      }
+    ],
+    "breakMinutes": 41,
+    "totalWorkMinutes": 499,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_040",
+    "userId": "user_015",
+    "tenantId": "tenant_001",
+    "roleId": "role_assistant_lo",
+    "teamId": "team_002",
+    "date": "2026-10-16",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-16T15:06:00Z",
+    "checkOutAt": "2026-10-16T23:59:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-16T18:36:00Z",
+        "end": "2026-10-16T19:13:00Z"
+      }
+    ],
+    "breakMinutes": 37,
+    "totalWorkMinutes": 496,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_041",
+    "userId": "user_015",
+    "tenantId": "tenant_001",
+    "roleId": "role_assistant_lo",
+    "teamId": "team_002",
+    "date": "2026-10-19",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-19T15:00:00Z",
+    "checkOutAt": "2026-10-19T23:52:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-19T18:30:00Z",
+        "end": "2026-10-19T19:12:00Z"
+      }
+    ],
+    "breakMinutes": 42,
+    "totalWorkMinutes": 490,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_042",
+    "userId": "user_015",
+    "tenantId": "tenant_001",
+    "roleId": "role_assistant_lo",
+    "teamId": "team_002",
+    "date": "2026-10-20",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-20T15:09:00Z",
+    "checkOutAt": null,
+    "breaks": [],
+    "breakMinutes": 0,
+    "totalWorkMinutes": null,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_043",
+    "userId": "user_020",
+    "tenantId": "tenant_002",
+    "roleId": "role_team_admin",
+    "teamId": "team_004",
+    "date": "2026-10-12",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-12T15:03:00Z",
+    "checkOutAt": "2026-10-12T23:58:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-12T18:33:00Z",
+        "end": "2026-10-12T19:10:00Z"
+      }
+    ],
+    "breakMinutes": 37,
+    "totalWorkMinutes": 498,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_044",
+    "userId": "user_020",
+    "tenantId": "tenant_002",
+    "roleId": "role_team_admin",
+    "teamId": "team_004",
+    "date": "2026-10-13",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-13T15:04:00Z",
+    "checkOutAt": "2026-10-14T00:18:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-13T18:34:00Z",
+        "end": "2026-10-13T19:12:00Z"
+      }
+    ],
+    "breakMinutes": 38,
+    "totalWorkMinutes": 516,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_045",
+    "userId": "user_020",
+    "tenantId": "tenant_002",
+    "roleId": "role_team_admin",
+    "teamId": "team_004",
+    "date": "2026-10-14",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-14T15:04:00Z",
+    "checkOutAt": "2026-10-15T00:05:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-14T18:34:00Z",
+        "end": "2026-10-14T19:08:00Z"
+      }
+    ],
+    "breakMinutes": 34,
+    "totalWorkMinutes": 507,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_046",
+    "userId": "user_020",
+    "tenantId": "tenant_002",
+    "roleId": "role_team_admin",
+    "teamId": "team_004",
+    "date": "2026-10-15",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-15T15:06:00Z",
+    "checkOutAt": "2026-10-16T00:20:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-15T18:36:00Z",
+        "end": "2026-10-15T19:18:00Z"
+      }
+    ],
+    "breakMinutes": 42,
+    "totalWorkMinutes": 512,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_047",
+    "userId": "user_020",
+    "tenantId": "tenant_002",
+    "roleId": "role_team_admin",
+    "teamId": "team_004",
+    "date": "2026-10-16",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-16T15:05:00Z",
+    "checkOutAt": "2026-10-17T00:10:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-16T18:35:00Z",
+        "end": "2026-10-16T19:18:00Z"
+      }
+    ],
+    "breakMinutes": 43,
+    "totalWorkMinutes": 502,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_048",
+    "userId": "user_020",
+    "tenantId": "tenant_002",
+    "roleId": "role_team_admin",
+    "teamId": "team_004",
+    "date": "2026-10-19",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-19T15:07:00Z",
+    "checkOutAt": "2026-10-19T23:56:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-19T18:37:00Z",
+        "end": "2026-10-19T19:17:00Z"
+      }
+    ],
+    "breakMinutes": 40,
+    "totalWorkMinutes": 489,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_049",
+    "userId": "user_020",
+    "tenantId": "tenant_002",
+    "roleId": "role_team_admin",
+    "teamId": "team_004",
+    "date": "2026-10-20",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-20T15:07:00Z",
+    "checkOutAt": null,
+    "breaks": [],
+    "breakMinutes": 0,
+    "totalWorkMinutes": null,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_050",
+    "userId": "user_021",
+    "tenantId": "tenant_002",
+    "roleId": "role_realtor",
+    "teamId": "team_005",
+    "date": "2026-10-12",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-12T15:01:00Z",
+    "checkOutAt": "2026-10-13T00:06:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-12T18:31:00Z",
+        "end": "2026-10-12T19:11:00Z"
+      }
+    ],
+    "breakMinutes": 40,
+    "totalWorkMinutes": 505,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_051",
+    "userId": "user_021",
+    "tenantId": "tenant_002",
+    "roleId": "role_realtor",
+    "teamId": "team_005",
+    "date": "2026-10-13",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-13T15:00:00Z",
+    "checkOutAt": "2026-10-13T23:55:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-13T18:33:00Z",
+        "end": "2026-10-13T19:04:00Z"
+      }
+    ],
+    "breakMinutes": 31,
+    "totalWorkMinutes": 504,
+    "remarks": null,
+    "correctionId": "attendance_correction_002",
+    "approverUserId": "user_020"
+  },
+  {
+    "id": "attendance_052",
+    "userId": "user_021",
+    "tenantId": "tenant_002",
+    "roleId": "role_realtor",
+    "teamId": "team_005",
+    "date": "2026-10-14",
+    "status": "LATE",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-14T15:11:00Z",
+    "checkOutAt": "2026-10-15T00:19:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-14T18:41:00Z",
+        "end": "2026-10-14T19:23:00Z"
+      }
+    ],
+    "breakMinutes": 42,
+    "totalWorkMinutes": 506,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_053",
+    "userId": "user_021",
+    "tenantId": "tenant_002",
+    "roleId": "role_realtor",
+    "teamId": "team_005",
+    "date": "2026-10-15",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-15T15:02:00Z",
+    "checkOutAt": "2026-10-16T00:16:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-15T18:32:00Z",
+        "end": "2026-10-15T19:06:00Z"
+      }
+    ],
+    "breakMinutes": 34,
+    "totalWorkMinutes": 520,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_054",
+    "userId": "user_021",
+    "tenantId": "tenant_002",
+    "roleId": "role_realtor",
+    "teamId": "team_005",
+    "date": "2026-10-16",
+    "status": "BACK_FROM_BREAK",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-16T15:04:00Z",
+    "checkOutAt": "2026-10-17T00:10:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-16T18:34:00Z",
+        "end": "2026-10-16T19:15:00Z"
+      }
+    ],
+    "breakMinutes": 41,
+    "totalWorkMinutes": 505,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_055",
+    "userId": "user_021",
+    "tenantId": "tenant_002",
+    "roleId": "role_realtor",
+    "teamId": "team_005",
+    "date": "2026-10-19",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-19T15:08:00Z",
+    "checkOutAt": "2026-10-20T00:11:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-19T18:38:00Z",
+        "end": "2026-10-19T19:16:00Z"
+      }
+    ],
+    "breakMinutes": 38,
+    "totalWorkMinutes": 505,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_056",
+    "userId": "user_021",
+    "tenantId": "tenant_002",
+    "roleId": "role_realtor",
+    "teamId": "team_005",
+    "date": "2026-10-20",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-20T15:09:00Z",
+    "checkOutAt": null,
+    "breaks": [],
+    "breakMinutes": 0,
+    "totalWorkMinutes": null,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_057",
+    "userId": "user_022",
+    "tenantId": "tenant_002",
+    "roleId": "role_realtor",
+    "teamId": "team_004",
+    "date": "2026-10-12",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-12T15:05:00Z",
+    "checkOutAt": "2026-10-13T00:06:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-12T18:35:00Z",
+        "end": "2026-10-12T19:13:00Z"
+      }
+    ],
+    "breakMinutes": 38,
+    "totalWorkMinutes": 503,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_058",
+    "userId": "user_022",
+    "tenantId": "tenant_002",
+    "roleId": "role_realtor",
+    "teamId": "team_004",
+    "date": "2026-10-13",
+    "status": "LATE",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-13T15:11:00Z",
+    "checkOutAt": "2026-10-14T00:00:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-13T18:41:00Z",
+        "end": "2026-10-13T19:12:00Z"
+      }
+    ],
+    "breakMinutes": 31,
+    "totalWorkMinutes": 498,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_059",
+    "userId": "user_022",
+    "tenantId": "tenant_002",
+    "roleId": "role_realtor",
+    "teamId": "team_004",
+    "date": "2026-10-14",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-14T15:06:00Z",
+    "checkOutAt": "2026-10-15T00:02:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-14T18:36:00Z",
+        "end": "2026-10-14T19:19:00Z"
+      }
+    ],
+    "breakMinutes": 43,
+    "totalWorkMinutes": 493,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_060",
+    "userId": "user_022",
+    "tenantId": "tenant_002",
+    "roleId": "role_realtor",
+    "teamId": "team_004",
+    "date": "2026-10-15",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-15T15:06:00Z",
+    "checkOutAt": "2026-10-16T00:18:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-15T18:36:00Z",
+        "end": "2026-10-15T19:10:00Z"
+      }
+    ],
+    "breakMinutes": 34,
+    "totalWorkMinutes": 518,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_061",
+    "userId": "user_022",
+    "tenantId": "tenant_002",
+    "roleId": "role_realtor",
+    "teamId": "team_004",
+    "date": "2026-10-16",
+    "status": "LEAVE",
+    "captureMode": "WEB_APP",
+    "checkInAt": null,
+    "checkOutAt": null,
+    "breaks": [],
+    "breakMinutes": 0,
+    "totalWorkMinutes": null,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_062",
+    "userId": "user_022",
+    "tenantId": "tenant_002",
+    "roleId": "role_realtor",
+    "teamId": "team_004",
+    "date": "2026-10-19",
+    "status": "REMOTE",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-19T15:10:00Z",
+    "checkOutAt": "2026-10-20T00:24:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-19T18:40:00Z",
+        "end": "2026-10-19T19:22:00Z"
+      }
+    ],
+    "breakMinutes": 42,
+    "totalWorkMinutes": 512,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_063",
+    "userId": "user_022",
+    "tenantId": "tenant_002",
+    "roleId": "role_realtor",
+    "teamId": "team_004",
+    "date": "2026-10-20",
+    "status": "REMOTE",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-20T15:00:00Z",
+    "checkOutAt": null,
+    "breaks": [],
+    "breakMinutes": 0,
+    "totalWorkMinutes": null,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_064",
+    "userId": "user_023",
+    "tenantId": "tenant_002",
+    "roleId": "role_assistant",
+    "teamId": "team_004",
+    "date": "2026-10-12",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-12T15:01:00Z",
+    "checkOutAt": "2026-10-12T23:48:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-12T18:31:00Z",
+        "end": "2026-10-12T19:14:00Z"
+      }
+    ],
+    "breakMinutes": 43,
+    "totalWorkMinutes": 484,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_065",
+    "userId": "user_023",
+    "tenantId": "tenant_002",
+    "roleId": "role_assistant",
+    "teamId": "team_004",
+    "date": "2026-10-13",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-13T15:07:00Z",
+    "checkOutAt": "2026-10-13T23:59:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-13T18:37:00Z",
+        "end": "2026-10-13T19:18:00Z"
+      }
+    ],
+    "breakMinutes": 41,
+    "totalWorkMinutes": 491,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_066",
+    "userId": "user_023",
+    "tenantId": "tenant_002",
+    "roleId": "role_assistant",
+    "teamId": "team_004",
+    "date": "2026-10-14",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-14T15:00:00Z",
+    "checkOutAt": "2026-10-14T23:58:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-14T18:30:00Z",
+        "end": "2026-10-14T19:14:00Z"
+      }
+    ],
+    "breakMinutes": 44,
+    "totalWorkMinutes": 494,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_067",
+    "userId": "user_023",
+    "tenantId": "tenant_002",
+    "roleId": "role_assistant",
+    "teamId": "team_004",
+    "date": "2026-10-15",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-15T15:01:00Z",
+    "checkOutAt": "2026-10-15T23:57:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-15T18:31:00Z",
+        "end": "2026-10-15T19:12:00Z"
+      }
+    ],
+    "breakMinutes": 41,
+    "totalWorkMinutes": 495,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_068",
+    "userId": "user_023",
+    "tenantId": "tenant_002",
+    "roleId": "role_assistant",
+    "teamId": "team_004",
+    "date": "2026-10-16",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-16T15:03:00Z",
+    "checkOutAt": "2026-10-17T00:02:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-16T18:33:00Z",
+        "end": "2026-10-16T19:04:00Z"
+      }
+    ],
+    "breakMinutes": 31,
+    "totalWorkMinutes": 508,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_069",
+    "userId": "user_023",
+    "tenantId": "tenant_002",
+    "roleId": "role_assistant",
+    "teamId": "team_004",
+    "date": "2026-10-19",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-19T15:05:00Z",
+    "checkOutAt": "2026-10-20T00:06:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-19T18:35:00Z",
+        "end": "2026-10-19T19:07:00Z"
+      }
+    ],
+    "breakMinutes": 32,
+    "totalWorkMinutes": 509,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_070",
+    "userId": "user_023",
+    "tenantId": "tenant_002",
+    "roleId": "role_assistant",
+    "teamId": "team_004",
+    "date": "2026-10-20",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-20T15:03:00Z",
+    "checkOutAt": null,
+    "breaks": [],
+    "breakMinutes": 0,
+    "totalWorkMinutes": null,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_071",
+    "userId": "user_030",
+    "tenantId": "tenant_003",
+    "roleId": "role_team_admin",
+    "teamId": "team_006",
+    "date": "2026-10-12",
+    "status": "HOLIDAY",
+    "captureMode": "WEB_APP",
+    "checkInAt": null,
+    "checkOutAt": null,
+    "breaks": [],
+    "breakMinutes": 0,
+    "totalWorkMinutes": null,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_072",
+    "userId": "user_030",
+    "tenantId": "tenant_003",
+    "roleId": "role_team_admin",
+    "teamId": "team_006",
+    "date": "2026-10-13",
+    "status": "LATE",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-13T13:10:00Z",
+    "checkOutAt": "2026-10-13T22:14:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-13T16:40:00Z",
+        "end": "2026-10-13T17:14:00Z"
+      }
+    ],
+    "breakMinutes": 34,
+    "totalWorkMinutes": 510,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_073",
+    "userId": "user_030",
+    "tenantId": "tenant_003",
+    "roleId": "role_team_admin",
+    "teamId": "team_006",
+    "date": "2026-10-14",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-14T13:01:00Z",
+    "checkOutAt": "2026-10-14T22:15:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-14T16:31:00Z",
+        "end": "2026-10-14T17:11:00Z"
+      }
+    ],
+    "breakMinutes": 40,
+    "totalWorkMinutes": 514,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_074",
+    "userId": "user_030",
+    "tenantId": "tenant_003",
+    "roleId": "role_team_admin",
+    "teamId": "team_006",
+    "date": "2026-10-15",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-15T13:06:00Z",
+    "checkOutAt": "2026-10-15T21:53:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-15T16:36:00Z",
+        "end": "2026-10-15T17:13:00Z"
+      }
+    ],
+    "breakMinutes": 37,
+    "totalWorkMinutes": 490,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_075",
+    "userId": "user_030",
+    "tenantId": "tenant_003",
+    "roleId": "role_team_admin",
+    "teamId": "team_006",
+    "date": "2026-10-16",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-16T13:09:00Z",
+    "checkOutAt": "2026-10-16T21:58:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-16T16:39:00Z",
+        "end": "2026-10-16T17:20:00Z"
+      }
+    ],
+    "breakMinutes": 41,
+    "totalWorkMinutes": 488,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_076",
+    "userId": "user_030",
+    "tenantId": "tenant_003",
+    "roleId": "role_team_admin",
+    "teamId": "team_006",
+    "date": "2026-10-19",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-19T13:02:00Z",
+    "checkOutAt": "2026-10-19T21:53:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-19T16:32:00Z",
+        "end": "2026-10-19T17:15:00Z"
+      }
+    ],
+    "breakMinutes": 43,
+    "totalWorkMinutes": 488,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_077",
+    "userId": "user_030",
+    "tenantId": "tenant_003",
+    "roleId": "role_team_admin",
+    "teamId": "team_006",
+    "date": "2026-10-20",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-20T13:00:00Z",
+    "checkOutAt": null,
+    "breaks": [],
+    "breakMinutes": 0,
+    "totalWorkMinutes": null,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_078",
+    "userId": "user_031",
+    "tenantId": "tenant_003",
+    "roleId": "role_loan_officer",
+    "teamId": "team_006",
+    "date": "2026-10-12",
+    "status": "HOLIDAY",
+    "captureMode": "WEB_APP",
+    "checkInAt": null,
+    "checkOutAt": null,
+    "breaks": [],
+    "breakMinutes": 0,
+    "totalWorkMinutes": null,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_079",
+    "userId": "user_031",
+    "tenantId": "tenant_003",
+    "roleId": "role_loan_officer",
+    "teamId": "team_006",
+    "date": "2026-10-13",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-13T13:00:00Z",
+    "checkOutAt": "2026-10-13T22:02:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-13T16:30:00Z",
+        "end": "2026-10-13T17:10:00Z"
+      }
+    ],
+    "breakMinutes": 40,
+    "totalWorkMinutes": 502,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_080",
+    "userId": "user_031",
+    "tenantId": "tenant_003",
+    "roleId": "role_loan_officer",
+    "teamId": "team_006",
+    "date": "2026-10-14",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-14T13:00:00Z",
+    "checkOutAt": "2026-10-14T22:02:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-14T16:30:00Z",
+        "end": "2026-10-14T17:05:00Z"
+      }
+    ],
+    "breakMinutes": 35,
+    "totalWorkMinutes": 507,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_081",
+    "userId": "user_031",
+    "tenantId": "tenant_003",
+    "roleId": "role_loan_officer",
+    "teamId": "team_006",
+    "date": "2026-10-15",
+    "status": "LATE",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-15T13:11:00Z",
+    "checkOutAt": "2026-10-15T22:04:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-15T16:41:00Z",
+        "end": "2026-10-15T17:13:00Z"
+      }
+    ],
+    "breakMinutes": 32,
+    "totalWorkMinutes": 501,
+    "remarks": null,
+    "correctionId": "attendance_correction_003",
+    "approverUserId": "user_035"
+  },
+  {
+    "id": "attendance_082",
+    "userId": "user_031",
+    "tenantId": "tenant_003",
+    "roleId": "role_loan_officer",
+    "teamId": "team_006",
+    "date": "2026-10-16",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-16T13:04:00Z",
+    "checkOutAt": "2026-10-16T22:12:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-16T16:34:00Z",
+        "end": "2026-10-16T17:16:00Z"
+      }
+    ],
+    "breakMinutes": 42,
+    "totalWorkMinutes": 506,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_083",
+    "userId": "user_031",
+    "tenantId": "tenant_003",
+    "roleId": "role_loan_officer",
+    "teamId": "team_006",
+    "date": "2026-10-19",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-19T13:09:00Z",
+    "checkOutAt": "2026-10-19T22:15:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-19T16:39:00Z",
+        "end": "2026-10-19T17:21:00Z"
+      }
+    ],
+    "breakMinutes": 42,
+    "totalWorkMinutes": 504,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_084",
+    "userId": "user_031",
+    "tenantId": "tenant_003",
+    "roleId": "role_loan_officer",
+    "teamId": "team_006",
+    "date": "2026-10-20",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-20T13:08:00Z",
+    "checkOutAt": null,
+    "breaks": [],
+    "breakMinutes": 0,
+    "totalWorkMinutes": null,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_085",
+    "userId": "user_032",
+    "tenantId": "tenant_003",
+    "roleId": "role_loan_processor",
+    "teamId": "team_006",
+    "date": "2026-10-12",
+    "status": "HOLIDAY",
+    "captureMode": "WEB_APP",
+    "checkInAt": null,
+    "checkOutAt": null,
+    "breaks": [],
+    "breakMinutes": 0,
+    "totalWorkMinutes": null,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_086",
+    "userId": "user_032",
+    "tenantId": "tenant_003",
+    "roleId": "role_loan_processor",
+    "teamId": "team_006",
+    "date": "2026-10-13",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-13T13:07:00Z",
+    "checkOutAt": "2026-10-13T22:12:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-13T16:37:00Z",
+        "end": "2026-10-13T17:13:00Z"
+      }
+    ],
+    "breakMinutes": 36,
+    "totalWorkMinutes": 509,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_087",
+    "userId": "user_032",
+    "tenantId": "tenant_003",
+    "roleId": "role_loan_processor",
+    "teamId": "team_006",
+    "date": "2026-10-14",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-14T13:02:00Z",
+    "checkOutAt": "2026-10-14T22:09:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-14T16:32:00Z",
+        "end": "2026-10-14T17:09:00Z"
+      }
+    ],
+    "breakMinutes": 37,
+    "totalWorkMinutes": 510,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_088",
+    "userId": "user_032",
+    "tenantId": "tenant_003",
+    "roleId": "role_loan_processor",
+    "teamId": "team_006",
+    "date": "2026-10-15",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-15T13:04:00Z",
+    "checkOutAt": "2026-10-15T22:13:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-15T16:34:00Z",
+        "end": "2026-10-15T17:05:00Z"
+      }
+    ],
+    "breakMinutes": 31,
+    "totalWorkMinutes": 518,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_089",
+    "userId": "user_032",
+    "tenantId": "tenant_003",
+    "roleId": "role_loan_processor",
+    "teamId": "team_006",
+    "date": "2026-10-16",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-16T13:06:00Z",
+    "checkOutAt": "2026-10-16T22:10:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-16T16:36:00Z",
+        "end": "2026-10-16T17:15:00Z"
+      }
+    ],
+    "breakMinutes": 39,
+    "totalWorkMinutes": 505,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_090",
+    "userId": "user_032",
+    "tenantId": "tenant_003",
+    "roleId": "role_loan_processor",
+    "teamId": "team_006",
+    "date": "2026-10-19",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-19T13:05:00Z",
+    "checkOutAt": "2026-10-19T22:18:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-19T16:35:00Z",
+        "end": "2026-10-19T17:15:00Z"
+      }
+    ],
+    "breakMinutes": 40,
+    "totalWorkMinutes": 513,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_091",
+    "userId": "user_032",
+    "tenantId": "tenant_003",
+    "roleId": "role_loan_processor",
+    "teamId": "team_006",
+    "date": "2026-10-20",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-20T13:08:00Z",
+    "checkOutAt": null,
+    "breaks": [],
+    "breakMinutes": 0,
+    "totalWorkMinutes": null,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_092",
+    "userId": "user_033",
+    "tenantId": "tenant_003",
+    "roleId": "role_underwriter",
+    "teamId": "team_007",
+    "date": "2026-10-12",
+    "status": "HOLIDAY",
+    "captureMode": "WEB_APP",
+    "checkInAt": null,
+    "checkOutAt": null,
+    "breaks": [],
+    "breakMinutes": 0,
+    "totalWorkMinutes": null,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_093",
+    "userId": "user_033",
+    "tenantId": "tenant_003",
+    "roleId": "role_underwriter",
+    "teamId": "team_007",
+    "date": "2026-10-13",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-13T13:02:00Z",
+    "checkOutAt": "2026-10-13T22:12:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-13T16:32:00Z",
+        "end": "2026-10-13T17:16:00Z"
+      }
+    ],
+    "breakMinutes": 44,
+    "totalWorkMinutes": 506,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_094",
+    "userId": "user_033",
+    "tenantId": "tenant_003",
+    "roleId": "role_underwriter",
+    "teamId": "team_007",
+    "date": "2026-10-14",
+    "status": "LATE",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-14T13:11:00Z",
+    "checkOutAt": "2026-10-14T22:00:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-14T16:41:00Z",
+        "end": "2026-10-14T17:18:00Z"
+      }
+    ],
+    "breakMinutes": 37,
+    "totalWorkMinutes": 492,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_095",
+    "userId": "user_033",
+    "tenantId": "tenant_003",
+    "roleId": "role_underwriter",
+    "teamId": "team_007",
+    "date": "2026-10-15",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-15T13:00:00Z",
+    "checkOutAt": "2026-10-15T22:06:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-15T16:30:00Z",
+        "end": "2026-10-15T17:11:00Z"
+      }
+    ],
+    "breakMinutes": 41,
+    "totalWorkMinutes": 505,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_096",
+    "userId": "user_033",
+    "tenantId": "tenant_003",
+    "roleId": "role_underwriter",
+    "teamId": "team_007",
+    "date": "2026-10-16",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-16T13:00:00Z",
+    "checkOutAt": "2026-10-16T21:59:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-16T16:30:00Z",
+        "end": "2026-10-16T17:09:00Z"
+      }
+    ],
+    "breakMinutes": 39,
+    "totalWorkMinutes": 500,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_097",
+    "userId": "user_033",
+    "tenantId": "tenant_003",
+    "roleId": "role_underwriter",
+    "teamId": "team_007",
+    "date": "2026-10-19",
+    "status": "LEAVE",
+    "captureMode": "WEB_APP",
+    "checkInAt": null,
+    "checkOutAt": null,
+    "breaks": [],
+    "breakMinutes": 0,
+    "totalWorkMinutes": null,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_098",
+    "userId": "user_033",
+    "tenantId": "tenant_003",
+    "roleId": "role_underwriter",
+    "teamId": "team_007",
+    "date": "2026-10-20",
+    "status": "LEAVE",
+    "captureMode": "WEB_APP",
+    "checkInAt": null,
+    "checkOutAt": null,
+    "breaks": [],
+    "breakMinutes": 0,
+    "totalWorkMinutes": null,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_099",
+    "userId": "user_034",
+    "tenantId": "tenant_003",
+    "roleId": "role_underwriter",
+    "teamId": "team_007",
+    "date": "2026-10-12",
+    "status": "HOLIDAY",
+    "captureMode": "WEB_APP",
+    "checkInAt": null,
+    "checkOutAt": null,
+    "breaks": [],
+    "breakMinutes": 0,
+    "totalWorkMinutes": null,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_100",
+    "userId": "user_034",
+    "tenantId": "tenant_003",
+    "roleId": "role_underwriter",
+    "teamId": "team_007",
+    "date": "2026-10-13",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-13T13:09:00Z",
+    "checkOutAt": "2026-10-13T22:16:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-13T16:39:00Z",
+        "end": "2026-10-13T17:17:00Z"
+      }
+    ],
+    "breakMinutes": 38,
+    "totalWorkMinutes": 509,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_101",
+    "userId": "user_034",
+    "tenantId": "tenant_003",
+    "roleId": "role_underwriter",
+    "teamId": "team_007",
+    "date": "2026-10-14",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-14T13:06:00Z",
+    "checkOutAt": "2026-10-14T22:13:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-14T16:36:00Z",
+        "end": "2026-10-14T17:15:00Z"
+      }
+    ],
+    "breakMinutes": 39,
+    "totalWorkMinutes": 508,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_102",
+    "userId": "user_034",
+    "tenantId": "tenant_003",
+    "roleId": "role_underwriter",
+    "teamId": "team_007",
+    "date": "2026-10-15",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-15T13:07:00Z",
+    "checkOutAt": "2026-10-15T22:12:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-15T16:37:00Z",
+        "end": "2026-10-15T17:18:00Z"
+      }
+    ],
+    "breakMinutes": 41,
+    "totalWorkMinutes": 504,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_103",
+    "userId": "user_034",
+    "tenantId": "tenant_003",
+    "roleId": "role_underwriter",
+    "teamId": "team_007",
+    "date": "2026-10-16",
+    "status": "LATE",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-16T13:10:00Z",
+    "checkOutAt": "2026-10-16T22:20:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-16T16:40:00Z",
+        "end": "2026-10-16T17:20:00Z"
+      }
+    ],
+    "breakMinutes": 40,
+    "totalWorkMinutes": 510,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_104",
+    "userId": "user_034",
+    "tenantId": "tenant_003",
+    "roleId": "role_underwriter",
+    "teamId": "team_007",
+    "date": "2026-10-19",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-19T13:01:00Z",
+    "checkOutAt": "2026-10-19T21:53:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-19T16:31:00Z",
+        "end": "2026-10-19T17:15:00Z"
+      }
+    ],
+    "breakMinutes": 44,
+    "totalWorkMinutes": 488,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_105",
+    "userId": "user_034",
+    "tenantId": "tenant_003",
+    "roleId": "role_underwriter",
+    "teamId": "team_007",
+    "date": "2026-10-20",
+    "status": "LATE",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-20T13:10:00Z",
+    "checkOutAt": null,
+    "breaks": [],
+    "breakMinutes": 0,
+    "totalWorkMinutes": null,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_106",
+    "userId": "user_035",
+    "tenantId": "tenant_003",
+    "roleId": "role_branch_manager",
+    "teamId": "team_006",
+    "date": "2026-10-12",
+    "status": "HOLIDAY",
+    "captureMode": "WEB_APP",
+    "checkInAt": null,
+    "checkOutAt": null,
+    "breaks": [],
+    "breakMinutes": 0,
+    "totalWorkMinutes": null,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_107",
+    "userId": "user_035",
+    "tenantId": "tenant_003",
+    "roleId": "role_branch_manager",
+    "teamId": "team_006",
+    "date": "2026-10-13",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-13T13:08:00Z",
+    "checkOutAt": "2026-10-13T22:12:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-13T16:38:00Z",
+        "end": "2026-10-13T17:12:00Z"
+      }
+    ],
+    "breakMinutes": 34,
+    "totalWorkMinutes": 510,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_108",
+    "userId": "user_035",
+    "tenantId": "tenant_003",
+    "roleId": "role_branch_manager",
+    "teamId": "team_006",
+    "date": "2026-10-14",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-14T13:03:00Z",
+    "checkOutAt": "2026-10-14T22:16:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-14T16:33:00Z",
+        "end": "2026-10-14T17:04:00Z"
+      }
+    ],
+    "breakMinutes": 31,
+    "totalWorkMinutes": 522,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_109",
+    "userId": "user_035",
+    "tenantId": "tenant_003",
+    "roleId": "role_branch_manager",
+    "teamId": "team_006",
+    "date": "2026-10-15",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-15T13:03:00Z",
+    "checkOutAt": "2026-10-15T22:09:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-15T16:33:00Z",
+        "end": "2026-10-15T17:03:00Z"
+      }
+    ],
+    "breakMinutes": 30,
+    "totalWorkMinutes": 516,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_110",
+    "userId": "user_035",
+    "tenantId": "tenant_003",
+    "roleId": "role_branch_manager",
+    "teamId": "team_006",
+    "date": "2026-10-16",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-16T13:00:00Z",
+    "checkOutAt": "2026-10-16T22:14:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-16T16:30:00Z",
+        "end": "2026-10-16T17:07:00Z"
+      }
+    ],
+    "breakMinutes": 37,
+    "totalWorkMinutes": 517,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_111",
+    "userId": "user_035",
+    "tenantId": "tenant_003",
+    "roleId": "role_branch_manager",
+    "teamId": "team_006",
+    "date": "2026-10-19",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-19T13:07:00Z",
+    "checkOutAt": "2026-10-19T22:03:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-19T16:37:00Z",
+        "end": "2026-10-19T17:18:00Z"
+      }
+    ],
+    "breakMinutes": 41,
+    "totalWorkMinutes": 495,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_112",
+    "userId": "user_035",
+    "tenantId": "tenant_003",
+    "roleId": "role_branch_manager",
+    "teamId": "team_006",
+    "date": "2026-10-20",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-20T13:04:00Z",
+    "checkOutAt": null,
+    "breaks": [],
+    "breakMinutes": 0,
+    "totalWorkMinutes": null,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_113",
+    "userId": "user_040",
+    "tenantId": "tenant_004",
+    "roleId": "role_team_admin",
+    "teamId": "team_008",
+    "date": "2026-10-12",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-12T14:08:00Z",
+    "checkOutAt": "2026-10-12T23:04:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-12T17:38:00Z",
+        "end": "2026-10-12T18:17:00Z"
+      }
+    ],
+    "breakMinutes": 39,
+    "totalWorkMinutes": 497,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_114",
+    "userId": "user_040",
+    "tenantId": "tenant_004",
+    "roleId": "role_team_admin",
+    "teamId": "team_008",
+    "date": "2026-10-13",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-13T14:00:00Z",
+    "checkOutAt": "2026-10-13T22:56:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-13T17:30:00Z",
+        "end": "2026-10-13T18:03:00Z"
+      }
+    ],
+    "breakMinutes": 33,
+    "totalWorkMinutes": 503,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_115",
+    "userId": "user_040",
+    "tenantId": "tenant_004",
+    "roleId": "role_team_admin",
+    "teamId": "team_008",
+    "date": "2026-10-14",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-14T14:01:00Z",
+    "checkOutAt": "2026-10-14T22:55:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-14T17:31:00Z",
+        "end": "2026-10-14T18:02:00Z"
+      }
+    ],
+    "breakMinutes": 31,
+    "totalWorkMinutes": 503,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_116",
+    "userId": "user_040",
+    "tenantId": "tenant_004",
+    "roleId": "role_team_admin",
+    "teamId": "team_008",
+    "date": "2026-10-15",
+    "status": "LATE",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-15T14:11:00Z",
+    "checkOutAt": "2026-10-15T23:22:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-15T17:41:00Z",
+        "end": "2026-10-15T18:19:00Z"
+      }
+    ],
+    "breakMinutes": 38,
+    "totalWorkMinutes": 513,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_117",
+    "userId": "user_040",
+    "tenantId": "tenant_004",
+    "roleId": "role_team_admin",
+    "teamId": "team_008",
+    "date": "2026-10-16",
+    "status": "LATE",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-16T14:10:00Z",
+    "checkOutAt": "2026-10-16T22:55:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-16T17:40:00Z",
+        "end": "2026-10-16T18:12:00Z"
+      }
+    ],
+    "breakMinutes": 32,
+    "totalWorkMinutes": 493,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_118",
+    "userId": "user_040",
+    "tenantId": "tenant_004",
+    "roleId": "role_team_admin",
+    "teamId": "team_008",
+    "date": "2026-10-19",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-19T14:04:00Z",
+    "checkOutAt": "2026-10-19T23:02:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-19T17:34:00Z",
+        "end": "2026-10-19T18:06:00Z"
+      }
+    ],
+    "breakMinutes": 32,
+    "totalWorkMinutes": 506,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_119",
+    "userId": "user_040",
+    "tenantId": "tenant_004",
+    "roleId": "role_team_admin",
+    "teamId": "team_008",
+    "date": "2026-10-20",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-20T14:04:00Z",
+    "checkOutAt": null,
+    "breaks": [],
+    "breakMinutes": 0,
+    "totalWorkMinutes": null,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_120",
+    "userId": "user_041",
+    "tenantId": "tenant_004",
+    "roleId": "role_loan_officer",
+    "teamId": "team_008",
+    "date": "2026-10-12",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-12T14:05:00Z",
+    "checkOutAt": "2026-10-12T22:59:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-12T17:35:00Z",
+        "end": "2026-10-12T18:05:00Z"
+      }
+    ],
+    "breakMinutes": 30,
+    "totalWorkMinutes": 504,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_121",
+    "userId": "user_041",
+    "tenantId": "tenant_004",
+    "roleId": "role_loan_officer",
+    "teamId": "team_008",
+    "date": "2026-10-13",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-13T14:09:00Z",
+    "checkOutAt": "2026-10-13T23:19:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-13T17:39:00Z",
+        "end": "2026-10-13T18:17:00Z"
+      }
+    ],
+    "breakMinutes": 38,
+    "totalWorkMinutes": 512,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_122",
+    "userId": "user_041",
+    "tenantId": "tenant_004",
+    "roleId": "role_loan_officer",
+    "teamId": "team_008",
+    "date": "2026-10-14",
+    "status": "ABSENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": null,
+    "checkOutAt": null,
+    "breaks": [],
+    "breakMinutes": 0,
+    "totalWorkMinutes": null,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_123",
+    "userId": "user_041",
+    "tenantId": "tenant_004",
+    "roleId": "role_loan_officer",
+    "teamId": "team_008",
+    "date": "2026-10-15",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-15T14:09:00Z",
+    "checkOutAt": "2026-10-15T23:17:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-15T17:39:00Z",
+        "end": "2026-10-15T18:23:00Z"
+      }
+    ],
+    "breakMinutes": 44,
+    "totalWorkMinutes": 504,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_124",
+    "userId": "user_041",
+    "tenantId": "tenant_004",
+    "roleId": "role_loan_officer",
+    "teamId": "team_008",
+    "date": "2026-10-16",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-16T14:08:00Z",
+    "checkOutAt": "2026-10-16T23:02:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-16T17:38:00Z",
+        "end": "2026-10-16T18:12:00Z"
+      }
+    ],
+    "breakMinutes": 34,
+    "totalWorkMinutes": 500,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_125",
+    "userId": "user_041",
+    "tenantId": "tenant_004",
+    "roleId": "role_loan_officer",
+    "teamId": "team_008",
+    "date": "2026-10-19",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-19T14:04:00Z",
+    "checkOutAt": "2026-10-19T23:11:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-19T17:34:00Z",
+        "end": "2026-10-19T18:04:00Z"
+      }
+    ],
+    "breakMinutes": 30,
+    "totalWorkMinutes": 517,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_126",
+    "userId": "user_041",
+    "tenantId": "tenant_004",
+    "roleId": "role_loan_officer",
+    "teamId": "team_008",
+    "date": "2026-10-20",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-20T14:06:00Z",
+    "checkOutAt": null,
+    "breaks": [],
+    "breakMinutes": 0,
+    "totalWorkMinutes": null,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_127",
+    "userId": "user_042",
+    "tenantId": "tenant_004",
+    "roleId": "role_realtor",
+    "teamId": "team_009",
+    "date": "2026-10-12",
+    "status": "LATE",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-12T14:10:00Z",
+    "checkOutAt": "2026-10-12T23:03:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-12T17:40:00Z",
+        "end": "2026-10-12T18:10:00Z"
+      }
+    ],
+    "breakMinutes": 30,
+    "totalWorkMinutes": 503,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_128",
+    "userId": "user_042",
+    "tenantId": "tenant_004",
+    "roleId": "role_realtor",
+    "teamId": "team_009",
+    "date": "2026-10-13",
+    "status": "HALF_DAY",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-13T14:05:00Z",
+    "checkOutAt": "2026-10-13T18:15:00Z",
+    "breaks": [],
+    "breakMinutes": 0,
+    "totalWorkMinutes": 250,
+    "remarks": "Afternoon closing appointment off-site",
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_129",
+    "userId": "user_042",
+    "tenantId": "tenant_004",
+    "roleId": "role_realtor",
+    "teamId": "team_009",
+    "date": "2026-10-14",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-14T14:02:00Z",
+    "checkOutAt": "2026-10-14T23:07:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-14T17:32:00Z",
+        "end": "2026-10-14T18:13:00Z"
+      }
+    ],
+    "breakMinutes": 41,
+    "totalWorkMinutes": 504,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_130",
+    "userId": "user_042",
+    "tenantId": "tenant_004",
+    "roleId": "role_realtor",
+    "teamId": "team_009",
+    "date": "2026-10-15",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-15T14:09:00Z",
+    "checkOutAt": "2026-10-15T23:17:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-15T17:39:00Z",
+        "end": "2026-10-15T18:16:00Z"
+      }
+    ],
+    "breakMinutes": 37,
+    "totalWorkMinutes": 511,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_131",
+    "userId": "user_042",
+    "tenantId": "tenant_004",
+    "roleId": "role_realtor",
+    "teamId": "team_009",
+    "date": "2026-10-16",
+    "status": "LATE",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-16T14:10:00Z",
+    "checkOutAt": "2026-10-16T23:10:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-16T17:40:00Z",
+        "end": "2026-10-16T18:24:00Z"
+      }
+    ],
+    "breakMinutes": 44,
+    "totalWorkMinutes": 496,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_132",
+    "userId": "user_042",
+    "tenantId": "tenant_004",
+    "roleId": "role_realtor",
+    "teamId": "team_009",
+    "date": "2026-10-19",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-19T14:04:00Z",
+    "checkOutAt": "2026-10-19T23:16:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-19T17:34:00Z",
+        "end": "2026-10-19T18:15:00Z"
+      }
+    ],
+    "breakMinutes": 41,
+    "totalWorkMinutes": 511,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_133",
+    "userId": "user_042",
+    "tenantId": "tenant_004",
+    "roleId": "role_realtor",
+    "teamId": "team_009",
+    "date": "2026-10-20",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-20T14:04:00Z",
+    "checkOutAt": null,
+    "breaks": [],
+    "breakMinutes": 0,
+    "totalWorkMinutes": null,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_134",
+    "userId": "user_043",
+    "tenantId": "tenant_004",
+    "roleId": "role_loan_processor",
+    "teamId": "team_008",
+    "date": "2026-10-12",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-12T14:08:00Z",
+    "checkOutAt": "2026-10-12T23:03:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-12T17:38:00Z",
+        "end": "2026-10-12T18:19:00Z"
+      }
+    ],
+    "breakMinutes": 41,
+    "totalWorkMinutes": 494,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_135",
+    "userId": "user_043",
+    "tenantId": "tenant_004",
+    "roleId": "role_loan_processor",
+    "teamId": "team_008",
+    "date": "2026-10-13",
+    "status": "PRESENT",
+    "captureMode": "MOBILE_APP",
+    "checkInAt": "2026-10-13T14:07:00Z",
+    "checkOutAt": "2026-10-13T23:13:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-13T17:37:00Z",
+        "end": "2026-10-13T18:16:00Z"
+      }
+    ],
+    "breakMinutes": 39,
+    "totalWorkMinutes": 507,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_136",
+    "userId": "user_043",
+    "tenantId": "tenant_004",
+    "roleId": "role_loan_processor",
+    "teamId": "team_008",
+    "date": "2026-10-14",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-14T14:01:00Z",
+    "checkOutAt": "2026-10-14T23:09:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-14T17:31:00Z",
+        "end": "2026-10-14T18:14:00Z"
+      }
+    ],
+    "breakMinutes": 43,
+    "totalWorkMinutes": 505,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_137",
+    "userId": "user_043",
+    "tenantId": "tenant_004",
+    "roleId": "role_loan_processor",
+    "teamId": "team_008",
+    "date": "2026-10-15",
+    "status": "LEAVE",
+    "captureMode": "WEB_APP",
+    "checkInAt": null,
+    "checkOutAt": null,
+    "breaks": [],
+    "breakMinutes": 0,
+    "totalWorkMinutes": null,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_138",
+    "userId": "user_043",
+    "tenantId": "tenant_004",
+    "roleId": "role_loan_processor",
+    "teamId": "team_008",
+    "date": "2026-10-16",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-16T14:05:00Z",
+    "checkOutAt": "2026-10-16T23:18:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-16T17:35:00Z",
+        "end": "2026-10-16T18:19:00Z"
+      }
+    ],
+    "breakMinutes": 44,
+    "totalWorkMinutes": 509,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_139",
+    "userId": "user_043",
+    "tenantId": "tenant_004",
+    "roleId": "role_loan_processor",
+    "teamId": "team_008",
+    "date": "2026-10-19",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-19T14:07:00Z",
+    "checkOutAt": "2026-10-19T22:59:00Z",
+    "breaks": [
+      {
+        "start": "2026-10-19T17:37:00Z",
+        "end": "2026-10-19T18:15:00Z"
+      }
+    ],
+    "breakMinutes": 38,
+    "totalWorkMinutes": 494,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  },
+  {
+    "id": "attendance_140",
+    "userId": "user_043",
+    "tenantId": "tenant_004",
+    "roleId": "role_loan_processor",
+    "teamId": "team_008",
+    "date": "2026-10-20",
+    "status": "PRESENT",
+    "captureMode": "WEB_APP",
+    "checkInAt": "2026-10-20T14:06:00Z",
+    "checkOutAt": null,
+    "breaks": [],
+    "breakMinutes": 0,
+    "totalWorkMinutes": null,
+    "remarks": null,
+    "correctionId": null,
+    "approverUserId": null
+  }
+]

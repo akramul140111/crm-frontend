@@ -1,0 +1,677 @@
+[
+  {
+    "id": "auth_policy_001",
+    "scope": "PLATFORM",
+    "tenantId": null,
+    "tenantSettingId": null,
+    "audience": "INTERNAL_USERS",
+    "passwordPolicy": {
+      "minLength": 12,
+      "requireUppercase": true,
+      "requireLowercase": true,
+      "requireNumber": true,
+      "requireSymbol": true,
+      "historyCount": 5,
+      "maxAgeDays": null,
+      "blockCommonPasswords": true
+    },
+    "lockout": {
+      "maxFailedAttempts": 5,
+      "windowMinutes": 15,
+      "lockoutMinutes": 30
+    },
+    "mfa": {
+      "required": true,
+      "requiredForRoleIds": ["role_super_admin", "role_white_label_admin", "role_team_admin"],
+      "allowedMethods": ["TOTP", "SMS_OTP", "EMAIL_OTP", "RECOVERY_CODES"],
+      "rememberDeviceDays": 30,
+      "stepUpRequiredFor": ["IMPERSONATION", "BILLING_CHANGE", "BULK_EXPORT"]
+    },
+    "session": {
+      "idleTimeoutMinutes": 30,
+      "absoluteTimeoutHours": 12,
+      "maxConcurrentSessions": 3
+    },
+    "tokens": {
+      "accessTokenTtlMinutes": 15,
+      "refreshTokenTtlDays": 30,
+      "rotateRefreshTokens": true
+    },
+    "ipRestrictionEnabled": true,
+    "ssoAllowed": false,
+    "ssoEnforced": false,
+    "basis": "PDF_AND_ASSUMPTION",
+    "updatedAt": "2026-02-01T16:30:00Z",
+    "ssoConfigurationId": null
+  },
+  {
+    "id": "auth_policy_002",
+    "scope": "TENANT",
+    "tenantId": "tenant_001",
+    "tenantSettingId": "tenant_setting_001",
+    "audience": "INTERNAL_USERS",
+    "passwordPolicy": {
+      "minLength": 12,
+      "requireUppercase": true,
+      "requireLowercase": true,
+      "requireNumber": true,
+      "requireSymbol": true,
+      "historyCount": 5,
+      "maxAgeDays": null,
+      "blockCommonPasswords": true
+    },
+    "lockout": {
+      "maxFailedAttempts": 5,
+      "windowMinutes": 15,
+      "lockoutMinutes": 30
+    },
+    "mfa": {
+      "required": true,
+      "requiredForRoleIds": ["role_super_admin", "role_white_label_admin", "role_team_admin"],
+      "allowedMethods": ["TOTP", "SMS_OTP", "EMAIL_OTP", "RECOVERY_CODES"],
+      "rememberDeviceDays": 30,
+      "stepUpRequiredFor": ["IMPERSONATION", "BILLING_CHANGE", "BULK_EXPORT"]
+    },
+    "session": {
+      "idleTimeoutMinutes": 30,
+      "absoluteTimeoutHours": 12,
+      "maxConcurrentSessions": 3
+    },
+    "tokens": {
+      "accessTokenTtlMinutes": 15,
+      "refreshTokenTtlDays": 30,
+      "rotateRefreshTokens": true
+    },
+    "ipRestrictionEnabled": false,
+    "ssoAllowed": true,
+    "ssoEnforced": false,
+    "basis": "PDF_AND_ASSUMPTION",
+    "updatedAt": "2026-09-01T14:10:00Z",
+    "ssoConfigurationId": "sso_config_001"
+  },
+  {
+    "id": "auth_policy_003",
+    "scope": "TENANT",
+    "tenantId": "tenant_001",
+    "tenantSettingId": "tenant_setting_001",
+    "audience": "PORTAL_ACCOUNTS",
+    "passwordPolicy": {
+      "minLength": 10,
+      "requireUppercase": true,
+      "requireLowercase": true,
+      "requireNumber": true,
+      "requireSymbol": false,
+      "historyCount": 0,
+      "maxAgeDays": null,
+      "blockCommonPasswords": true
+    },
+    "lockout": {
+      "maxFailedAttempts": 5,
+      "windowMinutes": 15,
+      "lockoutMinutes": 30
+    },
+    "mfa": {
+      "required": false,
+      "requiredForRoleIds": [],
+      "allowedMethods": ["SMS_OTP", "EMAIL_OTP", "TOTP"],
+      "rememberDeviceDays": 30,
+      "stepUpRequiredFor": ["ESIGNATURE"]
+    },
+    "session": {
+      "idleTimeoutMinutes": 20,
+      "absoluteTimeoutHours": 8,
+      "maxConcurrentSessions": 2
+    },
+    "tokens": {
+      "accessTokenTtlMinutes": 15,
+      "refreshTokenTtlDays": 7,
+      "rotateRefreshTokens": true
+    },
+    "ipRestrictionEnabled": false,
+    "ssoAllowed": false,
+    "ssoEnforced": false,
+    "basis": "PDF_AND_ASSUMPTION",
+    "updatedAt": "2026-09-01T14:10:00Z",
+    "ssoConfigurationId": null
+  },
+  {
+    "id": "auth_policy_004",
+    "scope": "TENANT",
+    "tenantId": "tenant_002",
+    "tenantSettingId": "tenant_setting_002",
+    "audience": "INTERNAL_USERS",
+    "passwordPolicy": {
+      "minLength": 12,
+      "requireUppercase": true,
+      "requireLowercase": true,
+      "requireNumber": true,
+      "requireSymbol": true,
+      "historyCount": 5,
+      "maxAgeDays": null,
+      "blockCommonPasswords": true
+    },
+    "lockout": {
+      "maxFailedAttempts": 5,
+      "windowMinutes": 15,
+      "lockoutMinutes": 30
+    },
+    "mfa": {
+      "required": true,
+      "requiredForRoleIds": ["role_super_admin", "role_white_label_admin", "role_team_admin"],
+      "allowedMethods": ["TOTP", "SMS_OTP", "EMAIL_OTP", "RECOVERY_CODES"],
+      "rememberDeviceDays": 30,
+      "stepUpRequiredFor": ["IMPERSONATION", "BILLING_CHANGE", "BULK_EXPORT"]
+    },
+    "session": {
+      "idleTimeoutMinutes": 30,
+      "absoluteTimeoutHours": 12,
+      "maxConcurrentSessions": 3
+    },
+    "tokens": {
+      "accessTokenTtlMinutes": 15,
+      "refreshTokenTtlDays": 30,
+      "rotateRefreshTokens": true
+    },
+    "ipRestrictionEnabled": false,
+    "ssoAllowed": true,
+    "ssoEnforced": false,
+    "basis": "PDF_AND_ASSUMPTION",
+    "updatedAt": "2026-09-04T14:10:00Z",
+    "ssoConfigurationId": null
+  },
+  {
+    "id": "auth_policy_005",
+    "scope": "TENANT",
+    "tenantId": "tenant_002",
+    "tenantSettingId": "tenant_setting_002",
+    "audience": "PORTAL_ACCOUNTS",
+    "passwordPolicy": {
+      "minLength": 10,
+      "requireUppercase": true,
+      "requireLowercase": true,
+      "requireNumber": true,
+      "requireSymbol": false,
+      "historyCount": 0,
+      "maxAgeDays": null,
+      "blockCommonPasswords": true
+    },
+    "lockout": {
+      "maxFailedAttempts": 5,
+      "windowMinutes": 15,
+      "lockoutMinutes": 30
+    },
+    "mfa": {
+      "required": false,
+      "requiredForRoleIds": [],
+      "allowedMethods": ["SMS_OTP", "EMAIL_OTP", "TOTP"],
+      "rememberDeviceDays": 30,
+      "stepUpRequiredFor": ["ESIGNATURE"]
+    },
+    "session": {
+      "idleTimeoutMinutes": 20,
+      "absoluteTimeoutHours": 8,
+      "maxConcurrentSessions": 2
+    },
+    "tokens": {
+      "accessTokenTtlMinutes": 15,
+      "refreshTokenTtlDays": 7,
+      "rotateRefreshTokens": true
+    },
+    "ipRestrictionEnabled": false,
+    "ssoAllowed": false,
+    "ssoEnforced": false,
+    "basis": "PDF_AND_ASSUMPTION",
+    "updatedAt": "2026-09-04T14:10:00Z",
+    "ssoConfigurationId": null
+  },
+  {
+    "id": "auth_policy_006",
+    "scope": "TENANT",
+    "tenantId": "tenant_003",
+    "tenantSettingId": "tenant_setting_003",
+    "audience": "INTERNAL_USERS",
+    "passwordPolicy": {
+      "minLength": 14,
+      "requireUppercase": true,
+      "requireLowercase": true,
+      "requireNumber": true,
+      "requireSymbol": true,
+      "historyCount": 5,
+      "maxAgeDays": 90,
+      "blockCommonPasswords": true
+    },
+    "lockout": {
+      "maxFailedAttempts": 5,
+      "windowMinutes": 15,
+      "lockoutMinutes": 60
+    },
+    "mfa": {
+      "required": true,
+      "requiredForRoleIds": ["role_super_admin", "role_white_label_admin", "role_team_admin"],
+      "allowedMethods": ["TOTP", "SMS_OTP", "EMAIL_OTP", "RECOVERY_CODES"],
+      "rememberDeviceDays": 30,
+      "stepUpRequiredFor": ["IMPERSONATION", "BILLING_CHANGE", "BULK_EXPORT"]
+    },
+    "session": {
+      "idleTimeoutMinutes": 15,
+      "absoluteTimeoutHours": 12,
+      "maxConcurrentSessions": 3
+    },
+    "tokens": {
+      "accessTokenTtlMinutes": 15,
+      "refreshTokenTtlDays": 30,
+      "rotateRefreshTokens": true
+    },
+    "ipRestrictionEnabled": true,
+    "ssoAllowed": true,
+    "ssoEnforced": false,
+    "basis": "PDF_AND_ASSUMPTION",
+    "updatedAt": "2026-09-07T14:10:00Z",
+    "ssoConfigurationId": "sso_config_002"
+  },
+  {
+    "id": "auth_policy_007",
+    "scope": "TENANT",
+    "tenantId": "tenant_003",
+    "tenantSettingId": "tenant_setting_003",
+    "audience": "PORTAL_ACCOUNTS",
+    "passwordPolicy": {
+      "minLength": 10,
+      "requireUppercase": true,
+      "requireLowercase": true,
+      "requireNumber": true,
+      "requireSymbol": false,
+      "historyCount": 0,
+      "maxAgeDays": null,
+      "blockCommonPasswords": true
+    },
+    "lockout": {
+      "maxFailedAttempts": 5,
+      "windowMinutes": 15,
+      "lockoutMinutes": 60
+    },
+    "mfa": {
+      "required": false,
+      "requiredForRoleIds": [],
+      "allowedMethods": ["SMS_OTP", "EMAIL_OTP", "TOTP"],
+      "rememberDeviceDays": 30,
+      "stepUpRequiredFor": ["ESIGNATURE"]
+    },
+    "session": {
+      "idleTimeoutMinutes": 20,
+      "absoluteTimeoutHours": 8,
+      "maxConcurrentSessions": 2
+    },
+    "tokens": {
+      "accessTokenTtlMinutes": 15,
+      "refreshTokenTtlDays": 7,
+      "rotateRefreshTokens": true
+    },
+    "ipRestrictionEnabled": false,
+    "ssoAllowed": false,
+    "ssoEnforced": false,
+    "basis": "PDF_AND_ASSUMPTION",
+    "updatedAt": "2026-09-07T14:10:00Z",
+    "ssoConfigurationId": null
+  },
+  {
+    "id": "auth_policy_008",
+    "scope": "TENANT",
+    "tenantId": "tenant_004",
+    "tenantSettingId": "tenant_setting_004",
+    "audience": "INTERNAL_USERS",
+    "passwordPolicy": {
+      "minLength": 12,
+      "requireUppercase": true,
+      "requireLowercase": true,
+      "requireNumber": true,
+      "requireSymbol": true,
+      "historyCount": 5,
+      "maxAgeDays": null,
+      "blockCommonPasswords": true
+    },
+    "lockout": {
+      "maxFailedAttempts": 5,
+      "windowMinutes": 15,
+      "lockoutMinutes": 30
+    },
+    "mfa": {
+      "required": true,
+      "requiredForRoleIds": ["role_super_admin", "role_white_label_admin", "role_team_admin"],
+      "allowedMethods": ["TOTP", "SMS_OTP", "EMAIL_OTP", "RECOVERY_CODES"],
+      "rememberDeviceDays": 30,
+      "stepUpRequiredFor": ["IMPERSONATION", "BILLING_CHANGE", "BULK_EXPORT"]
+    },
+    "session": {
+      "idleTimeoutMinutes": 30,
+      "absoluteTimeoutHours": 12,
+      "maxConcurrentSessions": 3
+    },
+    "tokens": {
+      "accessTokenTtlMinutes": 15,
+      "refreshTokenTtlDays": 30,
+      "rotateRefreshTokens": true
+    },
+    "ipRestrictionEnabled": false,
+    "ssoAllowed": false,
+    "ssoEnforced": false,
+    "basis": "PDF_AND_ASSUMPTION",
+    "updatedAt": "2026-09-10T14:10:00Z",
+    "ssoConfigurationId": null
+  },
+  {
+    "id": "auth_policy_009",
+    "scope": "TENANT",
+    "tenantId": "tenant_004",
+    "tenantSettingId": "tenant_setting_004",
+    "audience": "PORTAL_ACCOUNTS",
+    "passwordPolicy": {
+      "minLength": 10,
+      "requireUppercase": true,
+      "requireLowercase": true,
+      "requireNumber": true,
+      "requireSymbol": false,
+      "historyCount": 0,
+      "maxAgeDays": null,
+      "blockCommonPasswords": true
+    },
+    "lockout": {
+      "maxFailedAttempts": 5,
+      "windowMinutes": 15,
+      "lockoutMinutes": 30
+    },
+    "mfa": {
+      "required": false,
+      "requiredForRoleIds": [],
+      "allowedMethods": ["SMS_OTP", "EMAIL_OTP", "TOTP"],
+      "rememberDeviceDays": 30,
+      "stepUpRequiredFor": ["ESIGNATURE"]
+    },
+    "session": {
+      "idleTimeoutMinutes": 20,
+      "absoluteTimeoutHours": 8,
+      "maxConcurrentSessions": 2
+    },
+    "tokens": {
+      "accessTokenTtlMinutes": 15,
+      "refreshTokenTtlDays": 7,
+      "rotateRefreshTokens": true
+    },
+    "ipRestrictionEnabled": false,
+    "ssoAllowed": false,
+    "ssoEnforced": false,
+    "basis": "PDF_AND_ASSUMPTION",
+    "updatedAt": "2026-09-10T14:10:00Z",
+    "ssoConfigurationId": null
+  },
+  {
+    "id": "auth_policy_010",
+    "scope": "TENANT",
+    "tenantId": "tenant_005",
+    "tenantSettingId": "tenant_setting_005",
+    "audience": "INTERNAL_USERS",
+    "passwordPolicy": {
+      "minLength": 12,
+      "requireUppercase": true,
+      "requireLowercase": true,
+      "requireNumber": true,
+      "requireSymbol": true,
+      "historyCount": 5,
+      "maxAgeDays": null,
+      "blockCommonPasswords": true
+    },
+    "lockout": {
+      "maxFailedAttempts": 5,
+      "windowMinutes": 15,
+      "lockoutMinutes": 30
+    },
+    "mfa": {
+      "required": false,
+      "requiredForRoleIds": ["role_super_admin", "role_white_label_admin", "role_team_admin"],
+      "allowedMethods": ["TOTP", "SMS_OTP", "EMAIL_OTP", "RECOVERY_CODES"],
+      "rememberDeviceDays": 30,
+      "stepUpRequiredFor": ["IMPERSONATION", "BILLING_CHANGE", "BULK_EXPORT"]
+    },
+    "session": {
+      "idleTimeoutMinutes": 30,
+      "absoluteTimeoutHours": 12,
+      "maxConcurrentSessions": 3
+    },
+    "tokens": {
+      "accessTokenTtlMinutes": 15,
+      "refreshTokenTtlDays": 30,
+      "rotateRefreshTokens": true
+    },
+    "ipRestrictionEnabled": false,
+    "ssoAllowed": false,
+    "ssoEnforced": false,
+    "basis": "PDF_AND_ASSUMPTION",
+    "updatedAt": "2026-09-13T14:10:00Z",
+    "ssoConfigurationId": null
+  },
+  {
+    "id": "auth_policy_011",
+    "scope": "TENANT",
+    "tenantId": "tenant_005",
+    "tenantSettingId": "tenant_setting_005",
+    "audience": "PORTAL_ACCOUNTS",
+    "passwordPolicy": {
+      "minLength": 10,
+      "requireUppercase": true,
+      "requireLowercase": true,
+      "requireNumber": true,
+      "requireSymbol": false,
+      "historyCount": 0,
+      "maxAgeDays": null,
+      "blockCommonPasswords": true
+    },
+    "lockout": {
+      "maxFailedAttempts": 5,
+      "windowMinutes": 15,
+      "lockoutMinutes": 30
+    },
+    "mfa": {
+      "required": false,
+      "requiredForRoleIds": [],
+      "allowedMethods": ["SMS_OTP", "EMAIL_OTP", "TOTP"],
+      "rememberDeviceDays": 30,
+      "stepUpRequiredFor": ["ESIGNATURE"]
+    },
+    "session": {
+      "idleTimeoutMinutes": 20,
+      "absoluteTimeoutHours": 8,
+      "maxConcurrentSessions": 2
+    },
+    "tokens": {
+      "accessTokenTtlMinutes": 15,
+      "refreshTokenTtlDays": 7,
+      "rotateRefreshTokens": true
+    },
+    "ipRestrictionEnabled": false,
+    "ssoAllowed": false,
+    "ssoEnforced": false,
+    "basis": "PDF_AND_ASSUMPTION",
+    "updatedAt": "2026-09-13T14:10:00Z",
+    "ssoConfigurationId": null
+  },
+  {
+    "id": "auth_policy_012",
+    "scope": "TENANT",
+    "tenantId": "tenant_006",
+    "tenantSettingId": "tenant_setting_006",
+    "audience": "INTERNAL_USERS",
+    "passwordPolicy": {
+      "minLength": 12,
+      "requireUppercase": true,
+      "requireLowercase": true,
+      "requireNumber": true,
+      "requireSymbol": true,
+      "historyCount": 5,
+      "maxAgeDays": null,
+      "blockCommonPasswords": true
+    },
+    "lockout": {
+      "maxFailedAttempts": 5,
+      "windowMinutes": 15,
+      "lockoutMinutes": 30
+    },
+    "mfa": {
+      "required": true,
+      "requiredForRoleIds": ["role_super_admin", "role_white_label_admin", "role_team_admin"],
+      "allowedMethods": ["TOTP", "SMS_OTP", "EMAIL_OTP", "RECOVERY_CODES"],
+      "rememberDeviceDays": 30,
+      "stepUpRequiredFor": ["IMPERSONATION", "BILLING_CHANGE", "BULK_EXPORT"]
+    },
+    "session": {
+      "idleTimeoutMinutes": 30,
+      "absoluteTimeoutHours": 12,
+      "maxConcurrentSessions": 3
+    },
+    "tokens": {
+      "accessTokenTtlMinutes": 15,
+      "refreshTokenTtlDays": 30,
+      "rotateRefreshTokens": true
+    },
+    "ipRestrictionEnabled": false,
+    "ssoAllowed": false,
+    "ssoEnforced": false,
+    "basis": "PDF_AND_ASSUMPTION",
+    "updatedAt": "2026-09-16T14:10:00Z",
+    "ssoConfigurationId": null
+  },
+  {
+    "id": "auth_policy_013",
+    "scope": "TENANT",
+    "tenantId": "tenant_006",
+    "tenantSettingId": "tenant_setting_006",
+    "audience": "PORTAL_ACCOUNTS",
+    "passwordPolicy": {
+      "minLength": 10,
+      "requireUppercase": true,
+      "requireLowercase": true,
+      "requireNumber": true,
+      "requireSymbol": false,
+      "historyCount": 0,
+      "maxAgeDays": null,
+      "blockCommonPasswords": true
+    },
+    "lockout": {
+      "maxFailedAttempts": 5,
+      "windowMinutes": 15,
+      "lockoutMinutes": 30
+    },
+    "mfa": {
+      "required": false,
+      "requiredForRoleIds": [],
+      "allowedMethods": ["SMS_OTP", "EMAIL_OTP", "TOTP"],
+      "rememberDeviceDays": 30,
+      "stepUpRequiredFor": ["ESIGNATURE"]
+    },
+    "session": {
+      "idleTimeoutMinutes": 20,
+      "absoluteTimeoutHours": 8,
+      "maxConcurrentSessions": 2
+    },
+    "tokens": {
+      "accessTokenTtlMinutes": 15,
+      "refreshTokenTtlDays": 7,
+      "rotateRefreshTokens": true
+    },
+    "ipRestrictionEnabled": false,
+    "ssoAllowed": false,
+    "ssoEnforced": false,
+    "basis": "PDF_AND_ASSUMPTION",
+    "updatedAt": "2026-09-16T14:10:00Z",
+    "ssoConfigurationId": null
+  },
+  {
+    "id": "auth_policy_014",
+    "scope": "TENANT",
+    "tenantId": "tenant_007",
+    "tenantSettingId": "tenant_setting_007",
+    "audience": "INTERNAL_USERS",
+    "passwordPolicy": {
+      "minLength": 12,
+      "requireUppercase": true,
+      "requireLowercase": true,
+      "requireNumber": true,
+      "requireSymbol": true,
+      "historyCount": 5,
+      "maxAgeDays": null,
+      "blockCommonPasswords": true
+    },
+    "lockout": {
+      "maxFailedAttempts": 5,
+      "windowMinutes": 15,
+      "lockoutMinutes": 30
+    },
+    "mfa": {
+      "required": true,
+      "requiredForRoleIds": ["role_super_admin", "role_white_label_admin", "role_team_admin"],
+      "allowedMethods": ["TOTP", "SMS_OTP", "EMAIL_OTP", "RECOVERY_CODES"],
+      "rememberDeviceDays": 30,
+      "stepUpRequiredFor": ["IMPERSONATION", "BILLING_CHANGE", "BULK_EXPORT"]
+    },
+    "session": {
+      "idleTimeoutMinutes": 30,
+      "absoluteTimeoutHours": 12,
+      "maxConcurrentSessions": 3
+    },
+    "tokens": {
+      "accessTokenTtlMinutes": 15,
+      "refreshTokenTtlDays": 30,
+      "rotateRefreshTokens": true
+    },
+    "ipRestrictionEnabled": false,
+    "ssoAllowed": false,
+    "ssoEnforced": false,
+    "basis": "PDF_AND_ASSUMPTION",
+    "updatedAt": "2026-09-19T14:10:00Z",
+    "ssoConfigurationId": null
+  },
+  {
+    "id": "auth_policy_015",
+    "scope": "TENANT",
+    "tenantId": "tenant_007",
+    "tenantSettingId": "tenant_setting_007",
+    "audience": "PORTAL_ACCOUNTS",
+    "passwordPolicy": {
+      "minLength": 10,
+      "requireUppercase": true,
+      "requireLowercase": true,
+      "requireNumber": true,
+      "requireSymbol": false,
+      "historyCount": 0,
+      "maxAgeDays": null,
+      "blockCommonPasswords": true
+    },
+    "lockout": {
+      "maxFailedAttempts": 5,
+      "windowMinutes": 15,
+      "lockoutMinutes": 30
+    },
+    "mfa": {
+      "required": false,
+      "requiredForRoleIds": [],
+      "allowedMethods": ["SMS_OTP", "EMAIL_OTP", "TOTP"],
+      "rememberDeviceDays": 30,
+      "stepUpRequiredFor": ["ESIGNATURE"]
+    },
+    "session": {
+      "idleTimeoutMinutes": 20,
+      "absoluteTimeoutHours": 8,
+      "maxConcurrentSessions": 2
+    },
+    "tokens": {
+      "accessTokenTtlMinutes": 15,
+      "refreshTokenTtlDays": 7,
+      "rotateRefreshTokens": true
+    },
+    "ipRestrictionEnabled": false,
+    "ssoAllowed": false,
+    "ssoEnforced": false,
+    "basis": "PDF_AND_ASSUMPTION",
+    "updatedAt": "2026-09-19T14:10:00Z",
+    "ssoConfigurationId": null
+  }
+]

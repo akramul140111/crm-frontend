@@ -1,0 +1,123 @@
+[
+  {
+    "id": "lender_ae_001",
+    "lenderId": "lender_001",
+    "tenantId": "tenant_001",
+    "fullName": "Jamie Lowell",
+    "title": "Account Executive",
+    "email": "jamie.lowell@evergreenwholesalelending.example.com",
+    "phone": "+1-720-555-0100",
+    "territory": "CO, TX, GA, AZ",
+    "isPrimary": true
+  },
+  {
+    "id": "lender_ae_002",
+    "lenderId": "lender_002",
+    "tenantId": "tenant_001",
+    "fullName": "Priyanka Sethi",
+    "title": "Account Executive",
+    "email": "priyanka.sethi@meridianhomefunding.example.com",
+    "phone": "+1-720-555-0101",
+    "territory": "CO, TX",
+    "isPrimary": true
+  },
+  {
+    "id": "lender_ae_003",
+    "lenderId": "lender_003",
+    "tenantId": "tenant_001",
+    "fullName": "Tom Becker",
+    "title": "Account Executive",
+    "email": "tom.becker@atlascapitalmortgage.example.com",
+    "phone": "+1-720-555-0102",
+    "territory": "CO, TX, GA, AZ, IL",
+    "isPrimary": true
+  },
+  {
+    "id": "lender_ae_004",
+    "lenderId": "lender_004",
+    "tenantId": "tenant_001",
+    "fullName": "Ana Ruiz",
+    "title": "Account Executive",
+    "email": "ana.ruiz@baysidefhapartners.example.com",
+    "phone": "+1-720-555-0103",
+    "territory": "GA, FL, CO, TX",
+    "isPrimary": true
+  },
+  {
+    "id": "lender_ae_005",
+    "lenderId": "lender_005",
+    "tenantId": "tenant_001",
+    "fullName": "Chris Doyle",
+    "title": "Account Executive",
+    "email": "chris.doyle@northgatecommercialcapital.example.com",
+    "phone": "+1-720-555-0104",
+    "territory": "CO, TX, AZ",
+    "isPrimary": true
+  },
+  {
+    "id": "lender_ae_006",
+    "lenderId": "lender_006",
+    "tenantId": "tenant_001",
+    "fullName": "Mei Tanaka",
+    "title": "Account Executive",
+    "email": "mei.tanaka@cobaltnonqmlending.example.com",
+    "phone": "+1-720-555-0105",
+    "territory": "CO, TX, GA, AZ",
+    "isPrimary": true
+  },
+  {
+    "id": "lender_ae_007",
+    "lenderId": "lender_007",
+    "tenantId": "tenant_004",
+    "fullName": "Rob Ellison",
+    "title": "Account Executive",
+    "email": "rob.ellison@lakefrontwholesale.example.com",
+    "phone": "+1-720-555-0106",
+    "territory": "IL, WI",
+    "isPrimary": true
+  },
+  {
+    "id": "lender_ae_008",
+    "lenderId": "lender_008",
+    "tenantId": "tenant_004",
+    "fullName": "Kara Voss",
+    "title": "Account Executive",
+    "email": "kara.voss@prairiemortgageinvestors.example.com",
+    "phone": "+1-720-555-0107",
+    "territory": "IL",
+    "isPrimary": true
+  },
+  {
+    "id": "lender_ae_009",
+    "lenderId": "lender_009",
+    "tenantId": "tenant_004",
+    "fullName": "Luis Aranda",
+    "title": "Account Executive",
+    "email": "luis.aranda@evergreenwholesalelending.example.com",
+    "phone": "+1-720-555-0108",
+    "territory": "IL, IN",
+    "isPrimary": true
+  },
+  {
+    "id": "lender_ae_010",
+    "lenderId": "lender_010",
+    "tenantId": "tenant_006",
+    "fullName": "Dee Morgan",
+    "title": "Account Executive",
+    "email": "dee.morgan@sunsetcorrespondentlending.example.com",
+    "phone": "+1-720-555-0109",
+    "territory": "AZ",
+    "isPrimary": true
+  },
+  {
+    "id": "lender_ae_011",
+    "lenderId": "lender_011",
+    "tenantId": "tenant_006",
+    "fullName": "Sam Ochoa",
+    "title": "Account Executive",
+    "email": "sam.ochoa@harborlinewholesale.example.com",
+    "phone": "+1-720-555-0110",
+    "territory": "AZ, NV",
+    "isPrimary": true
+  }
+]

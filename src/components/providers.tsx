@@ -2,14 +2,15 @@
 
 import { useEffect, type ReactNode } from 'react'
 import { useBranding } from '@/lib/hooks'
+import { StoreProvider } from '@/redux/store-provider'
 import { accessibleBrand, brandContrast } from '@/lib/theme'
 
 export function Providers({ children }: { children: ReactNode }) {
   return (
-    <>
+    <StoreProvider>
       <BrandTheme />
       {children}
-    </>
+    </StoreProvider>
   )
 }
 

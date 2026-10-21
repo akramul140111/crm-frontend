@@ -1,0 +1,38 @@
+[
+  {
+    "id": "billing_anomaly_001",
+    "tenantId": "tenant_001",
+    "invoiceId": "invoice_003",
+    "paymentId": "payment_004",
+    "anomalyType": "DUPLICATE_CHARGE",
+    "status": "RESOLVED",
+    "details": "Second capture within 2 minutes; refunded",
+    "detectedAt": "2026-09-01T06:07:00Z",
+    "resolvedByUserId": "user_003",
+    "resolvedAt": "2026-09-03T06:27:00Z"
+  },
+  {
+    "id": "billing_anomaly_002",
+    "tenantId": "tenant_007",
+    "invoiceId": "invoice_025",
+    "paymentId": "payment_027",
+    "anomalyType": "PAYMENT_FAILED_REPEATED",
+    "status": "OPEN",
+    "details": "Two failed attempts; account auto-locked and suspended",
+    "detectedAt": "2026-10-04T06:10:00Z",
+    "resolvedByUserId": null,
+    "resolvedAt": null
+  },
+  {
+    "id": "billing_anomaly_003",
+    "tenantId": "tenant_007",
+    "invoiceId": "invoice_023",
+    "paymentId": "payment_024",
+    "anomalyType": "PAYMENT_MISMATCH",
+    "status": "RESOLVED",
+    "details": "Manual phone payment first recorded against the July invoice; re-linked to August",
+    "detectedAt": "2026-08-06T18:00:00Z",
+    "resolvedByUserId": "user_003",
+    "resolvedAt": "2026-08-08T18:20:00Z"
+  }
+]

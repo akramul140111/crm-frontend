@@ -1,0 +1,960 @@
+[
+  {
+    "id": "report_result_001",
+    "reportDefinitionId": "report_partner_pipeline",
+    "tenantId": "tenant_001",
+    "parameters": {
+      "asOf": "2026-10-20"
+    },
+    "rows": [
+      {
+        "partnerId": "partner_001",
+        "leadsSubmitted": 1,
+        "leadsByStage": {
+          "Clear to Close": 1
+        }
+      },
+      {
+        "partnerId": "partner_002",
+        "leadsSubmitted": 1,
+        "leadsByStage": {
+          "Post-Close Nurture": 1
+        }
+      },
+      {
+        "partnerId": "partner_003",
+        "leadsSubmitted": 1,
+        "leadsByStage": {
+          "Pre-Qualification": 1
+        }
+      },
+      {
+        "partnerId": "partner_004",
+        "leadsSubmitted": 0,
+        "leadsByStage": {}
+      }
+    ],
+    "rowCount": 4,
+    "generatedByUserId": "user_010",
+    "generatedAt": "2026-10-20T16:00:00Z"
+  },
+  {
+    "id": "report_result_002",
+    "reportDefinitionId": "report_partner_conversion",
+    "tenantId": "tenant_001",
+    "parameters": {
+      "period": "2026-YTD"
+    },
+    "rows": [
+      {
+        "partnerId": "partner_001",
+        "submitted": 1,
+        "closed": 0,
+        "conversionRatePercent": 0
+      },
+      {
+        "partnerId": "partner_002",
+        "submitted": 1,
+        "closed": 1,
+        "conversionRatePercent": 100
+      },
+      {
+        "partnerId": "partner_003",
+        "submitted": 1,
+        "closed": 0,
+        "conversionRatePercent": 0
+      },
+      {
+        "partnerId": "partner_004",
+        "submitted": 0,
+        "closed": 0,
+        "conversionRatePercent": 0
+      }
+    ],
+    "rowCount": 4,
+    "generatedByUserId": "user_010",
+    "generatedAt": "2026-10-20T16:00:00Z"
+  },
+  {
+    "id": "report_result_003",
+    "reportDefinitionId": "report_partner_pipeline",
+    "tenantId": "tenant_002",
+    "parameters": {
+      "asOf": "2026-10-20"
+    },
+    "rows": [
+      {
+        "partnerId": "partner_005",
+        "leadsSubmitted": 2,
+        "leadsByStage": {
+          "Past Client Nurture": 1,
+          "Active Buyer": 1
+        }
+      },
+      {
+        "partnerId": "partner_006",
+        "leadsSubmitted": 2,
+        "leadsByStage": {
+          "Active Buyer": 1,
+          "Past Client Nurture": 1
+        }
+      }
+    ],
+    "rowCount": 2,
+    "generatedByUserId": "user_020",
+    "generatedAt": "2026-10-20T16:00:00Z"
+  },
+  {
+    "id": "report_result_004",
+    "reportDefinitionId": "report_partner_conversion",
+    "tenantId": "tenant_002",
+    "parameters": {
+      "period": "2026-YTD"
+    },
+    "rows": [
+      {
+        "partnerId": "partner_005",
+        "submitted": 2,
+        "closed": 1,
+        "conversionRatePercent": 50
+      },
+      {
+        "partnerId": "partner_006",
+        "submitted": 2,
+        "closed": 1,
+        "conversionRatePercent": 50
+      }
+    ],
+    "rowCount": 2,
+    "generatedByUserId": "user_020",
+    "generatedAt": "2026-10-20T16:00:00Z"
+  },
+  {
+    "id": "report_result_005",
+    "reportDefinitionId": "report_partner_pipeline",
+    "tenantId": "tenant_003",
+    "parameters": {
+      "asOf": "2026-10-20"
+    },
+    "rows": [
+      {
+        "partnerId": "partner_007",
+        "leadsSubmitted": 2,
+        "leadsByStage": {
+          "Underwriting": 1,
+          "Post-Close Nurture": 1
+        }
+      }
+    ],
+    "rowCount": 1,
+    "generatedByUserId": "user_030",
+    "generatedAt": "2026-10-20T16:00:00Z"
+  },
+  {
+    "id": "report_result_006",
+    "reportDefinitionId": "report_partner_conversion",
+    "tenantId": "tenant_003",
+    "parameters": {
+      "period": "2026-YTD"
+    },
+    "rows": [
+      {
+        "partnerId": "partner_007",
+        "submitted": 2,
+        "closed": 1,
+        "conversionRatePercent": 50
+      }
+    ],
+    "rowCount": 1,
+    "generatedByUserId": "user_030",
+    "generatedAt": "2026-10-20T16:00:00Z"
+  },
+  {
+    "id": "report_result_007",
+    "reportDefinitionId": "report_referral_fee",
+    "tenantId": null,
+    "parameters": {
+      "scope": "ALL_TENANTS"
+    },
+    "rows": [
+      {
+        "feeId": "referral_fee_001",
+        "tenantId": "tenant_001",
+        "partnerId": "partner_002",
+        "amount": 770,
+        "status": "PAID",
+        "paidAt": "2026-08-28T15:00:00Z"
+      },
+      {
+        "feeId": "referral_fee_002",
+        "tenantId": "tenant_003",
+        "partnerId": "partner_007",
+        "amount": 300,
+        "status": "PAID",
+        "paidAt": "2026-07-15T15:00:00Z"
+      },
+      {
+        "feeId": "referral_fee_003",
+        "tenantId": "tenant_002",
+        "partnerId": "partner_005",
+        "amount": 500,
+        "status": "PENDING",
+        "paidAt": null
+      },
+      {
+        "feeId": "referral_fee_004",
+        "tenantId": "tenant_002",
+        "partnerId": "partner_006",
+        "amount": 3200,
+        "status": "PAID",
+        "paidAt": "2026-06-05T15:00:00Z"
+      }
+    ],
+    "rowCount": 4,
+    "generatedByUserId": "user_001",
+    "generatedAt": "2026-10-20T16:00:00Z"
+  },
+  {
+    "id": "report_result_008",
+    "reportDefinitionId": "report_outbound_referral",
+    "tenantId": null,
+    "parameters": {
+      "scope": "ALL_TENANTS"
+    },
+    "rows": [
+      {
+        "referralId": "outbound_referral_001",
+        "tenantId": "tenant_001",
+        "fromUserId": "user_012",
+        "partnerId": "partner_002",
+        "outcome": "PENDING"
+      },
+      {
+        "referralId": "outbound_referral_002",
+        "tenantId": "tenant_001",
+        "fromUserId": "user_013",
+        "partnerId": "partner_001",
+        "outcome": "DECLINED"
+      },
+      {
+        "referralId": "outbound_referral_003",
+        "tenantId": "tenant_002",
+        "fromUserId": "user_022",
+        "partnerId": "partner_005",
+        "outcome": "ACCEPTED"
+      },
+      {
+        "referralId": "outbound_referral_004",
+        "tenantId": "tenant_002",
+        "fromUserId": "user_021",
+        "partnerId": "partner_006",
+        "outcome": "ACCEPTED"
+      },
+      {
+        "referralId": "outbound_referral_005",
+        "tenantId": "tenant_003",
+        "fromUserId": "user_031",
+        "partnerId": "partner_007",
+        "outcome": "ACCEPTED"
+      },
+      {
+        "referralId": "outbound_referral_006",
+        "tenantId": "tenant_004",
+        "fromUserId": "user_042",
+        "partnerId": "partner_008",
+        "outcome": "DECLINED"
+      }
+    ],
+    "rowCount": 6,
+    "generatedByUserId": "user_001",
+    "generatedAt": "2026-10-20T16:00:00Z"
+  },
+  {
+    "id": "report_result_009",
+    "reportDefinitionId": "report_partner_activity",
+    "tenantId": "tenant_001",
+    "parameters": {
+      "year": 2026
+    },
+    "rows": [
+      {
+        "partnerId": "partner_001",
+        "lastLoginAt": "2026-10-19T17:30:00Z",
+        "lastLeadSubmittedAt": "2026-08-04T13:00:00Z",
+        "totalLeadsYtd": 1,
+        "activityEvents": 3
+      },
+      {
+        "partnerId": "partner_002",
+        "lastLoginAt": "2026-10-17T17:30:00Z",
+        "lastLeadSubmittedAt": "2026-06-12T13:00:00Z",
+        "totalLeadsYtd": 1,
+        "activityEvents": 5
+      },
+      {
+        "partnerId": "partner_003",
+        "lastLoginAt": "2026-10-15T17:30:00Z",
+        "lastLeadSubmittedAt": "2026-07-15T13:00:00Z",
+        "totalLeadsYtd": 1,
+        "activityEvents": 3
+      },
+      {
+        "partnerId": "partner_004",
+        "lastLoginAt": null,
+        "lastLeadSubmittedAt": null,
+        "totalLeadsYtd": 0,
+        "activityEvents": 2
+      }
+    ],
+    "rowCount": 4,
+    "generatedByUserId": "user_010",
+    "generatedAt": "2026-10-20T16:00:00Z"
+  },
+  {
+    "id": "report_result_010",
+    "reportDefinitionId": "report_task_daily",
+    "tenantId": "tenant_001",
+    "parameters": {
+      "date": "2026-10-20"
+    },
+    "rows": [
+      {
+        "userId": "user_010",
+        "dueToday": 0,
+        "completedToday": 0,
+        "overdue": 0
+      },
+      {
+        "userId": "user_011",
+        "dueToday": 0,
+        "completedToday": 0,
+        "overdue": 0
+      },
+      {
+        "userId": "user_012",
+        "dueToday": 1,
+        "completedToday": 0,
+        "overdue": 0
+      },
+      {
+        "userId": "user_013",
+        "dueToday": 0,
+        "completedToday": 0,
+        "overdue": 0
+      },
+      {
+        "userId": "user_014",
+        "dueToday": 0,
+        "completedToday": 0,
+        "overdue": 1
+      },
+      {
+        "userId": "user_015",
+        "dueToday": 0,
+        "completedToday": 0,
+        "overdue": 0
+      },
+      {
+        "userId": "user_016",
+        "dueToday": 0,
+        "completedToday": 0,
+        "overdue": 0
+      }
+    ],
+    "rowCount": 7,
+    "generatedByUserId": "user_010",
+    "generatedAt": "2026-10-20T16:00:00Z"
+  },
+  {
+    "id": "report_result_011",
+    "reportDefinitionId": "report_task_monthly_completion",
+    "tenantId": "tenant_001",
+    "parameters": {
+      "month": "2026-10"
+    },
+    "rows": [
+      {
+        "relatedModule": "MORTGAGE",
+        "total": 13,
+        "completed": 7
+      },
+      {
+        "relatedModule": "LEADS",
+        "total": 3,
+        "completed": 1
+      },
+      {
+        "relatedModule": "HR",
+        "total": 2,
+        "completed": 0
+      },
+      {
+        "relatedModule": "ADMIN",
+        "total": 1,
+        "completed": 0
+      },
+      {
+        "relatedModule": "COMPLIANCE",
+        "total": 0,
+        "completed": 0
+      }
+    ],
+    "rowCount": 5,
+    "generatedByUserId": "user_010",
+    "generatedAt": "2026-10-20T16:00:00Z"
+  },
+  {
+    "id": "report_result_012",
+    "reportDefinitionId": "report_attendance_summary",
+    "tenantId": "tenant_001",
+    "parameters": {
+      "from": "2026-10-12",
+      "to": "2026-10-16"
+    },
+    "rows": [
+      {
+        "userId": "user_010",
+        "daysPresent": 5,
+        "lateDays": 0,
+        "hoursWorked": 41.85
+      },
+      {
+        "userId": "user_011",
+        "daysPresent": 5,
+        "lateDays": 0,
+        "hoursWorked": 41.93
+      },
+      {
+        "userId": "user_012",
+        "daysPresent": 5,
+        "lateDays": 0,
+        "hoursWorked": 42.65
+      },
+      {
+        "userId": "user_013",
+        "daysPresent": 5,
+        "lateDays": 0,
+        "hoursWorked": 41.78
+      },
+      {
+        "userId": "user_014",
+        "daysPresent": 5,
+        "lateDays": 1,
+        "hoursWorked": 33.6
+      },
+      {
+        "userId": "user_015",
+        "daysPresent": 5,
+        "lateDays": 0,
+        "hoursWorked": 41.6
+      }
+    ],
+    "rowCount": 6,
+    "generatedByUserId": "user_010",
+    "generatedAt": "2026-10-20T16:00:00Z"
+  },
+  {
+    "id": "report_result_013",
+    "reportDefinitionId": "report_attendance_summary",
+    "tenantId": "tenant_003",
+    "parameters": {
+      "from": "2026-10-12",
+      "to": "2026-10-16"
+    },
+    "rows": [
+      {
+        "userId": "user_030",
+        "daysPresent": 4,
+        "lateDays": 1,
+        "hoursWorked": 33.37
+      },
+      {
+        "userId": "user_031",
+        "daysPresent": 4,
+        "lateDays": 1,
+        "hoursWorked": 33.6
+      },
+      {
+        "userId": "user_032",
+        "daysPresent": 4,
+        "lateDays": 0,
+        "hoursWorked": 34.03
+      },
+      {
+        "userId": "user_033",
+        "daysPresent": 4,
+        "lateDays": 1,
+        "hoursWorked": 33.38
+      },
+      {
+        "userId": "user_034",
+        "daysPresent": 4,
+        "lateDays": 1,
+        "hoursWorked": 33.85
+      },
+      {
+        "userId": "user_035",
+        "daysPresent": 4,
+        "lateDays": 0,
+        "hoursWorked": 34.42
+      }
+    ],
+    "rowCount": 6,
+    "generatedByUserId": "user_030",
+    "generatedAt": "2026-10-20T16:00:00Z"
+  },
+  {
+    "id": "report_result_014",
+    "reportDefinitionId": "report_attendance_exception",
+    "tenantId": null,
+    "parameters": {
+      "from": "2026-10-12",
+      "to": "2026-10-20"
+    },
+    "rows": [
+      {
+        "attendanceRecordId": "attendance_030",
+        "tenantId": "tenant_001",
+        "userId": "user_014",
+        "date": "2026-10-13",
+        "status": "LATE"
+      },
+      {
+        "attendanceRecordId": "attendance_031",
+        "tenantId": "tenant_001",
+        "userId": "user_014",
+        "date": "2026-10-14",
+        "status": "MANUAL_CORRECTION_PENDING"
+      },
+      {
+        "attendanceRecordId": "attendance_035",
+        "tenantId": "tenant_001",
+        "userId": "user_014",
+        "date": "2026-10-20",
+        "status": "LATE"
+      },
+      {
+        "attendanceRecordId": "attendance_052",
+        "tenantId": "tenant_002",
+        "userId": "user_021",
+        "date": "2026-10-14",
+        "status": "LATE"
+      },
+      {
+        "attendanceRecordId": "attendance_058",
+        "tenantId": "tenant_002",
+        "userId": "user_022",
+        "date": "2026-10-13",
+        "status": "LATE"
+      },
+      {
+        "attendanceRecordId": "attendance_072",
+        "tenantId": "tenant_003",
+        "userId": "user_030",
+        "date": "2026-10-13",
+        "status": "LATE"
+      },
+      {
+        "attendanceRecordId": "attendance_081",
+        "tenantId": "tenant_003",
+        "userId": "user_031",
+        "date": "2026-10-15",
+        "status": "LATE"
+      },
+      {
+        "attendanceRecordId": "attendance_094",
+        "tenantId": "tenant_003",
+        "userId": "user_033",
+        "date": "2026-10-14",
+        "status": "LATE"
+      },
+      {
+        "attendanceRecordId": "attendance_103",
+        "tenantId": "tenant_003",
+        "userId": "user_034",
+        "date": "2026-10-16",
+        "status": "LATE"
+      },
+      {
+        "attendanceRecordId": "attendance_105",
+        "tenantId": "tenant_003",
+        "userId": "user_034",
+        "date": "2026-10-20",
+        "status": "LATE"
+      },
+      {
+        "attendanceRecordId": "attendance_116",
+        "tenantId": "tenant_004",
+        "userId": "user_040",
+        "date": "2026-10-15",
+        "status": "LATE"
+      },
+      {
+        "attendanceRecordId": "attendance_117",
+        "tenantId": "tenant_004",
+        "userId": "user_040",
+        "date": "2026-10-16",
+        "status": "LATE"
+      },
+      {
+        "attendanceRecordId": "attendance_122",
+        "tenantId": "tenant_004",
+        "userId": "user_041",
+        "date": "2026-10-14",
+        "status": "ABSENT"
+      },
+      {
+        "attendanceRecordId": "attendance_127",
+        "tenantId": "tenant_004",
+        "userId": "user_042",
+        "date": "2026-10-12",
+        "status": "LATE"
+      },
+      {
+        "attendanceRecordId": "attendance_128",
+        "tenantId": "tenant_004",
+        "userId": "user_042",
+        "date": "2026-10-13",
+        "status": "HALF_DAY"
+      },
+      {
+        "attendanceRecordId": "attendance_131",
+        "tenantId": "tenant_004",
+        "userId": "user_042",
+        "date": "2026-10-16",
+        "status": "LATE"
+      }
+    ],
+    "rowCount": 16,
+    "generatedByUserId": "user_001",
+    "generatedAt": "2026-10-20T16:00:00Z"
+  },
+  {
+    "id": "report_result_015",
+    "reportDefinitionId": "report_campaign_performance",
+    "tenantId": "tenant_002",
+    "parameters": {
+      "period": "2026-Q4"
+    },
+    "rows": [
+      {
+        "campaignId": "campaign_001",
+        "recipients": 1,
+        "sent": 0,
+        "delivered": 0,
+        "opened": 0,
+        "clicked": 0,
+        "replied": 0,
+        "bounced": 0,
+        "unsubscribed": 0,
+        "suppressed": 1,
+        "leadsGenerated": 1
+      },
+      {
+        "campaignId": "campaign_003",
+        "recipients": 17,
+        "sent": 13,
+        "delivered": 11,
+        "opened": 9,
+        "clicked": 2,
+        "replied": 2,
+        "bounced": 2,
+        "unsubscribed": 1,
+        "suppressed": 4,
+        "leadsGenerated": 0
+      },
+      {
+        "campaignId": "campaign_004",
+        "recipients": 8,
+        "sent": 0,
+        "delivered": 0,
+        "opened": 0,
+        "clicked": 0,
+        "replied": 0,
+        "bounced": 0,
+        "unsubscribed": 0,
+        "suppressed": 1,
+        "leadsGenerated": 0
+      },
+      {
+        "campaignId": "campaign_005",
+        "recipients": 0,
+        "sent": 0,
+        "delivered": 0,
+        "opened": 0,
+        "clicked": 0,
+        "replied": 0,
+        "bounced": 0,
+        "unsubscribed": 0,
+        "suppressed": 0,
+        "leadsGenerated": 0
+      },
+      {
+        "campaignId": "campaign_009",
+        "recipients": 0,
+        "sent": 0,
+        "delivered": 0,
+        "opened": 0,
+        "clicked": 0,
+        "replied": 0,
+        "bounced": 0,
+        "unsubscribed": 0,
+        "suppressed": 0,
+        "leadsGenerated": 0
+      }
+    ],
+    "rowCount": 5,
+    "generatedByUserId": "user_020",
+    "generatedAt": "2026-10-20T16:00:00Z"
+  },
+  {
+    "id": "report_result_016",
+    "reportDefinitionId": "report_commission_production",
+    "tenantId": "tenant_002",
+    "parameters": {
+      "year": 2026
+    },
+    "rows": [
+      {
+        "userId": "user_021",
+        "paid": 8960,
+        "projected": 9278.5
+      },
+      {
+        "userId": "user_022",
+        "paid": 6510,
+        "projected": 7490
+      },
+      {
+        "userId": "user_024",
+        "paid": 0,
+        "projected": 0
+      }
+    ],
+    "rowCount": 3,
+    "generatedByUserId": "user_020",
+    "generatedAt": "2026-10-20T16:00:00Z"
+  },
+  {
+    "id": "report_result_017",
+    "reportDefinitionId": "report_lender_submission_success",
+    "tenantId": "tenant_001",
+    "parameters": {
+      "year": 2026
+    },
+    "rows": [
+      {
+        "lenderId": "lender_001",
+        "submissions": 1,
+        "approvals": 1,
+        "approvalRatePercent": 100,
+        "avgTurnaroundDays": 12
+      },
+      {
+        "lenderId": "lender_002",
+        "submissions": 2,
+        "approvals": 0,
+        "approvalRatePercent": 0,
+        "avgTurnaroundDays": 2
+      },
+      {
+        "lenderId": "lender_003",
+        "submissions": 1,
+        "approvals": 1,
+        "approvalRatePercent": 100,
+        "avgTurnaroundDays": 12
+      },
+      {
+        "lenderId": "lender_004",
+        "submissions": 1,
+        "approvals": 1,
+        "approvalRatePercent": 100,
+        "avgTurnaroundDays": 11
+      },
+      {
+        "lenderId": "lender_005",
+        "submissions": 0,
+        "approvals": 0,
+        "approvalRatePercent": null,
+        "avgTurnaroundDays": null
+      },
+      {
+        "lenderId": "lender_006",
+        "submissions": 0,
+        "approvals": 0,
+        "approvalRatePercent": null,
+        "avgTurnaroundDays": null
+      }
+    ],
+    "rowCount": 6,
+    "generatedByUserId": "user_010",
+    "generatedAt": "2026-10-20T16:00:00Z"
+  },
+  {
+    "id": "report_result_018",
+    "reportDefinitionId": "report_revenue_projection",
+    "tenantId": "tenant_001",
+    "parameters": {
+      "window": "YTD"
+    },
+    "rows": [
+      {
+        "projectionId": "revenue_projection_001",
+        "scopeType": "COMPANY",
+        "closedRevenue": 3080,
+        "projectedRevenue": 9485.5,
+        "goalAchievementPercent": 6.84
+      },
+      {
+        "projectionId": "revenue_projection_002",
+        "scopeType": "COMPANY",
+        "closedRevenue": 0,
+        "projectedRevenue": 9485.5,
+        "goalAchievementPercent": 0
+      },
+      {
+        "projectionId": "revenue_projection_007",
+        "scopeType": "TEAM",
+        "closedRevenue": 3080,
+        "projectedRevenue": 9485.5,
+        "goalAchievementPercent": 7.7
+      },
+      {
+        "projectionId": "revenue_projection_009",
+        "scopeType": "INDIVIDUAL",
+        "closedRevenue": 3080,
+        "projectedRevenue": 6440,
+        "goalAchievementPercent": 12.32
+      },
+      {
+        "projectionId": "revenue_projection_010",
+        "scopeType": "INDIVIDUAL",
+        "closedRevenue": 0,
+        "projectedRevenue": 3045.5,
+        "goalAchievementPercent": 0
+      }
+    ],
+    "rowCount": 5,
+    "generatedByUserId": "user_010",
+    "generatedAt": "2026-10-20T16:00:00Z"
+  },
+  {
+    "id": "report_result_019",
+    "reportDefinitionId": "report_team_performance",
+    "tenantId": "tenant_001",
+    "parameters": {
+      "period": "2026-10"
+    },
+    "rows": [
+      {
+        "userId": "user_012",
+        "avgFirstResponseMinutes": 245,
+        "outboundActivities": 31,
+        "conversionRatePercent": 50
+      },
+      {
+        "userId": "user_013",
+        "avgFirstResponseMinutes": 246,
+        "outboundActivities": 24,
+        "conversionRatePercent": 42.86
+      }
+    ],
+    "rowCount": 2,
+    "generatedByUserId": "user_010",
+    "generatedAt": "2026-10-20T16:00:00Z"
+  },
+  {
+    "id": "report_result_020",
+    "reportDefinitionId": "report_platform_financial",
+    "tenantId": null,
+    "parameters": {
+      "year": 2026
+    },
+    "rows": [
+      {
+        "entryType": "PAYMENT_RECEIVED",
+        "total": 8651.82
+      },
+      {
+        "entryType": "REFUND_ISSUED",
+        "total": -883.1
+      },
+      {
+        "entryType": "PLATFORM_FEE_DEDUCTED",
+        "total": 939.63
+      },
+      {
+        "entryType": "PROCESSING_FEE_CHARGED",
+        "total": 2440
+      },
+      {
+        "entryType": "REFERRAL_FEE_PAID",
+        "total": -4270
+      }
+    ],
+    "rowCount": 5,
+    "generatedByUserId": "user_001",
+    "generatedAt": "2026-10-20T16:00:00Z"
+  },
+  {
+    "id": "report_result_021",
+    "reportDefinitionId": "report_realtor_volume",
+    "tenantId": "tenant_002",
+    "parameters": {
+      "year": 2026
+    },
+    "rows": [
+      {
+        "month": "2026-04",
+        "closedVolume": 0,
+        "projectedVolume": 0,
+        "totalCommission": 0
+      },
+      {
+        "month": "2026-05",
+        "closedVolume": 512000,
+        "projectedVolume": 0,
+        "totalCommission": 12800
+      },
+      {
+        "month": "2026-06",
+        "closedVolume": 0,
+        "projectedVolume": 0,
+        "totalCommission": 0
+      },
+      {
+        "month": "2026-07",
+        "closedVolume": 0,
+        "projectedVolume": 0,
+        "totalCommission": 0
+      },
+      {
+        "month": "2026-08",
+        "closedVolume": 372000,
+        "projectedVolume": 0,
+        "totalCommission": 9300
+      },
+      {
+        "month": "2026-09",
+        "closedVolume": 0,
+        "projectedVolume": 0,
+        "totalCommission": 0
+      },
+      {
+        "month": "2026-10",
+        "closedVolume": 0,
+        "projectedVolume": 0,
+        "totalCommission": 0
+      },
+      {
+        "month": "2026-11",
+        "closedVolume": 0,
+        "projectedVolume": 910000,
+        "totalCommission": 23955
+      }
+    ],
+    "rowCount": 8,
+    "generatedByUserId": "user_020",
+    "generatedAt": "2026-10-20T16:00:00Z"
+  }
+]

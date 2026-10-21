@@ -1,0 +1,30 @@
+[
+  {
+    "id": "holiday_001",
+    "tenantId": "tenant_003",
+    "date": "2026-10-12",
+    "name": "Indigenous Peoples' Day (observed)",
+    "markedByUserId": "user_030"
+  },
+  {
+    "id": "holiday_002",
+    "tenantId": "tenant_001",
+    "date": "2026-11-26",
+    "name": "Thanksgiving",
+    "markedByUserId": "user_010"
+  },
+  {
+    "id": "holiday_003",
+    "tenantId": "tenant_002",
+    "date": "2026-11-26",
+    "name": "Thanksgiving",
+    "markedByUserId": "user_020"
+  },
+  {
+    "id": "holiday_004",
+    "tenantId": "tenant_004",
+    "date": "2026-11-26",
+    "name": "Thanksgiving",
+    "markedByUserId": "user_040"
+  }
+]

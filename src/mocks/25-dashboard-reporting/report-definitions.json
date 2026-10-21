@@ -1,0 +1,155 @@
+[
+  {
+    "id": "report_attendance_exception",
+    "key": "ATTENDANCE_EXCEPTION",
+    "name": "Attendance exception report",
+    "category": "HR",
+    "pdfReference": "8.2.4",
+    "schedule": "ON_DEMAND",
+    "allowedRoleIds": ["role_team_admin", "role_branch_manager"]
+  },
+  {
+    "id": "report_attendance_summary",
+    "key": "ATTENDANCE_SUMMARY",
+    "name": "Attendance summary report",
+    "category": "HR",
+    "pdfReference": "8.2.4",
+    "schedule": "ON_DEMAND",
+    "allowedRoleIds": ["role_team_admin", "role_branch_manager"]
+  },
+  {
+    "id": "report_campaign_performance",
+    "key": "CAMPAIGN_PERFORMANCE",
+    "name": "Campaign performance",
+    "category": "MARKETING",
+    "pdfReference": "7.3; 9.2",
+    "schedule": "ON_DEMAND",
+    "allowedRoleIds": ["role_team_admin", "role_branch_manager", "role_loan_officer", "role_realtor"]
+  },
+  {
+    "id": "report_commission_production",
+    "key": "COMMISSION_PRODUCTION",
+    "name": "Commission & production analytics",
+    "category": "FINANCE",
+    "pdfReference": "7.3",
+    "schedule": "ON_DEMAND",
+    "allowedRoleIds": ["role_team_admin", "role_branch_manager", "role_loan_officer", "role_realtor"]
+  },
+  {
+    "id": "report_lender_submission_success",
+    "key": "LENDER_SUBMISSION_SUCCESS",
+    "name": "Lender submission / success report",
+    "category": "LENDERS",
+    "pdfReference": "5.2",
+    "schedule": "ON_DEMAND",
+    "allowedRoleIds": ["role_team_admin", "role_branch_manager", "role_loan_officer", "role_realtor"]
+  },
+  {
+    "id": "report_outbound_referral",
+    "key": "OUTBOUND_REFERRAL",
+    "name": "Outbound Referral Report",
+    "category": "PARTNERS",
+    "pdfReference": "1.4 Reporting",
+    "schedule": "ON_DEMAND",
+    "allowedRoleIds": ["role_team_admin", "role_branch_manager", "role_loan_officer", "role_realtor"]
+  },
+  {
+    "id": "report_partner_activity",
+    "key": "PARTNER_ACTIVITY",
+    "name": "Partner Activity Report",
+    "category": "PARTNERS",
+    "pdfReference": "1.4 Reporting",
+    "schedule": "ON_DEMAND",
+    "allowedRoleIds": ["role_team_admin", "role_branch_manager", "role_loan_officer", "role_realtor"]
+  },
+  {
+    "id": "report_partner_conversion",
+    "key": "PARTNER_CONVERSION",
+    "name": "Conversion Report (submission-to-close per partner)",
+    "category": "PARTNERS",
+    "pdfReference": "1.4 Reporting",
+    "schedule": "ON_DEMAND",
+    "allowedRoleIds": ["role_team_admin", "role_branch_manager", "role_loan_officer", "role_realtor"]
+  },
+  {
+    "id": "report_partner_pipeline",
+    "key": "PARTNER_PIPELINE",
+    "name": "Partner Pipeline Report",
+    "category": "PARTNERS",
+    "pdfReference": "1.4 Reporting",
+    "schedule": "ON_DEMAND",
+    "allowedRoleIds": ["role_team_admin", "role_branch_manager", "role_loan_officer", "role_realtor"]
+  },
+  {
+    "id": "report_platform_financial",
+    "key": "PLATFORM_FINANCIAL",
+    "name": "Platform financial report & revenue insights",
+    "category": "FINANCE",
+    "pdfReference": "1.2 Tier A",
+    "schedule": "ON_DEMAND",
+    "allowedRoleIds": ["role_super_admin", "role_platform_accounting"]
+  },
+  {
+    "id": "report_realtor_volume",
+    "key": "REALTOR_VOLUME",
+    "name": "Realtor volume & total commission (monthly / yearly)",
+    "category": "REALTOR",
+    "pdfReference": "8.1 Reports & Analytics",
+    "schedule": "ON_DEMAND",
+    "allowedRoleIds": ["role_team_admin", "role_branch_manager", "role_loan_officer", "role_realtor"]
+  },
+  {
+    "id": "report_referral_fee",
+    "key": "REFERRAL_FEE",
+    "name": "Referral Fee Report",
+    "category": "PARTNERS",
+    "pdfReference": "1.4 Reporting",
+    "schedule": "ON_DEMAND",
+    "allowedRoleIds": ["role_team_admin", "role_branch_manager", "role_loan_officer", "role_realtor"]
+  },
+  {
+    "id": "report_revenue_projection",
+    "key": "REVENUE_PROJECTION",
+    "name": "Revenue & projection (MTD / YTD)",
+    "category": "FINANCE",
+    "pdfReference": "7.4",
+    "schedule": "ON_DEMAND",
+    "allowedRoleIds": ["role_team_admin", "role_branch_manager", "role_loan_officer", "role_realtor"]
+  },
+  {
+    "id": "report_task_daily",
+    "key": "TASK_DAILY",
+    "name": "Daily task report",
+    "category": "TASKS",
+    "pdfReference": "8.2.4",
+    "schedule": "DAILY",
+    "allowedRoleIds": ["role_team_admin", "role_branch_manager", "role_loan_officer", "role_realtor"]
+  },
+  {
+    "id": "report_task_monthly_completion",
+    "key": "TASK_MONTHLY_COMPLETION",
+    "name": "Monthly task completion report",
+    "category": "TASKS",
+    "pdfReference": "8.2.4",
+    "schedule": "MONTHLY",
+    "allowedRoleIds": ["role_team_admin", "role_branch_manager", "role_loan_officer", "role_realtor"]
+  },
+  {
+    "id": "report_task_weekly",
+    "key": "TASK_WEEKLY",
+    "name": "Weekly task report",
+    "category": "TASKS",
+    "pdfReference": "8.2.4",
+    "schedule": "WEEKLY",
+    "allowedRoleIds": ["role_team_admin", "role_branch_manager", "role_loan_officer", "role_realtor"]
+  },
+  {
+    "id": "report_team_performance",
+    "key": "TEAM_PERFORMANCE",
+    "name": "Team performance (response time, activity, conversion)",
+    "category": "TEAM",
+    "pdfReference": "7.3",
+    "schedule": "ON_DEMAND",
+    "allowedRoleIds": ["role_team_admin", "role_branch_manager", "role_loan_officer", "role_realtor"]
+  }
+]
