@@ -1,0 +1,6102 @@
+[
+  {
+    "id": "role_perm_0001",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_platform_settings_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0002",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_platform_settings_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0003",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_webhook_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0004",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_webhook_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0005",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_webhook_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0006",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_webhook_delete",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0007",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_reseller_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0008",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_reseller_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0009",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_reseller_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0010",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_reseller_suspend",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0011",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_branding_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0012",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_branding_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0013",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_tenant_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0014",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_tenant_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0015",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_tenant_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0016",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_tenant_suspend",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0017",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_module_activation_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0018",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_module_activation_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0019",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_subscription_plan_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0020",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_subscription_plan_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0021",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_subscription_plan_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0022",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_billing_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0023",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_billing_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0024",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_invoice_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0025",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_invoice_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0026",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_invoice_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0027",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_payment_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0028",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_payment_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0029",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_payment_refund",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0030",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_financial_ledger_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0031",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_usage_wallet_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0032",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_usage_wallet_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0033",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_user_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0034",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_user_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0035",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_user_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0036",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_user_delete",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0037",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_role_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0038",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_role_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0039",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_role_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0040",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_role_delete",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0041",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_team_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0042",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_team_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0043",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_team_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0044",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_team_delete",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0045",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_seat_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0046",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_impersonation_execute",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0047",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_audit_log_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0048",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_audit_log_export",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0049",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_compliance_global_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0050",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_consent_override_approve",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0051",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_consent_record_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0052",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_consent_record_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0053",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_dnc_list_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0054",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_dnc_list_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0055",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_dnc_list_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0056",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_ai_model_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0057",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_ai_model_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0058",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_ai_model_deploy",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0059",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_ai_governance_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0060",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_ai_draft_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0061",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_ai_draft_approve",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0062",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_ai_voice_schedule_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0063",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_ai_voice_schedule_approve",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0064",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_call_routing_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0065",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_call_routing_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0066",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_call_window_rule_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0067",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_call_window_rule_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0068",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_communication_template_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0069",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_communication_template_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0070",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_communication_template_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0071",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_communication_template_delete",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0072",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_communication_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0073",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_communication_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0074",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_call_recording_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0075",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_pipeline_template_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0076",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_pipeline_template_push",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0077",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_pipeline_template_lock",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0078",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_pipeline_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0079",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_pipeline_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0080",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_pipeline_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0081",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_pipeline_delete",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0082",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_workflow_automation_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0083",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_workflow_automation_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0084",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_workflow_automation_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0085",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_workflow_automation_delete",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0086",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_lead_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0087",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_lead_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0088",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_lead_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0089",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_lead_delete",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0090",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_lead_assign",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0091",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_lead_import",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0092",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_lead_export",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0093",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_lead_routing_rule_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0094",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_lead_routing_rule_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0095",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_lead_routing_rule_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0096",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_referral_partner_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0097",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_referral_partner_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0098",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_referral_partner_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0099",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_referral_partner_deactivate",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0100",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_referral_fee_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0101",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_referral_fee_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0102",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_referral_fee_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0103",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_mortgage_loan_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0104",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_mortgage_loan_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0105",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_mortgage_loan_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0106",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_credit_report_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0107",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_loan_document_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0108",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_loan_document_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0109",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_loan_document_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0110",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_loan_condition_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0111",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_loan_condition_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0112",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_loan_condition_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0113",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_underwriting_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0114",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_underwriting_approve",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0115",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_aus_finding_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0116",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_aus_finding_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0117",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_verification_report_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0118",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_verification_report_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0119",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_fraud_compliance_check_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0120",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_fraud_compliance_check_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0121",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_lender_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0122",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_lender_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0123",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_lender_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0124",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_lender_match_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0125",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_lender_match_assign",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0126",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_property_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0127",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_property_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0128",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_property_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0129",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_listing_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0130",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_listing_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0131",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_listing_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0132",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_showing_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0133",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_showing_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0134",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_showing_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0135",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_offer_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0136",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_offer_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0137",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_offer_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0138",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_transaction_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0139",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_transaction_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0140",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_transaction_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0141",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_task_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0142",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_task_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0143",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_task_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0144",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_task_delete",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0145",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_task_assign",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0146",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_attendance_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0147",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_attendance_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0148",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_attendance_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0149",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_attendance_approve",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0150",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_attendance_export",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0151",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_report_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0152",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_report_export",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0153",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_dashboard_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0154",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_dashboard_configure",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0155",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_marketing_campaign_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0156",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_marketing_campaign_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0157",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_marketing_campaign_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0158",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_support_ticket_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0159",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_support_ticket_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0160",
+    "roleId": "role_super_admin",
+    "permissionId": "perm_support_ticket_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Tier A restrictions: None",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0161",
+    "roleId": "role_platform_support",
+    "permissionId": "perm_support_ticket_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0162",
+    "roleId": "role_platform_support",
+    "permissionId": "perm_support_ticket_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0163",
+    "roleId": "role_platform_support",
+    "permissionId": "perm_support_ticket_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0164",
+    "roleId": "role_platform_support",
+    "permissionId": "perm_tenant_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0165",
+    "roleId": "role_platform_support",
+    "permissionId": "perm_invoice_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Payment Request via Email during manual account setup",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0166",
+    "roleId": "role_platform_support",
+    "permissionId": "perm_invoice_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Payment Request via Email during manual account setup",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0167",
+    "roleId": "role_platform_support",
+    "permissionId": "perm_user_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0168",
+    "roleId": "role_platform_support",
+    "permissionId": "perm_ai_model_create",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0169",
+    "roleId": "role_platform_support",
+    "permissionId": "perm_ai_model_read",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0170",
+    "roleId": "role_platform_support",
+    "permissionId": "perm_ai_model_deploy",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0171",
+    "roleId": "role_platform_support",
+    "permissionId": "perm_compliance_global_update",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0172",
+    "roleId": "role_platform_support",
+    "permissionId": "perm_impersonation_execute",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": "PDF grants Login-As to Super Admins only",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0173",
+    "roleId": "role_platform_accounting",
+    "permissionId": "perm_payment_create",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Take payment over phone and record the transaction",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0174",
+    "roleId": "role_platform_accounting",
+    "permissionId": "perm_payment_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Take payment over phone and record the transaction",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0175",
+    "roleId": "role_platform_accounting",
+    "permissionId": "perm_payment_refund",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Take payment over phone and record the transaction",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0176",
+    "roleId": "role_platform_accounting",
+    "permissionId": "perm_invoice_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0177",
+    "roleId": "role_platform_accounting",
+    "permissionId": "perm_invoice_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0178",
+    "roleId": "role_platform_accounting",
+    "permissionId": "perm_financial_ledger_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0179",
+    "roleId": "role_platform_accounting",
+    "permissionId": "perm_usage_wallet_read",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Account balance management for communication credits",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0180",
+    "roleId": "role_platform_accounting",
+    "permissionId": "perm_usage_wallet_update",
+    "effect": "ALLOW",
+    "dataScope": "PLATFORM",
+    "basis": "PDF",
+    "note": "Account balance management for communication credits",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0181",
+    "roleId": "role_platform_accounting",
+    "permissionId": "perm_user_create",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0182",
+    "roleId": "role_platform_accounting",
+    "permissionId": "perm_user_read",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0183",
+    "roleId": "role_platform_accounting",
+    "permissionId": "perm_user_update",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0184",
+    "roleId": "role_platform_accounting",
+    "permissionId": "perm_user_delete",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0185",
+    "roleId": "role_platform_accounting",
+    "permissionId": "perm_lead_create",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0186",
+    "roleId": "role_platform_accounting",
+    "permissionId": "perm_lead_read",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0187",
+    "roleId": "role_platform_accounting",
+    "permissionId": "perm_lead_update",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0188",
+    "roleId": "role_platform_accounting",
+    "permissionId": "perm_lead_delete",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0189",
+    "roleId": "role_platform_accounting",
+    "permissionId": "perm_lead_assign",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0190",
+    "roleId": "role_platform_accounting",
+    "permissionId": "perm_lead_import",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0191",
+    "roleId": "role_platform_accounting",
+    "permissionId": "perm_lead_export",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0192",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_reseller_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN_RESELLER",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0193",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_reseller_update",
+    "effect": "ALLOW",
+    "dataScope": "OWN_RESELLER",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0194",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_branding_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN_RESELLER",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0195",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_branding_update",
+    "effect": "ALLOW",
+    "dataScope": "OWN_RESELLER",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0196",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_tenant_create",
+    "effect": "ALLOW",
+    "dataScope": "RESELLER_TENANTS",
+    "basis": "PDF",
+    "note": "Create and manage sub-tenant accounts",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0197",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_tenant_read",
+    "effect": "ALLOW",
+    "dataScope": "RESELLER_TENANTS",
+    "basis": "PDF",
+    "note": "Create and manage sub-tenant accounts",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0198",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_tenant_update",
+    "effect": "ALLOW",
+    "dataScope": "RESELLER_TENANTS",
+    "basis": "PDF",
+    "note": "Create and manage sub-tenant accounts",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0199",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_module_activation_read",
+    "effect": "ALLOW",
+    "dataScope": "RESELLER_TENANTS",
+    "basis": "PDF",
+    "note": "Set hard limits on user count and feature access",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0200",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_module_activation_update",
+    "effect": "ALLOW",
+    "dataScope": "RESELLER_TENANTS",
+    "basis": "PDF",
+    "note": "Set hard limits on user count and feature access",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0201",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_subscription_plan_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN_RESELLER",
+    "basis": "PDF",
+    "note": "Custom plan packages",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0202",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_subscription_plan_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN_RESELLER",
+    "basis": "PDF",
+    "note": "Custom plan packages",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0203",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_subscription_plan_update",
+    "effect": "ALLOW",
+    "dataScope": "OWN_RESELLER",
+    "basis": "PDF",
+    "note": "Custom plan packages",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0204",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_billing_read",
+    "effect": "ALLOW",
+    "dataScope": "RESELLER_TENANTS",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0205",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_billing_update",
+    "effect": "ALLOW",
+    "dataScope": "RESELLER_TENANTS",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0206",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_invoice_create",
+    "effect": "ALLOW",
+    "dataScope": "RESELLER_TENANTS",
+    "basis": "PDF",
+    "note": "Custom invoicing",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0207",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_invoice_read",
+    "effect": "ALLOW",
+    "dataScope": "RESELLER_TENANTS",
+    "basis": "PDF",
+    "note": "Custom invoicing",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0208",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_invoice_update",
+    "effect": "ALLOW",
+    "dataScope": "RESELLER_TENANTS",
+    "basis": "PDF",
+    "note": "Custom invoicing",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0209",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_payment_create",
+    "effect": "ALLOW",
+    "dataScope": "RESELLER_TENANTS",
+    "basis": "PDF",
+    "note": "Collect payments directly from sub-tenants",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0210",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_payment_read",
+    "effect": "ALLOW",
+    "dataScope": "RESELLER_TENANTS",
+    "basis": "PDF",
+    "note": "Collect payments directly from sub-tenants",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0211",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_financial_ledger_read",
+    "effect": "ALLOW",
+    "dataScope": "RESELLER_TENANTS",
+    "basis": "PDF",
+    "note": "Aggregated billing, revenue, commission tracking",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0212",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_usage_wallet_read",
+    "effect": "ALLOW",
+    "dataScope": "RESELLER_TENANTS",
+    "basis": "PDF",
+    "note": "Usage analytics across owned sub-tenants",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0213",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_audit_log_read",
+    "effect": "ALLOW",
+    "dataScope": "RESELLER_TENANTS",
+    "basis": "PDF",
+    "note": "No system-wide audit logs outside owned sub-tenants",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0214",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_pipeline_template_push",
+    "effect": "ALLOW",
+    "dataScope": "RESELLER_TENANTS",
+    "basis": "PDF",
+    "note": "1.7 permission table",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0215",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_pipeline_template_lock",
+    "effect": "ALLOW",
+    "dataScope": "RESELLER_TENANTS",
+    "basis": "PDF",
+    "note": "1.7 permission table",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0216",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_pipeline_create",
+    "effect": "ALLOW",
+    "dataScope": "RESELLER_TENANTS",
+    "basis": "PDF",
+    "note": "1.7 permission table",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0217",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_pipeline_read",
+    "effect": "ALLOW",
+    "dataScope": "RESELLER_TENANTS",
+    "basis": "PDF",
+    "note": "1.7 permission table",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0218",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_pipeline_update",
+    "effect": "ALLOW",
+    "dataScope": "RESELLER_TENANTS",
+    "basis": "PDF",
+    "note": "1.7 permission table",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0219",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_pipeline_delete",
+    "effect": "ALLOW",
+    "dataScope": "RESELLER_TENANTS",
+    "basis": "PDF",
+    "note": "1.7 permission table",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0220",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_report_read",
+    "effect": "ALLOW",
+    "dataScope": "RESELLER_TENANTS",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0221",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_support_ticket_create",
+    "effect": "ALLOW",
+    "dataScope": "RESELLER_TENANTS",
+    "basis": "PDF",
+    "note": "1.8 Support & Escalation Access",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0222",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_support_ticket_read",
+    "effect": "ALLOW",
+    "dataScope": "RESELLER_TENANTS",
+    "basis": "PDF",
+    "note": "1.8 Support & Escalation Access",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0223",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_support_ticket_update",
+    "effect": "ALLOW",
+    "dataScope": "RESELLER_TENANTS",
+    "basis": "PDF",
+    "note": "1.8 Support & Escalation Access",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0224",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_user_read",
+    "effect": "ALLOW",
+    "dataScope": "RESELLER_TENANTS",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0225",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_ai_model_create",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0226",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_ai_model_read",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0227",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_ai_model_deploy",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0228",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_ai_governance_update",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0229",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_compliance_global_update",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0230",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_lead_read",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "PDF",
+    "note": "Unless explicitly granted by the tenant",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0231",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_platform_settings_read",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0232",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_platform_settings_update",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0233",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_pipeline_template_create",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "PDF",
+    "note": "Only Super Admin creates system-wide default templates",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0234",
+    "roleId": "role_white_label_admin",
+    "permissionId": "perm_impersonation_execute",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0235",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_user_create",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0236",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_user_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0237",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_user_update",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0238",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_user_delete",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0239",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_role_create",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "Custom roles + granular CRUD matrix",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0240",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_role_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "Custom roles + granular CRUD matrix",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0241",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_role_update",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "Custom roles + granular CRUD matrix",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0242",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_role_delete",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "Custom roles + granular CRUD matrix",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0243",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_team_create",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "Deep organizational hierarchy",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0244",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_team_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "Deep organizational hierarchy",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0245",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_team_update",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "Deep organizational hierarchy",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0246",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_team_delete",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "Deep organizational hierarchy",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0247",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_seat_update",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "Dynamic seat re-allocation",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0248",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_audit_log_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "View team members and their activity logs",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0249",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_billing_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0250",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_billing_update",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0251",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_invoice_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0252",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_payment_create",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0253",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_payment_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0254",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_usage_wallet_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0255",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_module_activation_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0256",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_pipeline_create",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "1.7 permission table (delete own account only)",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0257",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_pipeline_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "1.7 permission table (delete own account only)",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0258",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_pipeline_update",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "1.7 permission table (delete own account only)",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0259",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_pipeline_delete",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "1.7 permission table (delete own account only)",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0260",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_workflow_automation_create",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0261",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_workflow_automation_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0262",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_workflow_automation_update",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0263",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_workflow_automation_delete",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0264",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_communication_template_create",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0265",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_communication_template_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0266",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_communication_template_update",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0267",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_communication_template_delete",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0268",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_lead_create",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "Bulk export for compliance or records",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0269",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_lead_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "Bulk export for compliance or records",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0270",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_lead_update",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "Bulk export for compliance or records",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0271",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_lead_delete",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "Bulk export for compliance or records",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0272",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_lead_assign",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "Bulk export for compliance or records",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0273",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_lead_import",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "Bulk export for compliance or records",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0274",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_lead_export",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "Bulk export for compliance or records",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0275",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_lead_routing_rule_create",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "Round-robin and performance-based routing",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0276",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_lead_routing_rule_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "Round-robin and performance-based routing",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0277",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_lead_routing_rule_update",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "Round-robin and performance-based routing",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0278",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_call_window_rule_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "Team-level call window rules and SMS frequency caps",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0279",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_call_window_rule_update",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "Team-level call window rules and SMS frequency caps",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0280",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_communication_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0281",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_call_recording_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0282",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_report_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0283",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_report_export",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0284",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_dashboard_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "Admin defines what data is visible per role",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0285",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_dashboard_configure",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "Admin defines what data is visible per role",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0286",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_referral_partner_create",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "1.4 Partner Account Management",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0287",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_referral_partner_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "1.4 Partner Account Management",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0288",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_referral_partner_update",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "1.4 Partner Account Management",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0289",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_referral_partner_deactivate",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "1.4 Partner Account Management",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0290",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_referral_fee_create",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0291",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_referral_fee_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0292",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_referral_fee_update",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0293",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_mortgage_loan_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0294",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_lender_create",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0295",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_lender_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0296",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_lender_update",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0297",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_task_create",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0298",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_task_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0299",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_task_update",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0300",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_task_delete",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0301",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_task_assign",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0302",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_attendance_create",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "8.2.5 HR Admin and Manager Controls",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0303",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_attendance_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "8.2.5 HR Admin and Manager Controls",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0304",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_attendance_update",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "8.2.5 HR Admin and Manager Controls",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0305",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_attendance_approve",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "8.2.5 HR Admin and Manager Controls",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0306",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_attendance_export",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "8.2.5 HR Admin and Manager Controls",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0307",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_dnc_list_create",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0308",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_dnc_list_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0309",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_dnc_list_update",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0310",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_consent_record_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0311",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_marketing_campaign_create",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0312",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_marketing_campaign_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0313",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_marketing_campaign_update",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0314",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_support_ticket_create",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0315",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_support_ticket_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0316",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_ai_draft_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0317",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_ai_draft_approve",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0318",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_property_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0319",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_listing_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0320",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_offer_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0321",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_transaction_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0322",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_ai_model_create",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0323",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_ai_model_read",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0324",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_ai_model_deploy",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0325",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_ai_governance_update",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0326",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_compliance_global_update",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0327",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_tenant_create",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "PDF",
+    "note": "No cross-tenant visibility under any circumstance",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0328",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_tenant_suspend",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "PDF",
+    "note": "No cross-tenant visibility under any circumstance",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0329",
+    "roleId": "role_team_admin",
+    "permissionId": "perm_impersonation_execute",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0330",
+    "roleId": "role_branch_manager",
+    "permissionId": "perm_lead_read",
+    "effect": "ALLOW",
+    "dataScope": "TEAM",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0331",
+    "roleId": "role_branch_manager",
+    "permissionId": "perm_lead_update",
+    "effect": "ALLOW",
+    "dataScope": "TEAM",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0332",
+    "roleId": "role_branch_manager",
+    "permissionId": "perm_lead_assign",
+    "effect": "ALLOW",
+    "dataScope": "TEAM",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0333",
+    "roleId": "role_branch_manager",
+    "permissionId": "perm_mortgage_loan_read",
+    "effect": "ALLOW",
+    "dataScope": "TEAM",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0334",
+    "roleId": "role_branch_manager",
+    "permissionId": "perm_credit_report_read",
+    "effect": "ALLOW",
+    "dataScope": "TEAM",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0335",
+    "roleId": "role_branch_manager",
+    "permissionId": "perm_task_create",
+    "effect": "ALLOW",
+    "dataScope": "TEAM",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0336",
+    "roleId": "role_branch_manager",
+    "permissionId": "perm_task_read",
+    "effect": "ALLOW",
+    "dataScope": "TEAM",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0337",
+    "roleId": "role_branch_manager",
+    "permissionId": "perm_task_update",
+    "effect": "ALLOW",
+    "dataScope": "TEAM",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0338",
+    "roleId": "role_branch_manager",
+    "permissionId": "perm_task_delete",
+    "effect": "ALLOW",
+    "dataScope": "TEAM",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0339",
+    "roleId": "role_branch_manager",
+    "permissionId": "perm_task_assign",
+    "effect": "ALLOW",
+    "dataScope": "TEAM",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0340",
+    "roleId": "role_branch_manager",
+    "permissionId": "perm_report_read",
+    "effect": "ALLOW",
+    "dataScope": "TEAM",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0341",
+    "roleId": "role_branch_manager",
+    "permissionId": "perm_dashboard_read",
+    "effect": "ALLOW",
+    "dataScope": "TEAM",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0342",
+    "roleId": "role_branch_manager",
+    "permissionId": "perm_attendance_read",
+    "effect": "ALLOW",
+    "dataScope": "TEAM",
+    "basis": "PDF",
+    "note": "Manager controls",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0343",
+    "roleId": "role_branch_manager",
+    "permissionId": "perm_attendance_approve",
+    "effect": "ALLOW",
+    "dataScope": "TEAM",
+    "basis": "PDF",
+    "note": "Manager controls",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0344",
+    "roleId": "role_branch_manager",
+    "permissionId": "perm_attendance_export",
+    "effect": "ALLOW",
+    "dataScope": "TEAM",
+    "basis": "PDF",
+    "note": "Manager controls",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0345",
+    "roleId": "role_branch_manager",
+    "permissionId": "perm_communication_read",
+    "effect": "ALLOW",
+    "dataScope": "TEAM",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0346",
+    "roleId": "role_branch_manager",
+    "permissionId": "perm_audit_log_read",
+    "effect": "ALLOW",
+    "dataScope": "TEAM",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0347",
+    "roleId": "role_branch_manager",
+    "permissionId": "perm_ai_draft_read",
+    "effect": "ALLOW",
+    "dataScope": "TEAM",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0348",
+    "roleId": "role_branch_manager",
+    "permissionId": "perm_ai_draft_approve",
+    "effect": "ALLOW",
+    "dataScope": "TEAM",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0349",
+    "roleId": "role_branch_manager",
+    "permissionId": "perm_lender_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0350",
+    "roleId": "role_branch_manager",
+    "permissionId": "perm_lender_match_read",
+    "effect": "ALLOW",
+    "dataScope": "TEAM",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0351",
+    "roleId": "role_branch_manager",
+    "permissionId": "perm_role_create",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0352",
+    "roleId": "role_branch_manager",
+    "permissionId": "perm_role_read",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0353",
+    "roleId": "role_branch_manager",
+    "permissionId": "perm_role_update",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0354",
+    "roleId": "role_branch_manager",
+    "permissionId": "perm_role_delete",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0355",
+    "roleId": "role_branch_manager",
+    "permissionId": "perm_billing_read",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0356",
+    "roleId": "role_branch_manager",
+    "permissionId": "perm_billing_update",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0357",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_lead_create",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0358",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_lead_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0359",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_lead_update",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0360",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_mortgage_loan_create",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0361",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_mortgage_loan_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0362",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_mortgage_loan_update",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0363",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_credit_report_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0364",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_loan_document_create",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0365",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_loan_document_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0366",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_loan_document_update",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0367",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_loan_condition_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0368",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_aus_finding_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0369",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_lender_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0370",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_lender_match_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": "Assign lenders to loans",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0371",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_lender_match_assign",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": "Assign lenders to loans",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0372",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_referral_partner_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0373",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_referral_fee_create",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": "Triggered manually by LO or Admin on deal close",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0374",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_referral_fee_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": "Triggered manually by LO or Admin on deal close",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0375",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_communication_create",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0376",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_communication_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0377",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_communication_template_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0378",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_task_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0379",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_task_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0380",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_task_update",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0381",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_ai_draft_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": "HITL review",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0382",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_ai_draft_approve",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": "HITL review",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0383",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_ai_voice_schedule_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": "Pre-approval or on-time approval of AI calls",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0384",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_ai_voice_schedule_approve",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": "Pre-approval or on-time approval of AI calls",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0385",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_attendance_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0386",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_attendance_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0387",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_report_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0388",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_dashboard_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0389",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_usage_wallet_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": "Visual consumption dashboard for admins and users",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0390",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_consent_record_create",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0391",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_consent_record_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0392",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_support_ticket_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0393",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_support_ticket_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0394",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_marketing_campaign_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0395",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_underwriting_approve",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0396",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_user_create",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0397",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_user_read",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0398",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_user_update",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0399",
+    "roleId": "role_loan_officer",
+    "permissionId": "perm_user_delete",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0400",
+    "roleId": "role_assistant",
+    "permissionId": "perm_lead_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0401",
+    "roleId": "role_assistant",
+    "permissionId": "perm_lead_update",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0402",
+    "roleId": "role_assistant",
+    "permissionId": "perm_task_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0403",
+    "roleId": "role_assistant",
+    "permissionId": "perm_task_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0404",
+    "roleId": "role_assistant",
+    "permissionId": "perm_task_update",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0405",
+    "roleId": "role_assistant",
+    "permissionId": "perm_communication_create",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0406",
+    "roleId": "role_assistant",
+    "permissionId": "perm_communication_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0407",
+    "roleId": "role_assistant",
+    "permissionId": "perm_communication_template_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0408",
+    "roleId": "role_assistant",
+    "permissionId": "perm_showing_create",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0409",
+    "roleId": "role_assistant",
+    "permissionId": "perm_showing_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0410",
+    "roleId": "role_assistant",
+    "permissionId": "perm_showing_update",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0411",
+    "roleId": "role_assistant",
+    "permissionId": "perm_attendance_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0412",
+    "roleId": "role_assistant",
+    "permissionId": "perm_attendance_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0413",
+    "roleId": "role_assistant",
+    "permissionId": "perm_dashboard_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0414",
+    "roleId": "role_assistant",
+    "permissionId": "perm_credit_report_read",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0415",
+    "roleId": "role_assistant",
+    "permissionId": "perm_lead_delete",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0416",
+    "roleId": "role_assistant",
+    "permissionId": "perm_lead_export",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0417",
+    "roleId": "role_assistant_lo",
+    "permissionId": "perm_lead_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": "Allow: view lead",
+    "tenantId": "tenant_001"
+  },
+  {
+    "id": "role_perm_0418",
+    "roleId": "role_assistant_lo",
+    "permissionId": "perm_lead_update",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": "Allow: view lead",
+    "tenantId": "tenant_001"
+  },
+  {
+    "id": "role_perm_0419",
+    "roleId": "role_assistant_lo",
+    "permissionId": "perm_task_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": "tenant_001"
+  },
+  {
+    "id": "role_perm_0420",
+    "roleId": "role_assistant_lo",
+    "permissionId": "perm_task_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": "tenant_001"
+  },
+  {
+    "id": "role_perm_0421",
+    "roleId": "role_assistant_lo",
+    "permissionId": "perm_task_update",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": "tenant_001"
+  },
+  {
+    "id": "role_perm_0422",
+    "roleId": "role_assistant_lo",
+    "permissionId": "perm_communication_create",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": "tenant_001"
+  },
+  {
+    "id": "role_perm_0423",
+    "roleId": "role_assistant_lo",
+    "permissionId": "perm_communication_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": "tenant_001"
+  },
+  {
+    "id": "role_perm_0424",
+    "roleId": "role_assistant_lo",
+    "permissionId": "perm_loan_document_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": "Checklist-level visibility only",
+    "tenantId": "tenant_001"
+  },
+  {
+    "id": "role_perm_0425",
+    "roleId": "role_assistant_lo",
+    "permissionId": "perm_attendance_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": "tenant_001"
+  },
+  {
+    "id": "role_perm_0426",
+    "roleId": "role_assistant_lo",
+    "permissionId": "perm_attendance_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": "tenant_001"
+  },
+  {
+    "id": "role_perm_0427",
+    "roleId": "role_assistant_lo",
+    "permissionId": "perm_credit_report_read",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "PDF",
+    "note": "Restrict: view credit report",
+    "tenantId": "tenant_001"
+  },
+  {
+    "id": "role_perm_0428",
+    "roleId": "role_assistant_lo",
+    "permissionId": "perm_mortgage_loan_read",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "PDF",
+    "note": "Assistant LO cannot view full loan files",
+    "tenantId": "tenant_001"
+  },
+  {
+    "id": "role_perm_0429",
+    "roleId": "role_loan_processor",
+    "permissionId": "perm_mortgage_loan_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0430",
+    "roleId": "role_loan_processor",
+    "permissionId": "perm_mortgage_loan_update",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0431",
+    "roleId": "role_loan_processor",
+    "permissionId": "perm_loan_document_create",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0432",
+    "roleId": "role_loan_processor",
+    "permissionId": "perm_loan_document_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0433",
+    "roleId": "role_loan_processor",
+    "permissionId": "perm_loan_document_update",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0434",
+    "roleId": "role_loan_processor",
+    "permissionId": "perm_loan_condition_create",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": "Processors may add conditions",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0435",
+    "roleId": "role_loan_processor",
+    "permissionId": "perm_loan_condition_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": "Processors may add conditions",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0436",
+    "roleId": "role_loan_processor",
+    "permissionId": "perm_loan_condition_update",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": "Processors may add conditions",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0437",
+    "roleId": "role_loan_processor",
+    "permissionId": "perm_aus_finding_create",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": "Manual upload/input of AUS findings",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0438",
+    "roleId": "role_loan_processor",
+    "permissionId": "perm_aus_finding_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": "Manual upload/input of AUS findings",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0439",
+    "roleId": "role_loan_processor",
+    "permissionId": "perm_verification_report_create",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0440",
+    "roleId": "role_loan_processor",
+    "permissionId": "perm_verification_report_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0441",
+    "roleId": "role_loan_processor",
+    "permissionId": "perm_fraud_compliance_check_create",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0442",
+    "roleId": "role_loan_processor",
+    "permissionId": "perm_fraud_compliance_check_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0443",
+    "roleId": "role_loan_processor",
+    "permissionId": "perm_credit_report_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0444",
+    "roleId": "role_loan_processor",
+    "permissionId": "perm_lender_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0445",
+    "roleId": "role_loan_processor",
+    "permissionId": "perm_lender_match_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": "Processor can modify the AI-suggested lender list",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0446",
+    "roleId": "role_loan_processor",
+    "permissionId": "perm_lender_match_assign",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": "Processor can modify the AI-suggested lender list",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0447",
+    "roleId": "role_loan_processor",
+    "permissionId": "perm_lead_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0448",
+    "roleId": "role_loan_processor",
+    "permissionId": "perm_communication_create",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0449",
+    "roleId": "role_loan_processor",
+    "permissionId": "perm_communication_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0450",
+    "roleId": "role_loan_processor",
+    "permissionId": "perm_task_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0451",
+    "roleId": "role_loan_processor",
+    "permissionId": "perm_task_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0452",
+    "roleId": "role_loan_processor",
+    "permissionId": "perm_task_update",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0453",
+    "roleId": "role_loan_processor",
+    "permissionId": "perm_task_delete",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0454",
+    "roleId": "role_loan_processor",
+    "permissionId": "perm_task_assign",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0455",
+    "roleId": "role_loan_processor",
+    "permissionId": "perm_ai_draft_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0456",
+    "roleId": "role_loan_processor",
+    "permissionId": "perm_ai_draft_approve",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0457",
+    "roleId": "role_loan_processor",
+    "permissionId": "perm_attendance_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0458",
+    "roleId": "role_loan_processor",
+    "permissionId": "perm_attendance_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0459",
+    "roleId": "role_loan_processor",
+    "permissionId": "perm_dashboard_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": "5.2 dashboard to Processor",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0460",
+    "roleId": "role_loan_processor",
+    "permissionId": "perm_underwriting_approve",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0461",
+    "roleId": "role_underwriter",
+    "permissionId": "perm_underwriting_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0462",
+    "roleId": "role_underwriter",
+    "permissionId": "perm_underwriting_approve",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0463",
+    "roleId": "role_underwriter",
+    "permissionId": "perm_mortgage_loan_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0464",
+    "roleId": "role_underwriter",
+    "permissionId": "perm_mortgage_loan_update",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0465",
+    "roleId": "role_underwriter",
+    "permissionId": "perm_credit_report_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0466",
+    "roleId": "role_underwriter",
+    "permissionId": "perm_loan_document_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0467",
+    "roleId": "role_underwriter",
+    "permissionId": "perm_loan_document_update",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0468",
+    "roleId": "role_underwriter",
+    "permissionId": "perm_loan_condition_create",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0469",
+    "roleId": "role_underwriter",
+    "permissionId": "perm_loan_condition_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0470",
+    "roleId": "role_underwriter",
+    "permissionId": "perm_loan_condition_update",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0471",
+    "roleId": "role_underwriter",
+    "permissionId": "perm_aus_finding_create",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0472",
+    "roleId": "role_underwriter",
+    "permissionId": "perm_aus_finding_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0473",
+    "roleId": "role_underwriter",
+    "permissionId": "perm_verification_report_create",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0474",
+    "roleId": "role_underwriter",
+    "permissionId": "perm_verification_report_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0475",
+    "roleId": "role_underwriter",
+    "permissionId": "perm_fraud_compliance_check_create",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": "Fraud Guard / OFAC / AML-KYC",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0476",
+    "roleId": "role_underwriter",
+    "permissionId": "perm_fraud_compliance_check_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": "Fraud Guard / OFAC / AML-KYC",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0477",
+    "roleId": "role_underwriter",
+    "permissionId": "perm_task_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0478",
+    "roleId": "role_underwriter",
+    "permissionId": "perm_task_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0479",
+    "roleId": "role_underwriter",
+    "permissionId": "perm_task_update",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0480",
+    "roleId": "role_underwriter",
+    "permissionId": "perm_task_delete",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0481",
+    "roleId": "role_underwriter",
+    "permissionId": "perm_task_assign",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0482",
+    "roleId": "role_underwriter",
+    "permissionId": "perm_dashboard_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0483",
+    "roleId": "role_underwriter",
+    "permissionId": "perm_attendance_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0484",
+    "roleId": "role_underwriter",
+    "permissionId": "perm_attendance_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0485",
+    "roleId": "role_underwriter",
+    "permissionId": "perm_lead_create",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0486",
+    "roleId": "role_underwriter",
+    "permissionId": "perm_lead_assign",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0487",
+    "roleId": "role_underwriter",
+    "permissionId": "perm_communication_create",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0488",
+    "roleId": "role_realtor",
+    "permissionId": "perm_lead_create",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0489",
+    "roleId": "role_realtor",
+    "permissionId": "perm_lead_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0490",
+    "roleId": "role_realtor",
+    "permissionId": "perm_lead_update",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0491",
+    "roleId": "role_realtor",
+    "permissionId": "perm_property_create",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0492",
+    "roleId": "role_realtor",
+    "permissionId": "perm_property_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0493",
+    "roleId": "role_realtor",
+    "permissionId": "perm_property_update",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0494",
+    "roleId": "role_realtor",
+    "permissionId": "perm_listing_create",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0495",
+    "roleId": "role_realtor",
+    "permissionId": "perm_listing_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0496",
+    "roleId": "role_realtor",
+    "permissionId": "perm_listing_update",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0497",
+    "roleId": "role_realtor",
+    "permissionId": "perm_showing_create",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0498",
+    "roleId": "role_realtor",
+    "permissionId": "perm_showing_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0499",
+    "roleId": "role_realtor",
+    "permissionId": "perm_showing_update",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0500",
+    "roleId": "role_realtor",
+    "permissionId": "perm_offer_create",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0501",
+    "roleId": "role_realtor",
+    "permissionId": "perm_offer_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0502",
+    "roleId": "role_realtor",
+    "permissionId": "perm_offer_update",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0503",
+    "roleId": "role_realtor",
+    "permissionId": "perm_transaction_create",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0504",
+    "roleId": "role_realtor",
+    "permissionId": "perm_transaction_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0505",
+    "roleId": "role_realtor",
+    "permissionId": "perm_transaction_update",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0506",
+    "roleId": "role_realtor",
+    "permissionId": "perm_referral_partner_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0507",
+    "roleId": "role_realtor",
+    "permissionId": "perm_referral_fee_create",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0508",
+    "roleId": "role_realtor",
+    "permissionId": "perm_referral_fee_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0509",
+    "roleId": "role_realtor",
+    "permissionId": "perm_communication_create",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0510",
+    "roleId": "role_realtor",
+    "permissionId": "perm_communication_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0511",
+    "roleId": "role_realtor",
+    "permissionId": "perm_communication_template_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0512",
+    "roleId": "role_realtor",
+    "permissionId": "perm_marketing_campaign_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0513",
+    "roleId": "role_realtor",
+    "permissionId": "perm_marketing_campaign_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0514",
+    "roleId": "role_realtor",
+    "permissionId": "perm_marketing_campaign_update",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0515",
+    "roleId": "role_realtor",
+    "permissionId": "perm_ai_draft_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0516",
+    "roleId": "role_realtor",
+    "permissionId": "perm_ai_draft_approve",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0517",
+    "roleId": "role_realtor",
+    "permissionId": "perm_ai_voice_schedule_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0518",
+    "roleId": "role_realtor",
+    "permissionId": "perm_ai_voice_schedule_approve",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0519",
+    "roleId": "role_realtor",
+    "permissionId": "perm_task_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0520",
+    "roleId": "role_realtor",
+    "permissionId": "perm_task_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0521",
+    "roleId": "role_realtor",
+    "permissionId": "perm_task_update",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0522",
+    "roleId": "role_realtor",
+    "permissionId": "perm_attendance_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0523",
+    "roleId": "role_realtor",
+    "permissionId": "perm_attendance_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0524",
+    "roleId": "role_realtor",
+    "permissionId": "perm_report_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0525",
+    "roleId": "role_realtor",
+    "permissionId": "perm_dashboard_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0526",
+    "roleId": "role_realtor",
+    "permissionId": "perm_usage_wallet_read",
+    "effect": "ALLOW",
+    "dataScope": "TENANT",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0527",
+    "roleId": "role_realtor",
+    "permissionId": "perm_consent_record_create",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0528",
+    "roleId": "role_realtor",
+    "permissionId": "perm_consent_record_read",
+    "effect": "ALLOW",
+    "dataScope": "ASSIGNED",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0529",
+    "roleId": "role_realtor",
+    "permissionId": "perm_support_ticket_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0530",
+    "roleId": "role_realtor",
+    "permissionId": "perm_support_ticket_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0531",
+    "roleId": "role_realtor",
+    "permissionId": "perm_mortgage_loan_create",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "PDF",
+    "note": "Realtors cannot view loan files",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0532",
+    "roleId": "role_realtor",
+    "permissionId": "perm_mortgage_loan_read",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "PDF",
+    "note": "Realtors cannot view loan files",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0533",
+    "roleId": "role_realtor",
+    "permissionId": "perm_mortgage_loan_update",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "PDF",
+    "note": "Realtors cannot view loan files",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0534",
+    "roleId": "role_realtor",
+    "permissionId": "perm_credit_report_read",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0535",
+    "roleId": "role_referral_partner",
+    "permissionId": "perm_partner_lead_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": "Lead submission form + read-only pipeline stage view",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0536",
+    "roleId": "role_referral_partner",
+    "permissionId": "perm_partner_lead_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": "Lead submission form + read-only pipeline stage view",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0537",
+    "roleId": "role_referral_partner",
+    "permissionId": "perm_portal_loan_read",
+    "effect": "ALLOW",
+    "dataScope": "ACCESS_TIER",
+    "basis": "PDF",
+    "note": "6.2 Limited Access 1/2 or Full",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0538",
+    "roleId": "role_referral_partner",
+    "permissionId": "perm_portal_document_create",
+    "effect": "ALLOW",
+    "dataScope": "ACCESS_TIER",
+    "basis": "PDF",
+    "note": "Full Access: view/upload requested docs (only own uploads visible)",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0539",
+    "roleId": "role_referral_partner",
+    "permissionId": "perm_portal_document_read",
+    "effect": "ALLOW",
+    "dataScope": "ACCESS_TIER",
+    "basis": "PDF",
+    "note": "Full Access: view/upload requested docs (only own uploads visible)",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0540",
+    "roleId": "role_referral_partner",
+    "permissionId": "perm_portal_message_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0541",
+    "roleId": "role_referral_partner",
+    "permissionId": "perm_portal_message_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0542",
+    "roleId": "role_referral_partner",
+    "permissionId": "perm_lead_create",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "PDF",
+    "note": "No access to internal users, other partners or internal notes",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0543",
+    "roleId": "role_referral_partner",
+    "permissionId": "perm_lead_read",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "PDF",
+    "note": "No access to internal users, other partners or internal notes",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0544",
+    "roleId": "role_referral_partner",
+    "permissionId": "perm_lead_update",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "PDF",
+    "note": "No access to internal users, other partners or internal notes",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0545",
+    "roleId": "role_referral_partner",
+    "permissionId": "perm_lead_delete",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "PDF",
+    "note": "No access to internal users, other partners or internal notes",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0546",
+    "roleId": "role_referral_partner",
+    "permissionId": "perm_lead_assign",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "PDF",
+    "note": "No access to internal users, other partners or internal notes",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0547",
+    "roleId": "role_referral_partner",
+    "permissionId": "perm_lead_import",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "PDF",
+    "note": "No access to internal users, other partners or internal notes",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0548",
+    "roleId": "role_referral_partner",
+    "permissionId": "perm_lead_export",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "PDF",
+    "note": "No access to internal users, other partners or internal notes",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0549",
+    "roleId": "role_referral_partner",
+    "permissionId": "perm_user_read",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0550",
+    "roleId": "role_referral_partner",
+    "permissionId": "perm_communication_read",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "PDF",
+    "note": "Internal notes hidden",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0551",
+    "roleId": "role_borrower",
+    "permissionId": "perm_portal_loan_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0552",
+    "roleId": "role_borrower",
+    "permissionId": "perm_portal_document_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": "Live checklist + secure uploads",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0553",
+    "roleId": "role_borrower",
+    "permissionId": "perm_portal_document_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": "Live checklist + secure uploads",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0554",
+    "roleId": "role_borrower",
+    "permissionId": "perm_portal_esignature_sign",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0555",
+    "roleId": "role_borrower",
+    "permissionId": "perm_portal_message_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0556",
+    "roleId": "role_borrower",
+    "permissionId": "perm_portal_message_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0557",
+    "roleId": "role_borrower",
+    "permissionId": "perm_portal_screen_share_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": "Additional permission required",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0558",
+    "roleId": "role_borrower",
+    "permissionId": "perm_consent_record_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": "Docs sharing consent for Realtor",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0559",
+    "roleId": "role_borrower",
+    "permissionId": "perm_credit_report_read",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0560",
+    "roleId": "role_co_borrower",
+    "permissionId": "perm_portal_loan_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0561",
+    "roleId": "role_co_borrower",
+    "permissionId": "perm_portal_document_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": "Live checklist + secure uploads",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0562",
+    "roleId": "role_co_borrower",
+    "permissionId": "perm_portal_document_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": "Live checklist + secure uploads",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0563",
+    "roleId": "role_co_borrower",
+    "permissionId": "perm_portal_esignature_sign",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0564",
+    "roleId": "role_co_borrower",
+    "permissionId": "perm_portal_message_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0565",
+    "roleId": "role_co_borrower",
+    "permissionId": "perm_portal_message_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0566",
+    "roleId": "role_co_borrower",
+    "permissionId": "perm_portal_screen_share_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": "Additional permission required",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0567",
+    "roleId": "role_co_borrower",
+    "permissionId": "perm_consent_record_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": "Docs sharing consent for Realtor",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0568",
+    "roleId": "role_co_borrower",
+    "permissionId": "perm_credit_report_read",
+    "effect": "DENY",
+    "dataScope": null,
+    "basis": "ASSUMPTION",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0569",
+    "roleId": "role_buyer",
+    "permissionId": "perm_portal_property_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0570",
+    "roleId": "role_buyer",
+    "permissionId": "perm_portal_property_save",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0571",
+    "roleId": "role_buyer",
+    "permissionId": "perm_portal_showing_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0572",
+    "roleId": "role_buyer",
+    "permissionId": "perm_portal_showing_update",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0573",
+    "roleId": "role_buyer",
+    "permissionId": "perm_portal_offer_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": "Accept, reject or request changes",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0574",
+    "roleId": "role_buyer",
+    "permissionId": "perm_portal_offer_respond",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": "Accept, reject or request changes",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0575",
+    "roleId": "role_buyer",
+    "permissionId": "perm_portal_document_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0576",
+    "roleId": "role_buyer",
+    "permissionId": "perm_portal_document_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0577",
+    "roleId": "role_buyer",
+    "permissionId": "perm_portal_esignature_sign",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0578",
+    "roleId": "role_buyer",
+    "permissionId": "perm_portal_message_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0579",
+    "roleId": "role_buyer",
+    "permissionId": "perm_portal_message_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0580",
+    "roleId": "role_buyer",
+    "permissionId": "perm_portal_screen_share_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0581",
+    "roleId": "role_co_buyer",
+    "permissionId": "perm_portal_property_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0582",
+    "roleId": "role_co_buyer",
+    "permissionId": "perm_portal_property_save",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0583",
+    "roleId": "role_co_buyer",
+    "permissionId": "perm_portal_showing_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0584",
+    "roleId": "role_co_buyer",
+    "permissionId": "perm_portal_showing_update",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0585",
+    "roleId": "role_co_buyer",
+    "permissionId": "perm_portal_offer_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": "Accept, reject or request changes",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0586",
+    "roleId": "role_co_buyer",
+    "permissionId": "perm_portal_offer_respond",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": "Accept, reject or request changes",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0587",
+    "roleId": "role_co_buyer",
+    "permissionId": "perm_portal_document_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0588",
+    "roleId": "role_co_buyer",
+    "permissionId": "perm_portal_document_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0589",
+    "roleId": "role_co_buyer",
+    "permissionId": "perm_portal_esignature_sign",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0590",
+    "roleId": "role_co_buyer",
+    "permissionId": "perm_portal_message_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0591",
+    "roleId": "role_co_buyer",
+    "permissionId": "perm_portal_message_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0592",
+    "roleId": "role_co_buyer",
+    "permissionId": "perm_portal_screen_share_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0593",
+    "roleId": "role_seller",
+    "permissionId": "perm_portal_listing_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": "Listing performance dashboard",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0594",
+    "roleId": "role_seller",
+    "permissionId": "perm_portal_offer_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": "Compare, accept, reject, counter",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0595",
+    "roleId": "role_seller",
+    "permissionId": "perm_portal_offer_respond",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": "Compare, accept, reject, counter",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0596",
+    "roleId": "role_seller",
+    "permissionId": "perm_portal_document_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0597",
+    "roleId": "role_seller",
+    "permissionId": "perm_portal_document_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0598",
+    "roleId": "role_seller",
+    "permissionId": "perm_portal_esignature_sign",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0599",
+    "roleId": "role_seller",
+    "permissionId": "perm_portal_message_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0600",
+    "roleId": "role_seller",
+    "permissionId": "perm_portal_message_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0601",
+    "roleId": "role_seller",
+    "permissionId": "perm_portal_screen_share_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0602",
+    "roleId": "role_co_seller",
+    "permissionId": "perm_portal_listing_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": "Listing performance dashboard",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0603",
+    "roleId": "role_co_seller",
+    "permissionId": "perm_portal_offer_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": "Compare, accept, reject, counter",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0604",
+    "roleId": "role_co_seller",
+    "permissionId": "perm_portal_offer_respond",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": "Compare, accept, reject, counter",
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0605",
+    "roleId": "role_co_seller",
+    "permissionId": "perm_portal_document_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0606",
+    "roleId": "role_co_seller",
+    "permissionId": "perm_portal_document_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0607",
+    "roleId": "role_co_seller",
+    "permissionId": "perm_portal_esignature_sign",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0608",
+    "roleId": "role_co_seller",
+    "permissionId": "perm_portal_message_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0609",
+    "roleId": "role_co_seller",
+    "permissionId": "perm_portal_message_read",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  },
+  {
+    "id": "role_perm_0610",
+    "roleId": "role_co_seller",
+    "permissionId": "perm_portal_screen_share_create",
+    "effect": "ALLOW",
+    "dataScope": "OWN",
+    "basis": "PDF",
+    "note": null,
+    "tenantId": null
+  }
+]

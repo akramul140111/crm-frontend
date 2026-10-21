@@ -1,0 +1,97 @@
+[
+  {
+    "id": "saved_search_001",
+    "tenantId": "tenant_002",
+    "buyerId": "buyer_002",
+    "name": "Lakewood / Thornton / Aurora under $520k",
+    "criteria": {
+      "minPrice": 420000,
+      "maxPrice": 520000,
+      "beds": 4,
+      "baths": 2.5,
+      "areas": ["Lakewood", "Thornton", "Aurora"],
+      "propertyTypes": ["SINGLE_FAMILY"]
+    },
+    "alertFrequency": "INSTANT",
+    "status": "ACTIVE",
+    "lastAlertAt": "2026-10-20T12:00:00Z",
+    "matchesLast30Days": 9,
+    "createdAt": "2026-08-07T19:00:00Z"
+  },
+  {
+    "id": "saved_search_002",
+    "tenantId": "tenant_002",
+    "buyerId": "buyer_004",
+    "name": "Aurora / Denver under $360k",
+    "criteria": {
+      "minPrice": 280000,
+      "maxPrice": 360000,
+      "beds": 2,
+      "baths": 2,
+      "areas": ["Aurora", "Denver"],
+      "propertyTypes": ["CONDO", "TOWNHOUSE"]
+    },
+    "alertFrequency": "DAILY",
+    "status": "ACTIVE",
+    "lastAlertAt": "2026-10-19T12:00:00Z",
+    "matchesLast30Days": 4,
+    "createdAt": "2026-09-09T19:00:00Z"
+  },
+  {
+    "id": "saved_search_003",
+    "tenantId": "tenant_002",
+    "buyerId": "buyer_005",
+    "name": "Centennial / Parker under $640k",
+    "criteria": {
+      "minPrice": 500000,
+      "maxPrice": 640000,
+      "beds": 5,
+      "baths": 3,
+      "areas": ["Centennial", "Parker"],
+      "propertyTypes": ["SINGLE_FAMILY"]
+    },
+    "alertFrequency": "DAILY",
+    "status": "ACTIVE",
+    "lastAlertAt": "2026-10-18T12:00:00Z",
+    "matchesLast30Days": 3,
+    "createdAt": "2026-09-18T19:00:00Z"
+  },
+  {
+    "id": "saved_search_004",
+    "tenantId": "tenant_004",
+    "buyerId": "buyer_008",
+    "name": "Wilmette / Evanston under $290k",
+    "criteria": {
+      "minPrice": 220000,
+      "maxPrice": 290000,
+      "beds": 2,
+      "baths": 1.5,
+      "areas": ["Wilmette", "Evanston"],
+      "propertyTypes": ["CONDO"]
+    },
+    "alertFrequency": "WEEKLY",
+    "status": "ACTIVE",
+    "lastAlertAt": "2026-10-17T12:00:00Z",
+    "matchesLast30Days": 6,
+    "createdAt": "2026-10-04T19:00:00Z"
+  },
+  {
+    "id": "saved_search_005",
+    "tenantId": "tenant_002",
+    "buyerId": "buyer_001",
+    "name": "Englewood / Littleton under $450k",
+    "criteria": {
+      "minPrice": 380000,
+      "maxPrice": 450000,
+      "beds": 3,
+      "baths": 2,
+      "areas": ["Englewood", "Littleton"],
+      "propertyTypes": ["SINGLE_FAMILY"]
+    },
+    "alertFrequency": "WEEKLY",
+    "status": "PAUSED",
+    "lastAlertAt": "2026-10-16T12:00:00Z",
+    "matchesLast30Days": 0,
+    "createdAt": "2026-08-15T19:00:00Z"
+  }
+]

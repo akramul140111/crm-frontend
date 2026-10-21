@@ -1,0 +1,32 @@
+[
+  {
+    "id": "vendor_list_001",
+    "tenantId": "tenant_002",
+    "name": "Keystone Preferred Vendors",
+    "vendorIds": ["vendor_005", "vendor_003", "vendor_004", "vendor_010", "vendor_001", "vendor_002"],
+    "shareUrl": "https://share.example.com/mock/vendor-list-1",
+    "isPublic": true,
+    "createdByUserId": "user_020",
+    "createdAt": "2026-06-01T15:00:00Z"
+  },
+  {
+    "id": "vendor_list_002",
+    "tenantId": "tenant_004",
+    "name": "Lakeshore Closing Toolkit",
+    "vendorIds": ["vendor_006", "vendor_007", "vendor_002"],
+    "shareUrl": "https://share.example.com/mock/vendor-list-2",
+    "isPublic": true,
+    "createdByUserId": "user_040",
+    "createdAt": "2026-06-21T15:00:00Z"
+  },
+  {
+    "id": "vendor_list_003",
+    "tenantId": "tenant_005",
+    "name": "Cedar Grove Inspection Partners",
+    "vendorIds": ["vendor_009", "vendor_001"],
+    "shareUrl": "https://share.example.com/mock/vendor-list-3",
+    "isPublic": false,
+    "createdByUserId": "user_050",
+    "createdAt": "2026-07-11T15:00:00Z"
+  }
+]

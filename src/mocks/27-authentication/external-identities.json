@@ -1,0 +1,57 @@
+[
+  {
+    "id": "external_identity_001",
+    "credentialId": "auth_credential_020",
+    "userId": "user_030",
+    "tenantId": "tenant_003",
+    "ssoConfigurationId": "sso_config_002",
+    "providerSubject": "mock-idp-sub-351600ab35",
+    "emailAtProvider": "victor.hale@riverbend.example.com",
+    "linkedAt": "2026-02-22T15:00:00Z",
+    "lastUsedAt": "2026-10-17T12:25:00Z"
+  },
+  {
+    "id": "external_identity_002",
+    "credentialId": "auth_credential_023",
+    "userId": "user_033",
+    "tenantId": "tenant_003",
+    "ssoConfigurationId": "sso_config_002",
+    "providerSubject": "mock-idp-sub-9c643ecae3",
+    "emailAtProvider": "irene.walsh@riverbend.example.com",
+    "linkedAt": "2026-02-23T15:00:00Z",
+    "lastUsedAt": null
+  },
+  {
+    "id": "external_identity_003",
+    "credentialId": "auth_credential_025",
+    "userId": "user_035",
+    "tenantId": "tenant_003",
+    "ssoConfigurationId": "sso_config_002",
+    "providerSubject": "mock-idp-sub-9bcc34f7c3",
+    "emailAtProvider": "paula.nguyen@riverbend.example.com",
+    "linkedAt": "2026-02-24T15:00:00Z",
+    "lastUsedAt": "2026-10-20T13:05:00Z"
+  },
+  {
+    "id": "external_identity_004",
+    "credentialId": "auth_credential_008",
+    "userId": "user_010",
+    "tenantId": "tenant_001",
+    "ssoConfigurationId": "sso_config_001",
+    "providerSubject": "mock-idp-sub-d344da68ec",
+    "emailAtProvider": "emily.carter@bluepeak.example.com",
+    "linkedAt": "2026-03-15T15:00:00Z",
+    "lastUsedAt": null
+  },
+  {
+    "id": "external_identity_005",
+    "credentialId": "auth_credential_009",
+    "userId": "user_011",
+    "tenantId": "tenant_001",
+    "ssoConfigurationId": "sso_config_001",
+    "providerSubject": "mock-idp-sub-a24f6e4697",
+    "emailAtProvider": "jordan.ellis@bluepeak.example.com",
+    "linkedAt": "2026-03-16T15:00:00Z",
+    "lastUsedAt": "2026-10-20T13:05:00Z"
+  }
+]

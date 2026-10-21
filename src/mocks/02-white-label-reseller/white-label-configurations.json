@@ -1,0 +1,92 @@
+[
+  {
+    "id": "wl_config_001",
+    "resellerId": "reseller_001",
+    "tenantId": null,
+    "brandName": "Summit CRM",
+    "logoUrl": "https://cdn.example.com/mock/brand/1/logo.svg",
+    "faviconUrl": "https://cdn.example.com/mock/brand/1/favicon.png",
+    "portalCssThemeUrl": "https://cdn.example.com/mock/brand/1/portal-theme.css",
+    "theme": {
+      "primaryColor": "#0B4F6C",
+      "accentColor": "#F2A541",
+      "fontFamily": "Source Sans 3"
+    },
+    "portalLayout": "SIDEBAR",
+    "welcomeContent": "Welcome to Summit CRM. Track your progress, upload documents and message your team in one place.",
+    "updatedByUserId": "user_004",
+    "updatedAt": "2026-04-02T17:20:00Z"
+  },
+  {
+    "id": "wl_config_002",
+    "resellerId": "reseller_002",
+    "tenantId": null,
+    "brandName": "HarborView Pro",
+    "logoUrl": "https://cdn.example.com/mock/brand/2/logo.svg",
+    "faviconUrl": "https://cdn.example.com/mock/brand/2/favicon.png",
+    "portalCssThemeUrl": "https://cdn.example.com/mock/brand/2/portal-theme.css",
+    "theme": {
+      "primaryColor": "#1D3557",
+      "accentColor": "#E63946",
+      "fontFamily": "Inter"
+    },
+    "portalLayout": "TOP_NAV",
+    "welcomeContent": "Welcome to HarborView Pro. Track your progress, upload documents and message your team in one place.",
+    "updatedByUserId": "user_005",
+    "updatedAt": "2026-04-19T17:20:00Z"
+  },
+  {
+    "id": "wl_config_003",
+    "resellerId": "reseller_003",
+    "tenantId": null,
+    "brandName": "Prairie Realty Cloud",
+    "logoUrl": "https://cdn.example.com/mock/brand/3/logo.svg",
+    "faviconUrl": "https://cdn.example.com/mock/brand/3/favicon.png",
+    "portalCssThemeUrl": "https://cdn.example.com/mock/brand/3/portal-theme.css",
+    "theme": {
+      "primaryColor": "#3A5A40",
+      "accentColor": "#DAD7CD",
+      "fontFamily": "Source Sans 3"
+    },
+    "portalLayout": "MINIMAL",
+    "welcomeContent": "Welcome to Prairie Realty Cloud. Track your progress, upload documents and message your team in one place.",
+    "updatedByUserId": "user_006",
+    "updatedAt": "2026-05-06T17:20:00Z"
+  },
+  {
+    "id": "wl_config_004",
+    "resellerId": "reseller_001",
+    "tenantId": "tenant_002",
+    "brandName": "Keystone Client Hub",
+    "logoUrl": "https://cdn.example.com/mock/brand/4/logo.svg",
+    "faviconUrl": "https://cdn.example.com/mock/brand/4/favicon.png",
+    "portalCssThemeUrl": "https://cdn.example.com/mock/brand/4/portal-theme.css",
+    "theme": {
+      "primaryColor": "#2B2D42",
+      "accentColor": "#EF8354",
+      "fontFamily": "Inter"
+    },
+    "portalLayout": "TOP_NAV",
+    "welcomeContent": "Welcome to Keystone Client Hub. Track your progress, upload documents and message your team in one place.",
+    "updatedByUserId": "user_004",
+    "updatedAt": "2026-05-23T17:20:00Z"
+  },
+  {
+    "id": "wl_config_005",
+    "resellerId": "reseller_002",
+    "tenantId": "tenant_005",
+    "brandName": "Cedar Grove Client Portal",
+    "logoUrl": "https://cdn.example.com/mock/brand/5/logo.svg",
+    "faviconUrl": "https://cdn.example.com/mock/brand/5/favicon.png",
+    "portalCssThemeUrl": "https://cdn.example.com/mock/brand/5/portal-theme.css",
+    "theme": {
+      "primaryColor": "#344E41",
+      "accentColor": "#A3B18A",
+      "fontFamily": "Source Sans 3"
+    },
+    "portalLayout": "MINIMAL",
+    "welcomeContent": "Welcome to Cedar Grove Client Portal. Track your progress, upload documents and message your team in one place.",
+    "updatedByUserId": "user_005",
+    "updatedAt": "2026-06-09T17:20:00Z"
+  }
+]

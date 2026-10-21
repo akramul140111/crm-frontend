@@ -1,0 +1,90 @@
+[
+  {
+    "id": "task_attachment_001",
+    "taskId": "task_002",
+    "tenantId": "tenant_001",
+    "fileName": "loan_document_011.pdf",
+    "fileUrl": "https://files.example.com/mock/tenant_001/loan_002/loan_document_011.pdf",
+    "mimeType": "application/pdf",
+    "loanDocumentId": "loan_document_011",
+    "uploadedByUserId": "user_014",
+    "uploadedAt": "2026-10-08T17:00:00Z"
+  },
+  {
+    "id": "task_attachment_002",
+    "taskId": "task_003",
+    "tenantId": "tenant_001",
+    "fileName": "loan_document_013.pdf",
+    "fileUrl": "https://files.example.com/mock/tenant_001/loan_002/loan_document_013.pdf",
+    "mimeType": "application/pdf",
+    "loanDocumentId": "loan_document_013",
+    "uploadedByUserId": "user_014",
+    "uploadedAt": "2026-10-12T17:00:00Z"
+  },
+  {
+    "id": "task_attachment_003",
+    "taskId": "task_004",
+    "tenantId": "tenant_001",
+    "fileName": "loan_document_014.pdf",
+    "fileUrl": "https://files.example.com/mock/tenant_001/loan_002/loan_document_014.pdf",
+    "mimeType": "application/pdf",
+    "loanDocumentId": "loan_document_014",
+    "uploadedByUserId": "user_014",
+    "uploadedAt": "2026-10-06T17:00:00Z"
+  },
+  {
+    "id": "task_attachment_004",
+    "taskId": "task_005",
+    "tenantId": "tenant_001",
+    "fileName": "loan_document_022.pdf",
+    "fileUrl": "https://files.example.com/mock/tenant_001/loan_003/loan_document_022.pdf",
+    "mimeType": "application/pdf",
+    "loanDocumentId": "loan_document_022",
+    "uploadedByUserId": "user_014",
+    "uploadedAt": "2026-09-11T17:00:00Z"
+  },
+  {
+    "id": "task_attachment_005",
+    "taskId": "task_047",
+    "tenantId": "tenant_003",
+    "fileName": "admin-task_047.pdf",
+    "fileUrl": "https://files.example.com/mock/tasks/task_047/attachment.pdf",
+    "mimeType": "application/pdf",
+    "loanDocumentId": null,
+    "uploadedByUserId": "user_035",
+    "uploadedAt": "2026-10-01T07:00:00Z"
+  },
+  {
+    "id": "task_attachment_006",
+    "taskId": "task_048",
+    "tenantId": "tenant_003",
+    "fileName": "admin-task_048.pdf",
+    "fileUrl": "https://files.example.com/mock/tasks/task_048/attachment.pdf",
+    "mimeType": "application/pdf",
+    "loanDocumentId": null,
+    "uploadedByUserId": "user_035",
+    "uploadedAt": "2026-10-20T07:00:00Z"
+  },
+  {
+    "id": "task_attachment_007",
+    "taskId": "task_049",
+    "tenantId": "tenant_001",
+    "fileName": "hr-task_049.pdf",
+    "fileUrl": "https://files.example.com/mock/tasks/task_049/attachment.pdf",
+    "mimeType": "application/pdf",
+    "loanDocumentId": null,
+    "uploadedByUserId": "user_010",
+    "uploadedAt": "2026-09-27T07:00:00Z"
+  },
+  {
+    "id": "task_attachment_008",
+    "taskId": "task_050",
+    "tenantId": "tenant_001",
+    "fileName": "hr-task_050.pdf",
+    "fileUrl": "https://files.example.com/mock/tasks/task_050/attachment.pdf",
+    "mimeType": "application/pdf",
+    "loanDocumentId": null,
+    "uploadedByUserId": "user_010",
+    "uploadedAt": "2026-10-20T07:00:00Z"
+  }
+]

@@ -1,0 +1,134 @@
+[
+  {
+    "id": "team_001",
+    "tenantId": "tenant_001",
+    "name": "BluePeak HQ",
+    "teamType": "BRANCH",
+    "parentTeamId": null,
+    "managerUserId": "user_010",
+    "vertical": "MORTGAGE",
+    "memberCount": 1,
+    "createdAt": "2025-10-02T16:00:00Z"
+  },
+  {
+    "id": "team_002",
+    "tenantId": "tenant_001",
+    "name": "Lending Team East",
+    "teamType": "SUB_TEAM",
+    "parentTeamId": "team_001",
+    "managerUserId": "user_011",
+    "vertical": "MORTGAGE",
+    "memberCount": 4,
+    "createdAt": "2025-10-11T16:00:00Z"
+  },
+  {
+    "id": "team_003",
+    "tenantId": "tenant_001",
+    "name": "Processing Desk",
+    "teamType": "DEPARTMENT",
+    "parentTeamId": "team_001",
+    "managerUserId": "user_014",
+    "vertical": "MORTGAGE",
+    "memberCount": 2,
+    "createdAt": "2025-10-20T16:00:00Z"
+  },
+  {
+    "id": "team_004",
+    "tenantId": "tenant_002",
+    "name": "Keystone Buyers Team",
+    "teamType": "TEAM",
+    "parentTeamId": null,
+    "managerUserId": "user_020",
+    "vertical": "REALTOR",
+    "memberCount": 3,
+    "createdAt": "2025-10-29T16:00:00Z"
+  },
+  {
+    "id": "team_005",
+    "tenantId": "tenant_002",
+    "name": "Keystone Listings Team",
+    "teamType": "TEAM",
+    "parentTeamId": null,
+    "managerUserId": "user_021",
+    "vertical": "REALTOR",
+    "memberCount": 2,
+    "createdAt": "2025-11-07T16:00:00Z"
+  },
+  {
+    "id": "team_006",
+    "tenantId": "tenant_003",
+    "name": "Riverbend Retail Lending",
+    "teamType": "BRANCH",
+    "parentTeamId": null,
+    "managerUserId": "user_035",
+    "vertical": "MORTGAGE",
+    "memberCount": 4,
+    "createdAt": "2025-11-16T16:00:00Z"
+  },
+  {
+    "id": "team_007",
+    "tenantId": "tenant_003",
+    "name": "Riverbend Underwriting",
+    "teamType": "DEPARTMENT",
+    "parentTeamId": "team_006",
+    "managerUserId": "user_033",
+    "vertical": "MORTGAGE",
+    "memberCount": 2,
+    "createdAt": "2025-11-25T16:00:00Z"
+  },
+  {
+    "id": "team_008",
+    "tenantId": "tenant_004",
+    "name": "Lakeshore Mortgage",
+    "teamType": "TEAM",
+    "parentTeamId": null,
+    "managerUserId": "user_040",
+    "vertical": "MORTGAGE",
+    "memberCount": 3,
+    "createdAt": "2025-12-04T16:00:00Z"
+  },
+  {
+    "id": "team_009",
+    "tenantId": "tenant_004",
+    "name": "Lakeshore Realty",
+    "teamType": "TEAM",
+    "parentTeamId": null,
+    "managerUserId": "user_042",
+    "vertical": "REALTOR",
+    "memberCount": 1,
+    "createdAt": "2025-12-13T16:00:00Z"
+  },
+  {
+    "id": "team_010",
+    "tenantId": "tenant_005",
+    "name": "Cedar Grove Agents",
+    "teamType": "TEAM",
+    "parentTeamId": null,
+    "managerUserId": "user_050",
+    "vertical": "REALTOR",
+    "memberCount": 2,
+    "createdAt": "2025-12-22T16:00:00Z"
+  },
+  {
+    "id": "team_011",
+    "tenantId": "tenant_006",
+    "name": "Pinnacle Lending",
+    "teamType": "TEAM",
+    "parentTeamId": null,
+    "managerUserId": "user_060",
+    "vertical": "MORTGAGE",
+    "memberCount": 2,
+    "createdAt": "2025-12-31T16:00:00Z"
+  },
+  {
+    "id": "team_012",
+    "tenantId": "tenant_007",
+    "name": "Granite Lending",
+    "teamType": "TEAM",
+    "parentTeamId": null,
+    "managerUserId": "user_070",
+    "vertical": "MORTGAGE",
+    "memberCount": 2,
+    "createdAt": "2026-01-09T16:00:00Z"
+  }
+]

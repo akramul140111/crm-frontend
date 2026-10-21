@@ -1,0 +1,302 @@
+[
+  {
+    "id": "partner_log_001",
+    "partnerId": "partner_006",
+    "tenantId": "tenant_002",
+    "activityType": "LEAD_SUBMITTED",
+    "leadId": "lead_041",
+    "actorUserId": null,
+    "details": "Lead submitted via partner portal form",
+    "occurredAt": "2026-03-02T13:00:00Z"
+  },
+  {
+    "id": "partner_log_002",
+    "partnerId": "partner_007",
+    "tenantId": "tenant_003",
+    "activityType": "LEAD_SUBMITTED",
+    "leadId": "lead_019",
+    "actorUserId": null,
+    "details": "Lead submitted via partner portal form",
+    "occurredAt": "2026-04-15T13:00:00Z"
+  },
+  {
+    "id": "partner_log_003",
+    "partnerId": "partner_006",
+    "tenantId": "tenant_002",
+    "activityType": "STAGE_NOTIFICATION_SENT",
+    "leadId": "lead_041",
+    "actorUserId": null,
+    "details": "Partner notified of pipeline stage change",
+    "occurredAt": "2026-05-23T09:02:00Z"
+  },
+  {
+    "id": "partner_log_004",
+    "partnerId": "partner_006",
+    "tenantId": "tenant_002",
+    "activityType": "FEE_PAID",
+    "leadId": null,
+    "actorUserId": "user_020",
+    "details": "Referral fee 3200 USD paid",
+    "occurredAt": "2026-06-05T15:00:00Z"
+  },
+  {
+    "id": "partner_log_005",
+    "partnerId": "partner_002",
+    "tenantId": "tenant_001",
+    "activityType": "LEAD_SUBMITTED",
+    "leadId": "lead_005",
+    "actorUserId": null,
+    "details": "Lead submitted via partner portal form",
+    "occurredAt": "2026-06-12T13:00:00Z"
+  },
+  {
+    "id": "partner_log_006",
+    "partnerId": "partner_005",
+    "tenantId": "tenant_002",
+    "activityType": "LEAD_SUBMITTED",
+    "leadId": "lead_028",
+    "actorUserId": null,
+    "details": "Lead submitted via partner portal form",
+    "occurredAt": "2026-06-20T13:00:00Z"
+  },
+  {
+    "id": "partner_log_007",
+    "partnerId": "partner_007",
+    "tenantId": "tenant_003",
+    "activityType": "STAGE_NOTIFICATION_SENT",
+    "leadId": "lead_019",
+    "actorUserId": null,
+    "details": "Partner notified of pipeline stage change",
+    "occurredAt": "2026-07-01T09:02:00Z"
+  },
+  {
+    "id": "partner_log_008",
+    "partnerId": "partner_003",
+    "tenantId": "tenant_001",
+    "activityType": "LEAD_SUBMITTED",
+    "leadId": "lead_010",
+    "actorUserId": null,
+    "details": "Lead submitted via partner portal form",
+    "occurredAt": "2026-07-15T13:00:00Z"
+  },
+  {
+    "id": "partner_log_009",
+    "partnerId": "partner_007",
+    "tenantId": "tenant_003",
+    "activityType": "FEE_PAID",
+    "leadId": null,
+    "actorUserId": "user_031",
+    "details": "Referral fee 300 USD paid",
+    "occurredAt": "2026-07-15T15:00:00Z"
+  },
+  {
+    "id": "partner_log_010",
+    "partnerId": "partner_003",
+    "tenantId": "tenant_001",
+    "activityType": "STAGE_NOTIFICATION_SENT",
+    "leadId": "lead_010",
+    "actorUserId": null,
+    "details": "Partner notified of pipeline stage change",
+    "occurredAt": "2026-07-22T15:02:00Z"
+  },
+  {
+    "id": "partner_log_011",
+    "partnerId": "partner_001",
+    "tenantId": "tenant_001",
+    "activityType": "LEAD_SUBMITTED",
+    "leadId": "lead_003",
+    "actorUserId": null,
+    "details": "Lead submitted via partner portal form",
+    "occurredAt": "2026-08-04T13:00:00Z"
+  },
+  {
+    "id": "partner_log_012",
+    "partnerId": "partner_002",
+    "tenantId": "tenant_001",
+    "activityType": "STAGE_NOTIFICATION_SENT",
+    "leadId": "lead_005",
+    "actorUserId": null,
+    "details": "Partner notified of pipeline stage change",
+    "occurredAt": "2026-08-15T09:02:00Z"
+  },
+  {
+    "id": "partner_log_013",
+    "partnerId": "partner_005",
+    "tenantId": "tenant_002",
+    "activityType": "STAGE_NOTIFICATION_SENT",
+    "leadId": "lead_028",
+    "actorUserId": null,
+    "details": "Partner notified of pipeline stage change",
+    "occurredAt": "2026-08-22T09:02:00Z"
+  },
+  {
+    "id": "partner_log_014",
+    "partnerId": "partner_007",
+    "tenantId": "tenant_003",
+    "activityType": "LEAD_SUBMITTED",
+    "leadId": "lead_016",
+    "actorUserId": null,
+    "details": "Lead submitted via partner portal form",
+    "occurredAt": "2026-08-27T13:00:00Z"
+  },
+  {
+    "id": "partner_log_015",
+    "partnerId": "partner_002",
+    "tenantId": "tenant_001",
+    "activityType": "FEE_PAID",
+    "leadId": null,
+    "actorUserId": "user_012",
+    "details": "Referral fee 770 USD paid",
+    "occurredAt": "2026-08-28T15:00:00Z"
+  },
+  {
+    "id": "partner_log_016",
+    "partnerId": "partner_002",
+    "tenantId": "tenant_001",
+    "activityType": "NOTE_ADDED",
+    "leadId": null,
+    "actorUserId": "user_012",
+    "details": "Internal note: wants monthly production recap",
+    "occurredAt": "2026-09-02T18:00:00Z"
+  },
+  {
+    "id": "partner_log_017",
+    "partnerId": "partner_005",
+    "tenantId": "tenant_002",
+    "activityType": "LEAD_SUBMITTED",
+    "leadId": "lead_033",
+    "actorUserId": null,
+    "details": "Lead submitted via partner portal form",
+    "occurredAt": "2026-09-05T13:00:00Z"
+  },
+  {
+    "id": "partner_log_018",
+    "partnerId": "partner_004",
+    "tenantId": "tenant_001",
+    "activityType": "STATUS_CHANGED",
+    "leadId": null,
+    "actorUserId": "user_010",
+    "details": "Status ACTIVE -> SUSPENDED",
+    "occurredAt": "2026-09-12T16:00:00Z"
+  },
+  {
+    "id": "partner_log_019",
+    "partnerId": "partner_004",
+    "tenantId": "tenant_001",
+    "activityType": "PORTAL_ACCESS_REVOKED",
+    "leadId": null,
+    "actorUserId": "user_010",
+    "details": "Portal login revoked by admin",
+    "occurredAt": "2026-09-12T16:01:00Z"
+  },
+  {
+    "id": "partner_log_020",
+    "partnerId": "partner_006",
+    "tenantId": "tenant_002",
+    "activityType": "LEAD_SUBMITTED",
+    "leadId": "lead_031",
+    "actorUserId": null,
+    "details": "Lead submitted via partner portal form",
+    "occurredAt": "2026-09-14T13:00:00Z"
+  },
+  {
+    "id": "partner_log_021",
+    "partnerId": "partner_001",
+    "tenantId": "tenant_001",
+    "activityType": "STAGE_NOTIFICATION_SENT",
+    "leadId": "lead_003",
+    "actorUserId": null,
+    "details": "Partner notified of pipeline stage change",
+    "occurredAt": "2026-10-01T15:02:00Z"
+  },
+  {
+    "id": "partner_log_022",
+    "partnerId": "partner_007",
+    "tenantId": "tenant_003",
+    "activityType": "STAGE_NOTIFICATION_SENT",
+    "leadId": "lead_016",
+    "actorUserId": null,
+    "details": "Partner notified of pipeline stage change",
+    "occurredAt": "2026-10-07T15:02:00Z"
+  },
+  {
+    "id": "partner_log_023",
+    "partnerId": "partner_007",
+    "tenantId": "tenant_003",
+    "activityType": "LOGIN",
+    "leadId": null,
+    "actorUserId": null,
+    "details": "Partner portal login",
+    "occurredAt": "2026-10-07T17:30:00Z"
+  },
+  {
+    "id": "partner_log_024",
+    "partnerId": "partner_005",
+    "tenantId": "tenant_002",
+    "activityType": "STAGE_NOTIFICATION_SENT",
+    "leadId": "lead_033",
+    "actorUserId": null,
+    "details": "Partner notified of pipeline stage change",
+    "occurredAt": "2026-10-09T15:02:00Z"
+  },
+  {
+    "id": "partner_log_025",
+    "partnerId": "partner_006",
+    "tenantId": "tenant_002",
+    "activityType": "LOGIN",
+    "leadId": null,
+    "actorUserId": null,
+    "details": "Partner portal login",
+    "occurredAt": "2026-10-09T17:30:00Z"
+  },
+  {
+    "id": "partner_log_026",
+    "partnerId": "partner_006",
+    "tenantId": "tenant_002",
+    "activityType": "STAGE_NOTIFICATION_SENT",
+    "leadId": "lead_031",
+    "actorUserId": null,
+    "details": "Partner notified of pipeline stage change",
+    "occurredAt": "2026-10-11T15:02:00Z"
+  },
+  {
+    "id": "partner_log_027",
+    "partnerId": "partner_005",
+    "tenantId": "tenant_002",
+    "activityType": "LOGIN",
+    "leadId": null,
+    "actorUserId": null,
+    "details": "Partner portal login",
+    "occurredAt": "2026-10-11T17:30:00Z"
+  },
+  {
+    "id": "partner_log_028",
+    "partnerId": "partner_003",
+    "tenantId": "tenant_001",
+    "activityType": "LOGIN",
+    "leadId": null,
+    "actorUserId": null,
+    "details": "Partner portal login",
+    "occurredAt": "2026-10-15T17:30:00Z"
+  },
+  {
+    "id": "partner_log_029",
+    "partnerId": "partner_002",
+    "tenantId": "tenant_001",
+    "activityType": "LOGIN",
+    "leadId": null,
+    "actorUserId": null,
+    "details": "Partner portal login",
+    "occurredAt": "2026-10-17T17:30:00Z"
+  },
+  {
+    "id": "partner_log_030",
+    "partnerId": "partner_001",
+    "tenantId": "tenant_001",
+    "activityType": "LOGIN",
+    "leadId": null,
+    "actorUserId": null,
+    "details": "Partner portal login",
+    "occurredAt": "2026-10-19T17:30:00Z"
+  }
+]

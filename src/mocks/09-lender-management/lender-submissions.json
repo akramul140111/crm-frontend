@@ -1,0 +1,86 @@
+[
+  {
+    "id": "lender_submission_001",
+    "loanId": "loan_001",
+    "tenantId": "tenant_001",
+    "lenderId": "lender_002",
+    "submittedByUserId": "user_014",
+    "submittedAt": "2026-10-02T16:00:00Z",
+    "outcome": "PENDING",
+    "respondedAt": null,
+    "turnaroundDays": null,
+    "notes": null
+  },
+  {
+    "id": "lender_submission_002",
+    "loanId": "loan_002",
+    "tenantId": "tenant_001",
+    "lenderId": "lender_001",
+    "submittedByUserId": "user_014",
+    "submittedAt": "2026-09-12T16:00:00Z",
+    "outcome": "CONDITIONALLY_APPROVED",
+    "respondedAt": "2026-09-24T19:00:00Z",
+    "turnaroundDays": 12,
+    "notes": null
+  },
+  {
+    "id": "lender_submission_003",
+    "loanId": "loan_003",
+    "tenantId": "tenant_001",
+    "lenderId": "lender_004",
+    "submittedByUserId": "user_014",
+    "submittedAt": "2026-08-28T16:00:00Z",
+    "outcome": "APPROVED",
+    "respondedAt": "2026-09-08T19:00:00Z",
+    "turnaroundDays": 11,
+    "notes": null
+  },
+  {
+    "id": "lender_submission_004",
+    "loanId": "loan_005",
+    "tenantId": "tenant_001",
+    "lenderId": "lender_002",
+    "submittedByUserId": "user_014",
+    "submittedAt": "2026-06-30T16:00:00Z",
+    "outcome": "WITHDRAWN",
+    "respondedAt": "2026-07-02T19:00:00Z",
+    "turnaroundDays": 2,
+    "notes": "Withdrawn by processor - turn times exceeded closing date"
+  },
+  {
+    "id": "lender_submission_005",
+    "loanId": "loan_005",
+    "tenantId": "tenant_001",
+    "lenderId": "lender_003",
+    "submittedByUserId": "user_014",
+    "submittedAt": "2026-07-03T16:00:00Z",
+    "outcome": "APPROVED",
+    "respondedAt": "2026-07-15T19:00:00Z",
+    "turnaroundDays": 12,
+    "notes": null
+  },
+  {
+    "id": "lender_submission_006",
+    "loanId": "loan_012",
+    "tenantId": "tenant_004",
+    "lenderId": "lender_009",
+    "submittedByUserId": "user_043",
+    "submittedAt": "2026-10-08T16:00:00Z",
+    "outcome": "PENDING",
+    "respondedAt": null,
+    "turnaroundDays": null,
+    "notes": null
+  },
+  {
+    "id": "lender_submission_007",
+    "loanId": "loan_013",
+    "tenantId": "tenant_004",
+    "lenderId": "lender_007",
+    "submittedByUserId": "user_041",
+    "submittedAt": "2026-10-15T16:00:00Z",
+    "outcome": "PRE_APPROVAL_ISSUED",
+    "respondedAt": "2026-10-16T19:00:00Z",
+    "turnaroundDays": 1,
+    "notes": null
+  }
+]

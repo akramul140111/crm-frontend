@@ -1,0 +1,144 @@
+[
+  {
+    "id": "ai_memory_001",
+    "tenantId": "tenant_001",
+    "contactId": "contact_001",
+    "summary": "Context for borrower (purchase): prefers sms, responsive in afternoons; 6 logged interactions.",
+    "channelsCovered": ["CALL", "EMAIL", "SMS"],
+    "sourceCommunicationIds": [
+      "communication_001",
+      "communication_002",
+      "communication_003",
+      "communication_004",
+      "communication_005",
+      "communication_006"
+    ],
+    "preferredChannelDetected": "SMS",
+    "lastUpdatedAt": "2026-10-08T16:00:00Z"
+  },
+  {
+    "id": "ai_memory_002",
+    "tenantId": "tenant_001",
+    "contactId": "contact_003",
+    "summary": "Context for borrower (refinance): prefers email, responsive in afternoons; 7 logged interactions.",
+    "channelsCovered": ["CALL", "EMAIL", "SMS"],
+    "sourceCommunicationIds": [
+      "communication_007",
+      "communication_008",
+      "communication_009",
+      "communication_010",
+      "communication_011",
+      "communication_012",
+      "communication_213"
+    ],
+    "preferredChannelDetected": "EMAIL",
+    "lastUpdatedAt": "2026-10-18T02:10:00Z"
+  },
+  {
+    "id": "ai_memory_003",
+    "tenantId": "tenant_001",
+    "contactId": "contact_011",
+    "summary": "Context for borrower (rate_shop): prefers call, responsive in afternoons; 5 logged interactions.",
+    "channelsCovered": ["CALL", "EMAIL", "SMS"],
+    "sourceCommunicationIds": [
+      "communication_045",
+      "communication_046",
+      "communication_047",
+      "communication_048",
+      "communication_215"
+    ],
+    "preferredChannelDetected": "CALL",
+    "lastUpdatedAt": "2026-10-17T17:00:00Z"
+  },
+  {
+    "id": "ai_memory_004",
+    "tenantId": "tenant_003",
+    "contactId": "contact_017",
+    "summary": "Context for borrower (purchase): prefers sms, responsive in afternoons; 6 logged interactions.",
+    "channelsCovered": ["CALL", "EMAIL", "SMS"],
+    "sourceCommunicationIds": [
+      "communication_064",
+      "communication_065",
+      "communication_066",
+      "communication_067",
+      "communication_068",
+      "communication_069"
+    ],
+    "preferredChannelDetected": "SMS",
+    "lastUpdatedAt": "2026-10-07T16:00:00Z"
+  },
+  {
+    "id": "ai_memory_005",
+    "tenantId": "tenant_002",
+    "contactId": "contact_031",
+    "summary": "Context for buyer (purchase): prefers email, responsive in afternoons; 6 logged interactions.",
+    "channelsCovered": ["CALL", "EMAIL", "SMS"],
+    "sourceCommunicationIds": [
+      "communication_110",
+      "communication_111",
+      "communication_112",
+      "communication_113",
+      "communication_114",
+      "communication_115"
+    ],
+    "preferredChannelDetected": "EMAIL",
+    "lastUpdatedAt": "2026-09-30T19:00:00Z"
+  },
+  {
+    "id": "ai_memory_006",
+    "tenantId": "tenant_002",
+    "contactId": "contact_033",
+    "summary": "Context for buyer (purchase): prefers call, responsive in afternoons; 6 logged interactions.",
+    "channelsCovered": ["CALL", "EMAIL", "SMS"],
+    "sourceCommunicationIds": [
+      "communication_116",
+      "communication_117",
+      "communication_118",
+      "communication_119",
+      "communication_120",
+      "communication_121"
+    ],
+    "preferredChannelDetected": "CALL",
+    "lastUpdatedAt": "2026-09-18T21:00:00Z"
+  },
+  {
+    "id": "ai_memory_007",
+    "tenantId": "tenant_002",
+    "contactId": "contact_036",
+    "summary": "Context for seller (sell): prefers sms, responsive in afternoons; 6 logged interactions.",
+    "channelsCovered": ["CALL", "EMAIL", "SMS"],
+    "sourceCommunicationIds": [
+      "communication_128",
+      "communication_129",
+      "communication_130",
+      "communication_131",
+      "communication_132",
+      "communication_133"
+    ],
+    "preferredChannelDetected": "SMS",
+    "lastUpdatedAt": "2026-10-10T16:00:00Z"
+  },
+  {
+    "id": "ai_memory_008",
+    "tenantId": "tenant_004",
+    "contactId": "contact_027",
+    "summary": "Context for borrower (purchase): prefers email, responsive in afternoons; 12 logged interactions.",
+    "channelsCovered": ["CALL", "EMAIL", "SMS"],
+    "sourceCommunicationIds": [
+      "communication_092",
+      "communication_093",
+      "communication_094",
+      "communication_095",
+      "communication_096",
+      "communication_097",
+      "communication_197",
+      "communication_198",
+      "communication_199",
+      "communication_200",
+      "communication_201",
+      "communication_202"
+    ],
+    "preferredChannelDetected": "EMAIL",
+    "lastUpdatedAt": "2026-10-13T16:00:00Z"
+  }
+]

@@ -1,0 +1,1280 @@
+[
+  {
+    "id": "audit_001",
+    "tenantId": "tenant_001",
+    "actorType": "USER",
+    "actorUserId": "user_014",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "LENDER_ASSIGNED",
+    "entityType": "MORTGAGE_LOAN",
+    "entityId": "loan_001",
+    "changes": [
+      {
+        "field": "assignedLenderId",
+        "oldValue": null,
+        "newValue": "lender_002"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-09-18T16:00:00Z",
+    "category": "USER_ACTION"
+  },
+  {
+    "id": "audit_002",
+    "tenantId": "tenant_001",
+    "actorType": "USER",
+    "actorUserId": "user_014",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "LENDER_ASSIGNED",
+    "entityType": "MORTGAGE_LOAN",
+    "entityId": "loan_002",
+    "changes": [
+      {
+        "field": "assignedLenderId",
+        "oldValue": null,
+        "newValue": "lender_001"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-09-04T16:00:00Z",
+    "category": "USER_ACTION"
+  },
+  {
+    "id": "audit_003",
+    "tenantId": "tenant_001",
+    "actorType": "USER",
+    "actorUserId": "user_014",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "LENDER_ASSIGNED",
+    "entityType": "MORTGAGE_LOAN",
+    "entityId": "loan_003",
+    "changes": [
+      {
+        "field": "assignedLenderId",
+        "oldValue": null,
+        "newValue": "lender_004"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-08-20T16:00:00Z",
+    "category": "USER_ACTION"
+  },
+  {
+    "id": "audit_004",
+    "tenantId": "tenant_001",
+    "actorType": "USER",
+    "actorUserId": "user_014",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "LENDER_ASSIGNED",
+    "entityType": "MORTGAGE_LOAN",
+    "entityId": "loan_005",
+    "changes": [
+      {
+        "field": "assignedLenderId",
+        "oldValue": null,
+        "newValue": "lender_003"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-06-30T16:00:00Z",
+    "category": "USER_ACTION"
+  },
+  {
+    "id": "audit_005",
+    "tenantId": "tenant_004",
+    "actorType": "USER",
+    "actorUserId": "user_043",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "LENDER_ASSIGNED",
+    "entityType": "MORTGAGE_LOAN",
+    "entityId": "loan_012",
+    "changes": [
+      {
+        "field": "assignedLenderId",
+        "oldValue": null,
+        "newValue": "lender_009"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-10-09T16:00:00Z",
+    "category": "USER_ACTION"
+  },
+  {
+    "id": "audit_006",
+    "tenantId": "tenant_001",
+    "actorType": "USER",
+    "actorUserId": "user_014",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "LENDER_MATCH_REMOVED",
+    "entityType": "MORTGAGE_LOAN",
+    "entityId": "loan_001",
+    "changes": [
+      {
+        "field": "lenderShortlist",
+        "oldValue": "lender_005",
+        "newValue": null
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-09-20T15:30:00Z",
+    "category": "USER_ACTION"
+  },
+  {
+    "id": "audit_007",
+    "tenantId": "tenant_001",
+    "actorType": "PORTAL_ACCOUNT",
+    "actorUserId": null,
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "DOCUMENT_UPLOADED",
+    "entityType": "LOAN_DOCUMENT",
+    "entityId": "loan_document_001",
+    "changes": [
+      {
+        "field": "status",
+        "oldValue": "REQUESTED",
+        "newValue": "UPLOADED"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-09-11T06:00:00Z",
+    "category": "USER_ACTION"
+  },
+  {
+    "id": "audit_008",
+    "tenantId": "tenant_001",
+    "actorType": "PORTAL_ACCOUNT",
+    "actorUserId": null,
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "DOCUMENT_UPLOADED",
+    "entityType": "LOAN_DOCUMENT",
+    "entityId": "loan_document_002",
+    "changes": [
+      {
+        "field": "status",
+        "oldValue": "REQUESTED",
+        "newValue": "UPLOADED"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-09-11T15:00:00Z",
+    "category": "USER_ACTION"
+  },
+  {
+    "id": "audit_009",
+    "tenantId": "tenant_001",
+    "actorType": "PORTAL_ACCOUNT",
+    "actorUserId": null,
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "DOCUMENT_UPLOADED",
+    "entityType": "LOAN_DOCUMENT",
+    "entityId": "loan_document_003",
+    "changes": [
+      {
+        "field": "status",
+        "oldValue": "REQUESTED",
+        "newValue": "UPLOADED"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-09-12T00:00:00Z",
+    "category": "USER_ACTION"
+  },
+  {
+    "id": "audit_010",
+    "tenantId": "tenant_001",
+    "actorType": "PORTAL_ACCOUNT",
+    "actorUserId": null,
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "DOCUMENT_UPLOADED",
+    "entityType": "LOAN_DOCUMENT",
+    "entityId": "loan_document_005",
+    "changes": [
+      {
+        "field": "status",
+        "oldValue": "REQUESTED",
+        "newValue": "UPLOADED"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-09-10T21:00:00Z",
+    "category": "USER_ACTION"
+  },
+  {
+    "id": "audit_011",
+    "tenantId": "tenant_001",
+    "actorType": "PORTAL_ACCOUNT",
+    "actorUserId": null,
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "DOCUMENT_UPLOADED",
+    "entityType": "LOAN_DOCUMENT",
+    "entityId": "loan_document_006",
+    "changes": [
+      {
+        "field": "status",
+        "oldValue": "REQUESTED",
+        "newValue": "UPLOADED"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-09-11T06:00:00Z",
+    "category": "USER_ACTION"
+  },
+  {
+    "id": "audit_012",
+    "tenantId": "tenant_001",
+    "actorType": "USER",
+    "actorUserId": "user_014",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "DOCUMENT_UPLOADED",
+    "entityType": "LOAN_DOCUMENT",
+    "entityId": "loan_document_007",
+    "changes": [
+      {
+        "field": "status",
+        "oldValue": "REQUESTED",
+        "newValue": "UPLOADED"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-09-11T15:00:00Z",
+    "category": "USER_ACTION"
+  },
+  {
+    "id": "audit_013",
+    "tenantId": "tenant_001",
+    "actorType": "USER",
+    "actorUserId": "user_014",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "DOCUMENT_UPLOADED",
+    "entityType": "LOAN_DOCUMENT",
+    "entityId": "loan_document_008",
+    "changes": [
+      {
+        "field": "status",
+        "oldValue": "REQUESTED",
+        "newValue": "UPLOADED"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-09-12T00:00:00Z",
+    "category": "USER_ACTION"
+  },
+  {
+    "id": "audit_014",
+    "tenantId": "tenant_001",
+    "actorType": "PORTAL_ACCOUNT",
+    "actorUserId": null,
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "DOCUMENT_UPLOADED",
+    "entityType": "LOAN_DOCUMENT",
+    "entityId": "loan_document_126",
+    "changes": [
+      {
+        "field": "status",
+        "oldValue": "REQUESTED",
+        "newValue": "UPLOADED"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-10-19T22:15:00Z",
+    "category": "USER_ACTION"
+  },
+  {
+    "id": "audit_015",
+    "tenantId": "tenant_001",
+    "actorType": "USER",
+    "actorUserId": "user_014",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "LOAN_STATUS_CHANGED",
+    "entityType": "MORTGAGE_LOAN",
+    "entityId": "loan_003",
+    "changes": [
+      {
+        "field": "status",
+        "oldValue": "UNDERWRITING",
+        "newValue": "CLEAR_TO_CLOSE"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-10-16T19:35:00Z",
+    "category": "USER_ACTION"
+  },
+  {
+    "id": "audit_016",
+    "tenantId": "tenant_003",
+    "actorType": "USER",
+    "actorUserId": "user_034",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "LOAN_STATUS_CHANGED",
+    "entityType": "MORTGAGE_LOAN",
+    "entityId": "loan_009",
+    "changes": [
+      {
+        "field": "status",
+        "oldValue": "UNDERWRITING",
+        "newValue": "SUSPENDED"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-10-08T19:35:00Z",
+    "category": "USER_ACTION"
+  },
+  {
+    "id": "audit_017",
+    "tenantId": "tenant_003",
+    "actorType": "USER",
+    "actorUserId": "user_033",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "LOAN_STATUS_CHANGED",
+    "entityType": "MORTGAGE_LOAN",
+    "entityId": "loan_010",
+    "changes": [
+      {
+        "field": "status",
+        "oldValue": "UNDERWRITING",
+        "newValue": "DENIED"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-09-25T19:00:00Z",
+    "category": "USER_ACTION"
+  },
+  {
+    "id": "audit_018",
+    "tenantId": "tenant_002",
+    "actorType": "USER",
+    "actorUserId": "user_022",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "TRANSACTION_CANCELLED",
+    "entityType": "TRANSACTION",
+    "entityId": "transaction_006",
+    "changes": [
+      {
+        "field": "status",
+        "oldValue": "UNDER_CONTRACT",
+        "newValue": "CANCELLED"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-09-18T21:00:00Z",
+    "category": "USER_ACTION"
+  },
+  {
+    "id": "audit_019",
+    "tenantId": "tenant_002",
+    "actorType": "USER",
+    "actorUserId": "user_021",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "OFFER_ACCEPTED",
+    "entityType": "OFFER",
+    "entityId": "offer_002",
+    "changes": [
+      {
+        "field": "status",
+        "oldValue": "COUNTERED",
+        "newValue": "ACCEPTED"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-10-04T15:00:00Z",
+    "category": "USER_ACTION"
+  },
+  {
+    "id": "audit_020",
+    "tenantId": "tenant_002",
+    "actorType": "USER",
+    "actorUserId": "user_021",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "LISTING_PRICE_CHANGED",
+    "entityType": "LISTING",
+    "entityId": "listing_007",
+    "changes": [
+      {
+        "field": "listPrice",
+        "oldValue": 469000,
+        "newValue": 459000
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-09-22T15:00:00Z",
+    "category": "USER_ACTION"
+  },
+  {
+    "id": "audit_021",
+    "tenantId": "tenant_001",
+    "actorType": "USER",
+    "actorUserId": "user_010",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "PORTAL_ACCESS_REVOKED",
+    "entityType": "PORTAL_ACCOUNT",
+    "entityId": "portal_account_036",
+    "changes": [
+      {
+        "field": "status",
+        "oldValue": "ACTIVE",
+        "newValue": "REVOKED"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-09-12T16:01:00Z",
+    "category": "USER_ACTION"
+  },
+  {
+    "id": "audit_022",
+    "tenantId": "tenant_001",
+    "actorType": "USER",
+    "actorUserId": "user_010",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "PIPELINE_UPDATED",
+    "entityType": "PIPELINE",
+    "entityId": "pipeline_005",
+    "changes": [
+      {
+        "field": "stage.Underwriting.slaDays",
+        "oldValue": 5,
+        "newValue": 7
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-05-03T16:00:00Z",
+    "category": "CONFIGURATION"
+  },
+  {
+    "id": "audit_023",
+    "tenantId": null,
+    "actorType": "USER",
+    "actorUserId": "user_004",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "PIPELINE_LOCKED",
+    "entityType": "PIPELINE",
+    "entityId": "pipeline_004",
+    "changes": [
+      {
+        "field": "isLocked",
+        "oldValue": false,
+        "newValue": true
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-02-11T16:00:00Z",
+    "category": "CONFIGURATION"
+  },
+  {
+    "id": "audit_024",
+    "tenantId": "tenant_007",
+    "actorType": "SYSTEM",
+    "actorUserId": null,
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "WALLET_AUTO_LOCKED",
+    "entityType": "USAGE_WALLET",
+    "entityId": "wallet_019",
+    "changes": [
+      {
+        "field": "isAutoLocked",
+        "oldValue": false,
+        "newValue": true
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-10-08T04:00:00Z",
+    "category": "FINANCIAL"
+  },
+  {
+    "id": "audit_025",
+    "tenantId": "tenant_007",
+    "actorType": "SYSTEM",
+    "actorUserId": null,
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "TENANT_SUSPENDED",
+    "entityType": "TENANT",
+    "entityId": "tenant_007",
+    "changes": [
+      {
+        "field": "status",
+        "oldValue": "ACTIVE",
+        "newValue": "SUSPENDED"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-10-08T04:00:00Z",
+    "category": "FINANCIAL"
+  },
+  {
+    "id": "audit_026",
+    "tenantId": "tenant_006",
+    "actorType": "USER",
+    "actorUserId": "user_005",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "PLAN_DOWNGRADED",
+    "entityType": "SUBSCRIPTION",
+    "entityId": "subscription_007",
+    "changes": [
+      {
+        "field": "planId",
+        "oldValue": "plan_gold",
+        "newValue": "plan_bronze"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-08-20T15:00:00Z",
+    "category": "FINANCIAL"
+  },
+  {
+    "id": "audit_027",
+    "tenantId": "tenant_001",
+    "actorType": "USER",
+    "actorUserId": "user_003",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "PAYMENT_REFUNDED",
+    "entityType": "PAYMENT",
+    "entityId": "payment_005",
+    "changes": [
+      {
+        "field": "status",
+        "oldValue": null,
+        "newValue": "SUCCEEDED"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-09-03T15:00:00Z",
+    "category": "FINANCIAL"
+  },
+  {
+    "id": "audit_028",
+    "tenantId": "tenant_002",
+    "actorType": "SYSTEM",
+    "actorUserId": null,
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "ACCOUNT_LOCKED",
+    "entityType": "AUTH_CREDENTIAL",
+    "entityId": "auth_credential_059",
+    "changes": [
+      {
+        "field": "status",
+        "oldValue": "ACTIVE",
+        "newValue": "LOCKED"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-10-20T15:48:00Z",
+    "category": "SECURITY"
+  },
+  {
+    "id": "audit_029",
+    "tenantId": "tenant_001",
+    "actorType": "USER",
+    "actorUserId": "user_013",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "PASSWORD_RESET_COMPLETED",
+    "entityType": "AUTH_CREDENTIAL",
+    "entityId": "auth_credential_011",
+    "changes": [
+      {
+        "field": "passwordUpdatedAt",
+        "oldValue": null,
+        "newValue": "2026-10-18T17:05:00Z"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-10-18T17:05:00Z",
+    "category": "SECURITY"
+  },
+  {
+    "id": "audit_030",
+    "tenantId": "tenant_003",
+    "actorType": "PORTAL_ACCOUNT",
+    "actorUserId": null,
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "PASSWORD_RESET_COMPLETED",
+    "entityType": "AUTH_CREDENTIAL",
+    "entityId": "auth_credential_046",
+    "changes": [
+      {
+        "field": "passwordUpdatedAt",
+        "oldValue": null,
+        "newValue": "2026-09-30T01:16:00Z"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-09-30T01:16:00Z",
+    "category": "SECURITY"
+  },
+  {
+    "id": "audit_031",
+    "tenantId": "tenant_006",
+    "actorType": "USER",
+    "actorUserId": "user_061",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "PASSWORD_RESET_COMPLETED",
+    "entityType": "AUTH_CREDENTIAL",
+    "entityId": "auth_credential_033",
+    "changes": [
+      {
+        "field": "passwordUpdatedAt",
+        "oldValue": null,
+        "newValue": "2026-10-02T18:40:00Z"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-10-02T18:40:00Z",
+    "category": "SECURITY"
+  },
+  {
+    "id": "audit_032",
+    "tenantId": "tenant_004",
+    "actorType": "USER",
+    "actorUserId": "user_040",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "PASSWORD_RESET_INITIATED",
+    "entityType": "AUTH_CREDENTIAL",
+    "entityId": "auth_credential_029",
+    "changes": [
+      {
+        "field": "mustChangePassword",
+        "oldValue": false,
+        "newValue": true
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-10-19T15:00:00Z",
+    "category": "SECURITY"
+  },
+  {
+    "id": "audit_033",
+    "tenantId": "tenant_001",
+    "actorType": "USER",
+    "actorUserId": "user_012",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "MFA_FACTOR_REVOKED",
+    "entityType": "MFA_FACTOR",
+    "entityId": "mfa_factor_019",
+    "changes": [
+      {
+        "field": "status",
+        "oldValue": "ACTIVE",
+        "newValue": "REVOKED"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-05-04T15:00:00Z",
+    "category": "SECURITY"
+  },
+  {
+    "id": "audit_034",
+    "tenantId": "tenant_001",
+    "actorType": "USER",
+    "actorUserId": "user_010",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "TRUSTED_DEVICE_REVOKED",
+    "entityType": "TRUSTED_DEVICE",
+    "entityId": "trusted_device_060",
+    "changes": [
+      {
+        "field": "status",
+        "oldValue": "ACTIVE",
+        "newValue": "REVOKED"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-10-20T09:42:00Z",
+    "category": "SECURITY"
+  },
+  {
+    "id": "audit_035",
+    "tenantId": "tenant_001",
+    "actorType": "USER",
+    "actorUserId": "user_010",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "SSO_CONFIGURATION_UPDATED",
+    "entityType": "SSO_CONFIGURATION",
+    "entityId": "sso_config_001",
+    "changes": [
+      {
+        "field": "status",
+        "oldValue": null,
+        "newValue": "ACTIVE"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-03-10T15:30:00Z",
+    "category": "CONFIGURATION"
+  },
+  {
+    "id": "audit_036",
+    "tenantId": "tenant_003",
+    "actorType": "USER",
+    "actorUserId": "user_030",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "SSO_CONFIGURATION_UPDATED",
+    "entityType": "SSO_CONFIGURATION",
+    "entityId": "sso_config_002",
+    "changes": [
+      {
+        "field": "status",
+        "oldValue": null,
+        "newValue": "ACTIVE"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-02-20T15:30:00Z",
+    "category": "CONFIGURATION"
+  },
+  {
+    "id": "audit_037",
+    "tenantId": "tenant_002",
+    "actorType": "USER",
+    "actorUserId": "user_020",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "SSO_CONFIGURATION_UPDATED",
+    "entityType": "SSO_CONFIGURATION",
+    "entityId": "sso_config_003",
+    "changes": [
+      {
+        "field": "status",
+        "oldValue": null,
+        "newValue": "DRAFT"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-10-12T15:30:00Z",
+    "category": "CONFIGURATION"
+  },
+  {
+    "id": "audit_038",
+    "tenantId": "tenant_001",
+    "actorType": "USER",
+    "actorUserId": "user_001",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": "impersonation_001",
+    "action": "IMPERSONATION_STARTED",
+    "entityType": "USER",
+    "entityId": "user_014",
+    "changes": [],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-10-14T15:02:00Z",
+    "category": "SECURITY"
+  },
+  {
+    "id": "audit_039",
+    "tenantId": "tenant_001",
+    "actorType": "USER",
+    "actorUserId": "user_001",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": "impersonation_001",
+    "action": "IMPERSONATION_ENDED",
+    "entityType": "USER",
+    "entityId": "user_014",
+    "changes": [],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-10-14T15:24:00Z",
+    "category": "SECURITY"
+  },
+  {
+    "id": "audit_040",
+    "tenantId": "tenant_002",
+    "actorType": "USER",
+    "actorUserId": "user_002",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": "impersonation_002",
+    "action": "IMPERSONATION_STARTED",
+    "entityType": "USER",
+    "entityId": "user_022",
+    "changes": [],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-10-16T17:40:00Z",
+    "category": "SECURITY"
+  },
+  {
+    "id": "audit_041",
+    "tenantId": "tenant_002",
+    "actorType": "USER",
+    "actorUserId": "user_002",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": "impersonation_002",
+    "action": "IMPERSONATION_ENDED",
+    "entityType": "USER",
+    "entityId": "user_022",
+    "changes": [],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-10-16T17:55:00Z",
+    "category": "SECURITY"
+  },
+  {
+    "id": "audit_042",
+    "tenantId": "tenant_003",
+    "actorType": "USER",
+    "actorUserId": "user_001",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": "impersonation_003",
+    "action": "IMPERSONATION_STARTED",
+    "entityType": "USER",
+    "entityId": "user_031",
+    "changes": [],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-09-29T13:10:00Z",
+    "category": "SECURITY"
+  },
+  {
+    "id": "audit_043",
+    "tenantId": "tenant_003",
+    "actorType": "USER",
+    "actorUserId": "user_001",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": "impersonation_003",
+    "action": "IMPERSONATION_ENDED",
+    "entityType": "USER",
+    "entityId": "user_031",
+    "changes": [],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-09-29T13:19:00Z",
+    "category": "SECURITY"
+  },
+  {
+    "id": "audit_044",
+    "tenantId": "tenant_006",
+    "actorType": "USER",
+    "actorUserId": "user_002",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": "impersonation_004",
+    "action": "IMPERSONATION_STARTED",
+    "entityType": "USER",
+    "entityId": "user_061",
+    "changes": [],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-10-02T19:25:00Z",
+    "category": "SECURITY"
+  },
+  {
+    "id": "audit_045",
+    "tenantId": "tenant_006",
+    "actorType": "USER",
+    "actorUserId": "user_002",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": "impersonation_004",
+    "action": "IMPERSONATION_ENDED",
+    "entityType": "USER",
+    "entityId": "user_061",
+    "changes": [],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-10-02T19:56:00Z",
+    "category": "SECURITY"
+  },
+  {
+    "id": "audit_046",
+    "tenantId": "tenant_004",
+    "actorType": "USER",
+    "actorUserId": "user_001",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": "impersonation_005",
+    "action": "IMPERSONATION_STARTED",
+    "entityType": "USER",
+    "entityId": "user_042",
+    "changes": [],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-10-20T14:50:00Z",
+    "category": "SECURITY"
+  },
+  {
+    "id": "audit_047",
+    "tenantId": "tenant_001",
+    "actorType": "USER",
+    "actorUserId": "user_014",
+    "impersonatedByUserId": "user_001",
+    "impersonationSessionId": "impersonation_001",
+    "action": "CHECKLIST_REFRESHED",
+    "entityType": "MORTGAGE_LOAN",
+    "entityId": "loan_001",
+    "changes": [],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-10-14T15:07:00Z",
+    "category": "USER_ACTION"
+  },
+  {
+    "id": "audit_048",
+    "tenantId": null,
+    "actorType": "USER",
+    "actorUserId": "user_002",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "PLATFORM_SETTING_UPDATED",
+    "entityType": "PLATFORM_SETTING",
+    "entityId": "platform_setting_001",
+    "changes": [
+      {
+        "field": "mfa.requiredForAdmins",
+        "oldValue": null,
+        "newValue": true
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-02-01T16:30:00Z",
+    "category": "CONFIGURATION"
+  },
+  {
+    "id": "audit_049",
+    "tenantId": null,
+    "actorType": "USER",
+    "actorUserId": "user_001",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "PLATFORM_SETTING_UPDATED",
+    "entityType": "PLATFORM_SETTING",
+    "entityId": "platform_setting_002",
+    "changes": [
+      {
+        "field": "session.idleTimeoutMinutes",
+        "oldValue": null,
+        "newValue": 30
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-02-10T16:30:00Z",
+    "category": "CONFIGURATION"
+  },
+  {
+    "id": "audit_050",
+    "tenantId": null,
+    "actorType": "USER",
+    "actorUserId": "user_001",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "PLATFORM_SETTING_UPDATED",
+    "entityType": "PLATFORM_SETTING",
+    "entityId": "platform_setting_003",
+    "changes": [
+      {
+        "field": "impersonation.requireReason",
+        "oldValue": null,
+        "newValue": true
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-02-19T16:30:00Z",
+    "category": "CONFIGURATION"
+  },
+  {
+    "id": "audit_051",
+    "tenantId": null,
+    "actorType": "USER",
+    "actorUserId": "user_002",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "PLATFORM_SETTING_UPDATED",
+    "entityType": "PLATFORM_SETTING",
+    "entityId": "platform_setting_004",
+    "changes": [
+      {
+        "field": "queries.requireTenantScope",
+        "oldValue": null,
+        "newValue": true
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-02-28T16:30:00Z",
+    "category": "CONFIGURATION"
+  },
+  {
+    "id": "audit_052",
+    "tenantId": null,
+    "actorType": "USER",
+    "actorUserId": "user_001",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "PLATFORM_SETTING_UPDATED",
+    "entityType": "PLATFORM_SETTING",
+    "entityId": "platform_setting_005",
+    "changes": [
+      {
+        "field": "rateLimiter.defaultRequestsPerMinute",
+        "oldValue": null,
+        "newValue": 600
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-03-09T16:30:00Z",
+    "category": "CONFIGURATION"
+  },
+  {
+    "id": "audit_053",
+    "tenantId": "tenant_001",
+    "actorType": "USER",
+    "actorUserId": "user_010",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "TENANT_SETTING_UPDATED",
+    "entityType": "TENANT_SETTING",
+    "entityId": "tenant_setting_001",
+    "changes": [
+      {
+        "field": "frequencyCaps.smsPerContactPerWeek",
+        "oldValue": 7,
+        "newValue": 5
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-09-01T14:10:00Z",
+    "category": "CONFIGURATION"
+  },
+  {
+    "id": "audit_054",
+    "tenantId": "tenant_002",
+    "actorType": "USER",
+    "actorUserId": "user_020",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "TENANT_SETTING_UPDATED",
+    "entityType": "TENANT_SETTING",
+    "entityId": "tenant_setting_002",
+    "changes": [
+      {
+        "field": "frequencyCaps.smsPerContactPerWeek",
+        "oldValue": 7,
+        "newValue": 5
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-09-04T14:10:00Z",
+    "category": "CONFIGURATION"
+  },
+  {
+    "id": "audit_055",
+    "tenantId": "tenant_003",
+    "actorType": "USER",
+    "actorUserId": "user_030",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "TENANT_SETTING_UPDATED",
+    "entityType": "TENANT_SETTING",
+    "entityId": "tenant_setting_003",
+    "changes": [
+      {
+        "field": "frequencyCaps.smsPerContactPerWeek",
+        "oldValue": 7,
+        "newValue": 3
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-09-07T14:10:00Z",
+    "category": "CONFIGURATION"
+  },
+  {
+    "id": "audit_056",
+    "tenantId": "tenant_004",
+    "actorType": "USER",
+    "actorUserId": "user_040",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "TENANT_SETTING_UPDATED",
+    "entityType": "TENANT_SETTING",
+    "entityId": "tenant_setting_004",
+    "changes": [
+      {
+        "field": "frequencyCaps.smsPerContactPerWeek",
+        "oldValue": 7,
+        "newValue": 5
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-09-10T14:10:00Z",
+    "category": "CONFIGURATION"
+  },
+  {
+    "id": "audit_057",
+    "tenantId": "tenant_001",
+    "actorType": "USER",
+    "actorUserId": "user_010",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "ROLE_PERMISSION_CHANGED",
+    "entityType": "ROLE",
+    "entityId": "role_assistant_lo",
+    "changes": [
+      {
+        "field": "perm_credit_report_read",
+        "oldValue": "ALLOW",
+        "newValue": "DENY"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-02-14T15:05:00Z",
+    "category": "PERMISSION"
+  },
+  {
+    "id": "audit_058",
+    "tenantId": "tenant_001",
+    "actorType": "USER",
+    "actorUserId": "user_010",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "SEAT_REALLOCATED",
+    "entityType": "USER",
+    "entityId": "user_016",
+    "changes": [
+      {
+        "field": "licenseType",
+        "oldValue": "NONE",
+        "newValue": "MORTGAGE"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-10-11T15:00:00Z",
+    "category": "PERMISSION"
+  },
+  {
+    "id": "audit_059",
+    "tenantId": "tenant_002",
+    "actorType": "USER",
+    "actorUserId": "user_020",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "USER_DEACTIVATED",
+    "entityType": "USER",
+    "entityId": "user_024",
+    "changes": [
+      {
+        "field": "status",
+        "oldValue": "ACTIVE",
+        "newValue": "DEACTIVATED"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-07-31T22:00:00Z",
+    "category": "PERMISSION"
+  },
+  {
+    "id": "audit_060",
+    "tenantId": null,
+    "actorType": "USER",
+    "actorUserId": "user_001",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "RESELLER_SUSPENDED",
+    "entityType": "RESELLER",
+    "entityId": "reseller_003",
+    "changes": [
+      {
+        "field": "status",
+        "oldValue": "ACTIVE",
+        "newValue": "SUSPENDED"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-09-02T12:00:00Z",
+    "category": "CONFIGURATION"
+  },
+  {
+    "id": "audit_061",
+    "tenantId": null,
+    "actorType": "USER",
+    "actorUserId": "user_001",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "MODULE_STATUS_CHANGED",
+    "entityType": "MODULE",
+    "entityId": "module_ai_voice",
+    "changes": [
+      {
+        "field": "globalStatus",
+        "oldValue": "SUSPENDED",
+        "newValue": "TRIAL"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-01-13T15:00:00Z",
+    "category": "CONFIGURATION"
+  },
+  {
+    "id": "audit_062",
+    "tenantId": null,
+    "actorType": "USER",
+    "actorUserId": "user_001",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "AI_MODEL_DEPLOYED",
+    "entityType": "AI_MODEL",
+    "entityId": "ai_model_002",
+    "changes": [
+      {
+        "field": "status",
+        "oldValue": "TESTING",
+        "newValue": "DEPLOYED"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-03-21T16:00:00Z",
+    "category": "AI_GOVERNANCE"
+  },
+  {
+    "id": "audit_063",
+    "tenantId": "tenant_001",
+    "actorType": "USER",
+    "actorUserId": "user_010",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "BULK_EXPORT",
+    "entityType": "TENANT",
+    "entityId": "tenant_001",
+    "changes": [
+      {
+        "field": "export",
+        "oldValue": null,
+        "newValue": "leads+communications CSV"
+      }
+    ],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-10-01T17:00:00Z",
+    "category": "DATA_EXPORT"
+  },
+  {
+    "id": "audit_064",
+    "tenantId": "tenant_004",
+    "actorType": "USER",
+    "actorUserId": "user_042",
+    "impersonatedByUserId": null,
+    "impersonationSessionId": null,
+    "action": "ACCESS_DENIED",
+    "entityType": "MORTGAGE_LOAN",
+    "entityId": "loan_012",
+    "changes": [],
+    "ipAddress": "192.0.2.10",
+    "occurredAt": "2026-10-20T14:20:00Z",
+    "category": "SECURITY"
+  }
+]

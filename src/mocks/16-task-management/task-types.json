@@ -1,0 +1,107 @@
+[
+  {
+    "id": "tasktype_admin",
+    "tenantId": null,
+    "name": "Admin task",
+    "isDefault": true,
+    "isActive": true
+  },
+  {
+    "id": "tasktype_compliance",
+    "tenantId": null,
+    "name": "Compliance task",
+    "isDefault": true,
+    "isActive": true
+  },
+  {
+    "id": "tasktype_condition_clearing",
+    "tenantId": "tenant_001",
+    "name": "Condition clearing",
+    "isDefault": false,
+    "isActive": true
+  },
+  {
+    "id": "tasktype_document_collection",
+    "tenantId": null,
+    "name": "Document collection",
+    "isDefault": true,
+    "isActive": true
+  },
+  {
+    "id": "tasktype_email_follow_up",
+    "tenantId": null,
+    "name": "Email follow-up",
+    "isDefault": true,
+    "isActive": true
+  },
+  {
+    "id": "tasktype_follow_up_call",
+    "tenantId": null,
+    "name": "Follow-up call",
+    "isDefault": true,
+    "isActive": true
+  },
+  {
+    "id": "tasktype_hr",
+    "tenantId": null,
+    "name": "HR task",
+    "isDefault": true,
+    "isActive": true
+  },
+  {
+    "id": "tasktype_internal_review",
+    "tenantId": null,
+    "name": "Internal review",
+    "isDefault": true,
+    "isActive": true
+  },
+  {
+    "id": "tasktype_marketing",
+    "tenantId": null,
+    "name": "Marketing task",
+    "isDefault": true,
+    "isActive": true
+  },
+  {
+    "id": "tasktype_offer",
+    "tenantId": null,
+    "name": "Offer task",
+    "isDefault": true,
+    "isActive": true
+  },
+  {
+    "id": "tasktype_open_house_prep",
+    "tenantId": "tenant_002",
+    "name": "Open house prep",
+    "isDefault": false,
+    "isActive": true
+  },
+  {
+    "id": "tasktype_processing",
+    "tenantId": null,
+    "name": "Processing task",
+    "isDefault": true,
+    "isActive": true
+  },
+  {
+    "id": "tasktype_showing",
+    "tenantId": null,
+    "name": "Showing task",
+    "isDefault": true,
+    "isActive": true
+  },
+  {
+    "id": "tasktype_sms_follow_up",
+    "tenantId": null,
+    "name": "SMS follow-up",
+    "isDefault": true,
+    "isActive": true
+  },
+  {
+    "id": "tasktype_underwriting",
+    "tenantId": null,
+    "name": "Underwriting task",
+    "isDefault": true,
+    "isActive": true
+  }
+]

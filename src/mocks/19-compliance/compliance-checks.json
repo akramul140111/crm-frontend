@@ -1,0 +1,189 @@
+[
+  {
+    "id": "compliance_check_001",
+    "tenantId": "tenant_001",
+    "checkType": "CONSENT_CHECK",
+    "entityType": "COMMUNICATION",
+    "entityId": "communication_043",
+    "result": "BLOCKED",
+    "details": "Outbound CALL blocked: NO_VALID_CONSENT",
+    "checkedAt": "2026-10-19T17:05:00Z",
+    "overriddenByUserId": null
+  },
+  {
+    "id": "compliance_check_002",
+    "tenantId": "tenant_001",
+    "checkType": "DATA_QUALITY",
+    "entityType": "COMMUNICATION",
+    "entityId": "communication_057",
+    "result": "BLOCKED",
+    "details": "Outbound EMAIL blocked: NO_EMAIL_ADDRESS",
+    "checkedAt": "2026-10-18T17:10:00Z",
+    "overriddenByUserId": null
+  },
+  {
+    "id": "compliance_check_003",
+    "tenantId": "tenant_001",
+    "checkType": "DNC_CHECK",
+    "entityType": "COMMUNICATION",
+    "entityId": "communication_058",
+    "result": "BLOCKED",
+    "details": "Outbound CALL blocked: INTERNAL_DNC",
+    "checkedAt": "2026-09-20T17:05:00Z",
+    "overriddenByUserId": null
+  },
+  {
+    "id": "compliance_check_004",
+    "tenantId": "tenant_001",
+    "checkType": "DNC_CHECK",
+    "entityType": "COMMUNICATION",
+    "entityId": "communication_060",
+    "result": "BLOCKED",
+    "details": "Outbound SMS blocked: INTERNAL_DNC",
+    "checkedAt": "2026-09-21T16:30:00Z",
+    "overriddenByUserId": null
+  },
+  {
+    "id": "compliance_check_005",
+    "tenantId": "tenant_002",
+    "checkType": "DNC_CHECK",
+    "entityType": "COMMUNICATION",
+    "entityId": "communication_152",
+    "result": "BLOCKED",
+    "details": "Outbound CALL blocked: FEDERAL_DNC",
+    "checkedAt": "2025-02-10T17:05:00Z",
+    "overriddenByUserId": null
+  },
+  {
+    "id": "compliance_check_006",
+    "tenantId": "tenant_002",
+    "checkType": "DNC_CHECK",
+    "entityType": "COMMUNICATION",
+    "entityId": "communication_154",
+    "result": "BLOCKED",
+    "details": "Outbound SMS blocked: FEDERAL_DNC",
+    "checkedAt": "2025-02-11T16:30:00Z",
+    "overriddenByUserId": null
+  },
+  {
+    "id": "compliance_check_007",
+    "tenantId": "tenant_005",
+    "checkType": "CONSENT_CHECK",
+    "entityType": "COMMUNICATION",
+    "entityId": "communication_173",
+    "result": "BLOCKED",
+    "details": "Outbound CALL blocked: NO_VALID_CONSENT",
+    "checkedAt": "2026-10-11T17:05:00Z",
+    "overriddenByUserId": null
+  },
+  {
+    "id": "compliance_check_008",
+    "tenantId": "tenant_001",
+    "checkType": "CONSENT_CHECK",
+    "entityType": "COMMUNICATION",
+    "entityId": "communication_216",
+    "result": "BLOCKED",
+    "details": "Outbound CALL blocked: NO_VALID_CONSENT",
+    "checkedAt": "2026-10-16T17:00:00Z",
+    "overriddenByUserId": null
+  },
+  {
+    "id": "compliance_check_009",
+    "tenantId": "tenant_002",
+    "checkType": "CONSENT_CHECK",
+    "entityType": "COMMUNICATION",
+    "entityId": "communication_217",
+    "result": "BLOCKED",
+    "details": "Outbound SMS blocked: NO_VALID_CONSENT",
+    "checkedAt": "2026-10-15T17:00:00Z",
+    "overriddenByUserId": null
+  },
+  {
+    "id": "compliance_check_010",
+    "tenantId": "tenant_001",
+    "checkType": "RISKY_LANGUAGE",
+    "entityType": "AI_DRAFT",
+    "entityId": "ai_draft_002",
+    "result": "BLOCKED",
+    "details": "RATE_QUOTE_DETECTED, URGENCY_PRESSURE",
+    "checkedAt": "2026-10-19T14:01:00Z",
+    "overriddenByUserId": null
+  },
+  {
+    "id": "compliance_check_011",
+    "tenantId": "tenant_001",
+    "checkType": "RISKY_LANGUAGE",
+    "entityType": "AI_DRAFT",
+    "entityId": "ai_draft_006",
+    "result": "WARNING",
+    "details": "RISKY_LANGUAGE_GUARANTEE",
+    "checkedAt": "2026-10-18T14:01:00Z",
+    "overriddenByUserId": null
+  },
+  {
+    "id": "compliance_check_012",
+    "tenantId": "tenant_003",
+    "checkType": "OFAC_RECHECK",
+    "entityType": "MORTGAGE_LOAN",
+    "entityId": "loan_011",
+    "result": "PASS",
+    "details": "Mandatory pre-final-approval OFAC re-check completed",
+    "checkedAt": "2026-06-25T15:05:00Z",
+    "overriddenByUserId": null
+  },
+  {
+    "id": "compliance_check_013",
+    "tenantId": "tenant_003",
+    "checkType": "OFAC_RECHECK",
+    "entityType": "MORTGAGE_LOAN",
+    "entityId": "loan_008",
+    "result": "WARNING",
+    "details": "Re-check required before final approval - not yet performed",
+    "checkedAt": "2026-10-20T06:00:00Z",
+    "overriddenByUserId": null
+  },
+  {
+    "id": "compliance_check_014",
+    "tenantId": "tenant_002",
+    "checkType": "CALL_WINDOW",
+    "entityType": "TRANSACTION",
+    "entityId": "transaction_001",
+    "result": "BLOCKED",
+    "details": "Automation deferred: outside lead local call window",
+    "checkedAt": "2026-10-07T04:30:00Z",
+    "overriddenByUserId": null
+  },
+  {
+    "id": "compliance_check_015",
+    "tenantId": "tenant_003",
+    "checkType": "FREQUENCY_CAP",
+    "entityType": "LEAD",
+    "entityId": "lead_016",
+    "result": "BLOCKED",
+    "details": "SMS frequency cap (3/week) reached",
+    "checkedAt": "2026-10-17T15:00:00Z",
+    "overriddenByUserId": null
+  },
+  {
+    "id": "compliance_check_016",
+    "tenantId": "tenant_001",
+    "checkType": "RECORDING_DISCLOSURE",
+    "entityType": "MORTGAGE_LOAN",
+    "entityId": "loan_001",
+    "result": "PASS",
+    "details": "Recording disclosure played before recorded call",
+    "checkedAt": "2026-09-08T18:00:00Z",
+    "overriddenByUserId": null
+  },
+  {
+    "id": "compliance_check_017",
+    "tenantId": "tenant_001",
+    "checkType": "CONSENT_CHECK",
+    "entityType": "AI_VOICE_CALL",
+    "entityId": "ai_voice_call_002",
+    "result": "BLOCKED",
+    "details": "AI voice call blocked: CALL consent expired",
+    "checkedAt": "2026-10-16T17:00:00Z",
+    "overriddenByUserId": null
+  }
+]

@@ -1,0 +1,1864 @@
+[
+  {
+    "id": "loan_milestone_001",
+    "loanId": "loan_001",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 1,
+    "milestoneKey": "LEAD_INTAKE",
+    "name": "Lead Intake",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-09-02T13:00:00Z",
+    "completedAt": "2026-09-14T13:45:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": false,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_012"
+  },
+  {
+    "id": "loan_milestone_002",
+    "loanId": "loan_001",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 2,
+    "milestoneKey": "PRE_QUALIFICATION_PRE_APPROVAL",
+    "name": "Pre-Qualification / Pre-Approval",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-09-14T13:45:00Z",
+    "completedAt": "2026-09-26T14:30:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_012"
+  },
+  {
+    "id": "loan_milestone_003",
+    "loanId": "loan_001",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 3,
+    "milestoneKey": "LOAN_SELECTION_SCENARIO_ANALYSIS",
+    "name": "Loan Selection & Scenario Analysis",
+    "status": "COMPLETED",
+    "triggerMode": "MANUAL",
+    "startedAt": "2026-09-26T14:30:00Z",
+    "completedAt": "2026-10-08T15:15:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_012"
+  },
+  {
+    "id": "loan_milestone_004",
+    "loanId": "loan_001",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 4,
+    "milestoneKey": "APPLICATION_PROCESSING",
+    "name": "Application & Processing",
+    "status": "IN_PROGRESS",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-10-08T15:15:00Z",
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_005",
+    "loanId": "loan_001",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 5,
+    "milestoneKey": "UNDERWRITING_CLEAR_TO_CLOSE",
+    "name": "Underwriting & Clear to Close",
+    "status": "PENDING",
+    "triggerMode": "MANUAL",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_006",
+    "loanId": "loan_001",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 6,
+    "milestoneKey": "CLOSING_FUNDING",
+    "name": "Closing & Funding",
+    "status": "PENDING",
+    "triggerMode": "AUTO",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": "2026-11-06",
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_007",
+    "loanId": "loan_001",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 7,
+    "milestoneKey": "POST_CLOSING_RETENTION",
+    "name": "Post-Closing & Retention",
+    "status": "PENDING",
+    "triggerMode": "AUTO",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_008",
+    "loanId": "loan_002",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 1,
+    "milestoneKey": "LEAD_INTAKE",
+    "name": "Lead Intake",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-08-20T13:00:00Z",
+    "completedAt": "2026-09-01T18:24:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": false,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_012"
+  },
+  {
+    "id": "loan_milestone_009",
+    "loanId": "loan_002",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 2,
+    "milestoneKey": "PRE_QUALIFICATION_PRE_APPROVAL",
+    "name": "Pre-Qualification / Pre-Approval",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-09-01T18:24:00Z",
+    "completedAt": "2026-09-13T23:48:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_012"
+  },
+  {
+    "id": "loan_milestone_010",
+    "loanId": "loan_002",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 3,
+    "milestoneKey": "LOAN_SELECTION_SCENARIO_ANALYSIS",
+    "name": "Loan Selection & Scenario Analysis",
+    "status": "COMPLETED",
+    "triggerMode": "MANUAL",
+    "startedAt": "2026-09-13T23:48:00Z",
+    "completedAt": "2026-09-26T05:12:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_012"
+  },
+  {
+    "id": "loan_milestone_011",
+    "loanId": "loan_002",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 4,
+    "milestoneKey": "APPLICATION_PROCESSING",
+    "name": "Application & Processing",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-09-26T05:12:00Z",
+    "completedAt": "2026-10-08T10:36:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_014"
+  },
+  {
+    "id": "loan_milestone_012",
+    "loanId": "loan_002",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 5,
+    "milestoneKey": "UNDERWRITING_CLEAR_TO_CLOSE",
+    "name": "Underwriting & Clear to Close",
+    "status": "IN_PROGRESS",
+    "triggerMode": "MANUAL",
+    "startedAt": "2026-10-08T10:36:00Z",
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_013",
+    "loanId": "loan_002",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 6,
+    "milestoneKey": "CLOSING_FUNDING",
+    "name": "Closing & Funding",
+    "status": "PENDING",
+    "triggerMode": "AUTO",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": "2026-10-30",
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_014",
+    "loanId": "loan_002",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 7,
+    "milestoneKey": "POST_CLOSING_RETENTION",
+    "name": "Post-Closing & Retention",
+    "status": "PENDING",
+    "triggerMode": "AUTO",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_015",
+    "loanId": "loan_003",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 1,
+    "milestoneKey": "LEAD_INTAKE",
+    "name": "Lead Intake",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-08-04T13:00:00Z",
+    "completedAt": "2026-08-19T23:12:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": false,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_013"
+  },
+  {
+    "id": "loan_milestone_016",
+    "loanId": "loan_003",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 2,
+    "milestoneKey": "PRE_QUALIFICATION_PRE_APPROVAL",
+    "name": "Pre-Qualification / Pre-Approval",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-08-19T23:12:00Z",
+    "completedAt": "2026-09-04T09:24:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": true,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_013"
+  },
+  {
+    "id": "loan_milestone_017",
+    "loanId": "loan_003",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 3,
+    "milestoneKey": "LOAN_SELECTION_SCENARIO_ANALYSIS",
+    "name": "Loan Selection & Scenario Analysis",
+    "status": "COMPLETED",
+    "triggerMode": "MANUAL",
+    "startedAt": "2026-09-04T09:24:00Z",
+    "completedAt": "2026-09-19T19:36:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_013"
+  },
+  {
+    "id": "loan_milestone_018",
+    "loanId": "loan_003",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 4,
+    "milestoneKey": "APPLICATION_PROCESSING",
+    "name": "Application & Processing",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-09-19T19:36:00Z",
+    "completedAt": "2026-10-05T05:48:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_014"
+  },
+  {
+    "id": "loan_milestone_019",
+    "loanId": "loan_003",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 5,
+    "milestoneKey": "UNDERWRITING_CLEAR_TO_CLOSE",
+    "name": "Underwriting & Clear to Close",
+    "status": "IN_PROGRESS",
+    "triggerMode": "MANUAL",
+    "startedAt": "2026-10-05T05:48:00Z",
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": true,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_020",
+    "loanId": "loan_003",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 6,
+    "milestoneKey": "CLOSING_FUNDING",
+    "name": "Closing & Funding",
+    "status": "PENDING",
+    "triggerMode": "AUTO",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": "2026-10-24",
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": true,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_021",
+    "loanId": "loan_003",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 7,
+    "milestoneKey": "POST_CLOSING_RETENTION",
+    "name": "Post-Closing & Retention",
+    "status": "PENDING",
+    "triggerMode": "AUTO",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_022",
+    "loanId": "loan_004",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 1,
+    "milestoneKey": "LEAD_INTAKE",
+    "name": "Lead Intake",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-10-09T13:00:00Z",
+    "completedAt": "2026-10-15T02:30:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": false,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_013"
+  },
+  {
+    "id": "loan_milestone_023",
+    "loanId": "loan_004",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 2,
+    "milestoneKey": "PRE_QUALIFICATION_PRE_APPROVAL",
+    "name": "Pre-Qualification / Pre-Approval",
+    "status": "IN_PROGRESS",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-10-15T02:30:00Z",
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_024",
+    "loanId": "loan_004",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 3,
+    "milestoneKey": "LOAN_SELECTION_SCENARIO_ANALYSIS",
+    "name": "Loan Selection & Scenario Analysis",
+    "status": "PENDING",
+    "triggerMode": "MANUAL",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_025",
+    "loanId": "loan_004",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 4,
+    "milestoneKey": "APPLICATION_PROCESSING",
+    "name": "Application & Processing",
+    "status": "PENDING",
+    "triggerMode": "AUTO",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_026",
+    "loanId": "loan_004",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 5,
+    "milestoneKey": "UNDERWRITING_CLEAR_TO_CLOSE",
+    "name": "Underwriting & Clear to Close",
+    "status": "PENDING",
+    "triggerMode": "MANUAL",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_027",
+    "loanId": "loan_004",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 6,
+    "milestoneKey": "CLOSING_FUNDING",
+    "name": "Closing & Funding",
+    "status": "PENDING",
+    "triggerMode": "AUTO",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_028",
+    "loanId": "loan_004",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 7,
+    "milestoneKey": "POST_CLOSING_RETENTION",
+    "name": "Post-Closing & Retention",
+    "status": "PENDING",
+    "triggerMode": "AUTO",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_029",
+    "loanId": "loan_005",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 1,
+    "milestoneKey": "LEAD_INTAKE",
+    "name": "Lead Intake",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-06-12T13:00:00Z",
+    "completedAt": "2026-06-23T02:10:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": false,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_012"
+  },
+  {
+    "id": "loan_milestone_030",
+    "loanId": "loan_005",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 2,
+    "milestoneKey": "PRE_QUALIFICATION_PRE_APPROVAL",
+    "name": "Pre-Qualification / Pre-Approval",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-06-23T02:10:00Z",
+    "completedAt": "2026-07-03T15:20:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": true,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_012"
+  },
+  {
+    "id": "loan_milestone_031",
+    "loanId": "loan_005",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 3,
+    "milestoneKey": "LOAN_SELECTION_SCENARIO_ANALYSIS",
+    "name": "Loan Selection & Scenario Analysis",
+    "status": "COMPLETED",
+    "triggerMode": "MANUAL",
+    "startedAt": "2026-07-03T15:20:00Z",
+    "completedAt": "2026-07-14T04:30:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_012"
+  },
+  {
+    "id": "loan_milestone_032",
+    "loanId": "loan_005",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 4,
+    "milestoneKey": "APPLICATION_PROCESSING",
+    "name": "Application & Processing",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-07-14T04:30:00Z",
+    "completedAt": "2026-07-24T17:40:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_014"
+  },
+  {
+    "id": "loan_milestone_033",
+    "loanId": "loan_005",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 5,
+    "milestoneKey": "UNDERWRITING_CLEAR_TO_CLOSE",
+    "name": "Underwriting & Clear to Close",
+    "status": "COMPLETED",
+    "triggerMode": "MANUAL",
+    "startedAt": "2026-07-24T17:40:00Z",
+    "completedAt": "2026-08-04T06:50:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": true,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_014"
+  },
+  {
+    "id": "loan_milestone_034",
+    "loanId": "loan_005",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 6,
+    "milestoneKey": "CLOSING_FUNDING",
+    "name": "Closing & Funding",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-08-04T06:50:00Z",
+    "completedAt": "2026-08-14T20:00:00Z",
+    "dueDate": "2026-08-14",
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": true,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_014"
+  },
+  {
+    "id": "loan_milestone_035",
+    "loanId": "loan_005",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 7,
+    "milestoneKey": "POST_CLOSING_RETENTION",
+    "name": "Post-Closing & Retention",
+    "status": "IN_PROGRESS",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-08-14T20:00:00Z",
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_036",
+    "loanId": "loan_006",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 1,
+    "milestoneKey": "LEAD_INTAKE",
+    "name": "Lead Intake",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-06-10T13:00:00Z",
+    "completedAt": "2026-06-23T01:45:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": false,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_013"
+  },
+  {
+    "id": "loan_milestone_037",
+    "loanId": "loan_006",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 2,
+    "milestoneKey": "PRE_QUALIFICATION_PRE_APPROVAL",
+    "name": "Pre-Qualification / Pre-Approval",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-06-23T01:45:00Z",
+    "completedAt": "2026-07-05T14:30:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_013"
+  },
+  {
+    "id": "loan_milestone_038",
+    "loanId": "loan_006",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 3,
+    "milestoneKey": "LOAN_SELECTION_SCENARIO_ANALYSIS",
+    "name": "Loan Selection & Scenario Analysis",
+    "status": "COMPLETED",
+    "triggerMode": "MANUAL",
+    "startedAt": "2026-07-05T14:30:00Z",
+    "completedAt": "2026-07-18T03:15:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_013"
+  },
+  {
+    "id": "loan_milestone_039",
+    "loanId": "loan_006",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 4,
+    "milestoneKey": "APPLICATION_PROCESSING",
+    "name": "Application & Processing",
+    "status": "STOPPED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-07-18T03:15:00Z",
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_040",
+    "loanId": "loan_006",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 5,
+    "milestoneKey": "UNDERWRITING_CLEAR_TO_CLOSE",
+    "name": "Underwriting & Clear to Close",
+    "status": "CANCELLED",
+    "triggerMode": "MANUAL",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_041",
+    "loanId": "loan_006",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 6,
+    "milestoneKey": "CLOSING_FUNDING",
+    "name": "Closing & Funding",
+    "status": "CANCELLED",
+    "triggerMode": "AUTO",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_042",
+    "loanId": "loan_006",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 7,
+    "milestoneKey": "POST_CLOSING_RETENTION",
+    "name": "Post-Closing & Retention",
+    "status": "CANCELLED",
+    "triggerMode": "AUTO",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_043",
+    "loanId": "loan_007",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 1,
+    "milestoneKey": "LEAD_INTAKE",
+    "name": "Lead Intake",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-09-26T13:00:00Z",
+    "completedAt": "2026-10-04T14:00:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": false,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_012"
+  },
+  {
+    "id": "loan_milestone_044",
+    "loanId": "loan_007",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 2,
+    "milestoneKey": "PRE_QUALIFICATION_PRE_APPROVAL",
+    "name": "Pre-Qualification / Pre-Approval",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-10-04T14:00:00Z",
+    "completedAt": "2026-10-12T15:00:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_012"
+  },
+  {
+    "id": "loan_milestone_045",
+    "loanId": "loan_007",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 3,
+    "milestoneKey": "LOAN_SELECTION_SCENARIO_ANALYSIS",
+    "name": "Loan Selection & Scenario Analysis",
+    "status": "IN_PROGRESS",
+    "triggerMode": "MANUAL",
+    "startedAt": "2026-10-12T15:00:00Z",
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_046",
+    "loanId": "loan_007",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 4,
+    "milestoneKey": "APPLICATION_PROCESSING",
+    "name": "Application & Processing",
+    "status": "PENDING",
+    "triggerMode": "AUTO",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_047",
+    "loanId": "loan_007",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 5,
+    "milestoneKey": "UNDERWRITING_CLEAR_TO_CLOSE",
+    "name": "Underwriting & Clear to Close",
+    "status": "PENDING",
+    "triggerMode": "MANUAL",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_048",
+    "loanId": "loan_007",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 6,
+    "milestoneKey": "CLOSING_FUNDING",
+    "name": "Closing & Funding",
+    "status": "PENDING",
+    "triggerMode": "AUTO",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_049",
+    "loanId": "loan_007",
+    "tenantId": "tenant_001",
+    "milestoneNumber": 7,
+    "milestoneKey": "POST_CLOSING_RETENTION",
+    "name": "Post-Closing & Retention",
+    "status": "PENDING",
+    "triggerMode": "AUTO",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_050",
+    "loanId": "loan_008",
+    "tenantId": "tenant_003",
+    "milestoneNumber": 1,
+    "milestoneKey": "LEAD_INTAKE",
+    "name": "Lead Intake",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-08-27T13:00:00Z",
+    "completedAt": "2026-09-07T08:48:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": false,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_031"
+  },
+  {
+    "id": "loan_milestone_051",
+    "loanId": "loan_008",
+    "tenantId": "tenant_003",
+    "milestoneNumber": 2,
+    "milestoneKey": "PRE_QUALIFICATION_PRE_APPROVAL",
+    "name": "Pre-Qualification / Pre-Approval",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-09-07T08:48:00Z",
+    "completedAt": "2026-09-18T04:36:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": true,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_031"
+  },
+  {
+    "id": "loan_milestone_052",
+    "loanId": "loan_008",
+    "tenantId": "tenant_003",
+    "milestoneNumber": 3,
+    "milestoneKey": "LOAN_SELECTION_SCENARIO_ANALYSIS",
+    "name": "Loan Selection & Scenario Analysis",
+    "status": "COMPLETED",
+    "triggerMode": "MANUAL",
+    "startedAt": "2026-09-18T04:36:00Z",
+    "completedAt": "2026-09-29T00:24:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_031"
+  },
+  {
+    "id": "loan_milestone_053",
+    "loanId": "loan_008",
+    "tenantId": "tenant_003",
+    "milestoneNumber": 4,
+    "milestoneKey": "APPLICATION_PROCESSING",
+    "name": "Application & Processing",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-09-29T00:24:00Z",
+    "completedAt": "2026-10-09T20:12:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_032"
+  },
+  {
+    "id": "loan_milestone_054",
+    "loanId": "loan_008",
+    "tenantId": "tenant_003",
+    "milestoneNumber": 5,
+    "milestoneKey": "UNDERWRITING_CLEAR_TO_CLOSE",
+    "name": "Underwriting & Clear to Close",
+    "status": "IN_PROGRESS",
+    "triggerMode": "MANUAL",
+    "startedAt": "2026-10-09T20:12:00Z",
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": true,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_055",
+    "loanId": "loan_008",
+    "tenantId": "tenant_003",
+    "milestoneNumber": 6,
+    "milestoneKey": "CLOSING_FUNDING",
+    "name": "Closing & Funding",
+    "status": "PENDING",
+    "triggerMode": "AUTO",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": "2026-10-31",
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": true,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_056",
+    "loanId": "loan_008",
+    "tenantId": "tenant_003",
+    "milestoneNumber": 7,
+    "milestoneKey": "POST_CLOSING_RETENTION",
+    "name": "Post-Closing & Retention",
+    "status": "PENDING",
+    "triggerMode": "AUTO",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_057",
+    "loanId": "loan_009",
+    "tenantId": "tenant_003",
+    "milestoneNumber": 1,
+    "milestoneKey": "LEAD_INTAKE",
+    "name": "Lead Intake",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-08-22T13:00:00Z",
+    "completedAt": "2026-09-03T08:48:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": false,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_031"
+  },
+  {
+    "id": "loan_milestone_058",
+    "loanId": "loan_009",
+    "tenantId": "tenant_003",
+    "milestoneNumber": 2,
+    "milestoneKey": "PRE_QUALIFICATION_PRE_APPROVAL",
+    "name": "Pre-Qualification / Pre-Approval",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-09-03T08:48:00Z",
+    "completedAt": "2026-09-15T04:36:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_031"
+  },
+  {
+    "id": "loan_milestone_059",
+    "loanId": "loan_009",
+    "tenantId": "tenant_003",
+    "milestoneNumber": 3,
+    "milestoneKey": "LOAN_SELECTION_SCENARIO_ANALYSIS",
+    "name": "Loan Selection & Scenario Analysis",
+    "status": "COMPLETED",
+    "triggerMode": "MANUAL",
+    "startedAt": "2026-09-15T04:36:00Z",
+    "completedAt": "2026-09-27T00:24:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_031"
+  },
+  {
+    "id": "loan_milestone_060",
+    "loanId": "loan_009",
+    "tenantId": "tenant_003",
+    "milestoneNumber": 4,
+    "milestoneKey": "APPLICATION_PROCESSING",
+    "name": "Application & Processing",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-09-27T00:24:00Z",
+    "completedAt": "2026-10-08T20:12:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_032"
+  },
+  {
+    "id": "loan_milestone_061",
+    "loanId": "loan_009",
+    "tenantId": "tenant_003",
+    "milestoneNumber": 5,
+    "milestoneKey": "UNDERWRITING_CLEAR_TO_CLOSE",
+    "name": "Underwriting & Clear to Close",
+    "status": "IN_PROGRESS",
+    "triggerMode": "MANUAL",
+    "startedAt": "2026-10-08T20:12:00Z",
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_062",
+    "loanId": "loan_009",
+    "tenantId": "tenant_003",
+    "milestoneNumber": 6,
+    "milestoneKey": "CLOSING_FUNDING",
+    "name": "Closing & Funding",
+    "status": "PENDING",
+    "triggerMode": "AUTO",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": "2026-11-14",
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_063",
+    "loanId": "loan_009",
+    "tenantId": "tenant_003",
+    "milestoneNumber": 7,
+    "milestoneKey": "POST_CLOSING_RETENTION",
+    "name": "Post-Closing & Retention",
+    "status": "PENDING",
+    "triggerMode": "AUTO",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_064",
+    "loanId": "loan_010",
+    "tenantId": "tenant_003",
+    "milestoneNumber": 1,
+    "milestoneKey": "LEAD_INTAKE",
+    "name": "Lead Intake",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-07-30T13:00:00Z",
+    "completedAt": "2026-08-10T23:48:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": false,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_031"
+  },
+  {
+    "id": "loan_milestone_065",
+    "loanId": "loan_010",
+    "tenantId": "tenant_003",
+    "milestoneNumber": 2,
+    "milestoneKey": "PRE_QUALIFICATION_PRE_APPROVAL",
+    "name": "Pre-Qualification / Pre-Approval",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-08-10T23:48:00Z",
+    "completedAt": "2026-08-22T10:36:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_031"
+  },
+  {
+    "id": "loan_milestone_066",
+    "loanId": "loan_010",
+    "tenantId": "tenant_003",
+    "milestoneNumber": 3,
+    "milestoneKey": "LOAN_SELECTION_SCENARIO_ANALYSIS",
+    "name": "Loan Selection & Scenario Analysis",
+    "status": "COMPLETED",
+    "triggerMode": "MANUAL",
+    "startedAt": "2026-08-22T10:36:00Z",
+    "completedAt": "2026-09-02T21:24:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_031"
+  },
+  {
+    "id": "loan_milestone_067",
+    "loanId": "loan_010",
+    "tenantId": "tenant_003",
+    "milestoneNumber": 4,
+    "milestoneKey": "APPLICATION_PROCESSING",
+    "name": "Application & Processing",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-09-02T21:24:00Z",
+    "completedAt": "2026-09-14T08:12:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_032"
+  },
+  {
+    "id": "loan_milestone_068",
+    "loanId": "loan_010",
+    "tenantId": "tenant_003",
+    "milestoneNumber": 5,
+    "milestoneKey": "UNDERWRITING_CLEAR_TO_CLOSE",
+    "name": "Underwriting & Clear to Close",
+    "status": "STOPPED",
+    "triggerMode": "MANUAL",
+    "startedAt": "2026-09-14T08:12:00Z",
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_069",
+    "loanId": "loan_010",
+    "tenantId": "tenant_003",
+    "milestoneNumber": 6,
+    "milestoneKey": "CLOSING_FUNDING",
+    "name": "Closing & Funding",
+    "status": "CANCELLED",
+    "triggerMode": "AUTO",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_070",
+    "loanId": "loan_010",
+    "tenantId": "tenant_003",
+    "milestoneNumber": 7,
+    "milestoneKey": "POST_CLOSING_RETENTION",
+    "name": "Post-Closing & Retention",
+    "status": "CANCELLED",
+    "triggerMode": "AUTO",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_071",
+    "loanId": "loan_011",
+    "tenantId": "tenant_003",
+    "milestoneNumber": 1,
+    "milestoneKey": "LEAD_INTAKE",
+    "name": "Lead Intake",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-04-15T13:00:00Z",
+    "completedAt": "2026-04-28T06:10:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": false,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_031"
+  },
+  {
+    "id": "loan_milestone_072",
+    "loanId": "loan_011",
+    "tenantId": "tenant_003",
+    "milestoneNumber": 2,
+    "milestoneKey": "PRE_QUALIFICATION_PRE_APPROVAL",
+    "name": "Pre-Qualification / Pre-Approval",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-04-28T06:10:00Z",
+    "completedAt": "2026-05-10T23:20:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": true,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_031"
+  },
+  {
+    "id": "loan_milestone_073",
+    "loanId": "loan_011",
+    "tenantId": "tenant_003",
+    "milestoneNumber": 3,
+    "milestoneKey": "LOAN_SELECTION_SCENARIO_ANALYSIS",
+    "name": "Loan Selection & Scenario Analysis",
+    "status": "SKIPPED",
+    "triggerMode": "MANUAL",
+    "startedAt": "2026-05-10T23:20:00Z",
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_074",
+    "loanId": "loan_011",
+    "tenantId": "tenant_003",
+    "milestoneNumber": 4,
+    "milestoneKey": "APPLICATION_PROCESSING",
+    "name": "Application & Processing",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-05-23T16:30:00Z",
+    "completedAt": "2026-06-05T09:40:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_032"
+  },
+  {
+    "id": "loan_milestone_075",
+    "loanId": "loan_011",
+    "tenantId": "tenant_003",
+    "milestoneNumber": 5,
+    "milestoneKey": "UNDERWRITING_CLEAR_TO_CLOSE",
+    "name": "Underwriting & Clear to Close",
+    "status": "COMPLETED",
+    "triggerMode": "MANUAL",
+    "startedAt": "2026-06-05T09:40:00Z",
+    "completedAt": "2026-06-18T02:50:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": true,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_032"
+  },
+  {
+    "id": "loan_milestone_076",
+    "loanId": "loan_011",
+    "tenantId": "tenant_003",
+    "milestoneNumber": 6,
+    "milestoneKey": "CLOSING_FUNDING",
+    "name": "Closing & Funding",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-06-18T02:50:00Z",
+    "completedAt": "2026-06-30T20:00:00Z",
+    "dueDate": "2026-06-30",
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": true,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_032"
+  },
+  {
+    "id": "loan_milestone_077",
+    "loanId": "loan_011",
+    "tenantId": "tenant_003",
+    "milestoneNumber": 7,
+    "milestoneKey": "POST_CLOSING_RETENTION",
+    "name": "Post-Closing & Retention",
+    "status": "IN_PROGRESS",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-06-30T20:00:00Z",
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_078",
+    "loanId": "loan_012",
+    "tenantId": "tenant_004",
+    "milestoneNumber": 1,
+    "milestoneKey": "LEAD_INTAKE",
+    "name": "Lead Intake",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-09-23T13:00:00Z",
+    "completedAt": "2026-09-30T07:45:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": false,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_041"
+  },
+  {
+    "id": "loan_milestone_079",
+    "loanId": "loan_012",
+    "tenantId": "tenant_004",
+    "milestoneNumber": 2,
+    "milestoneKey": "PRE_QUALIFICATION_PRE_APPROVAL",
+    "name": "Pre-Qualification / Pre-Approval",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-09-30T07:45:00Z",
+    "completedAt": "2026-10-07T02:30:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_041"
+  },
+  {
+    "id": "loan_milestone_080",
+    "loanId": "loan_012",
+    "tenantId": "tenant_004",
+    "milestoneNumber": 3,
+    "milestoneKey": "LOAN_SELECTION_SCENARIO_ANALYSIS",
+    "name": "Loan Selection & Scenario Analysis",
+    "status": "COMPLETED",
+    "triggerMode": "MANUAL",
+    "startedAt": "2026-10-07T02:30:00Z",
+    "completedAt": "2026-10-13T21:15:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_041"
+  },
+  {
+    "id": "loan_milestone_081",
+    "loanId": "loan_012",
+    "tenantId": "tenant_004",
+    "milestoneNumber": 4,
+    "milestoneKey": "APPLICATION_PROCESSING",
+    "name": "Application & Processing",
+    "status": "IN_PROGRESS",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-10-13T21:15:00Z",
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_082",
+    "loanId": "loan_012",
+    "tenantId": "tenant_004",
+    "milestoneNumber": 5,
+    "milestoneKey": "UNDERWRITING_CLEAR_TO_CLOSE",
+    "name": "Underwriting & Clear to Close",
+    "status": "PENDING",
+    "triggerMode": "MANUAL",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_083",
+    "loanId": "loan_012",
+    "tenantId": "tenant_004",
+    "milestoneNumber": 6,
+    "milestoneKey": "CLOSING_FUNDING",
+    "name": "Closing & Funding",
+    "status": "PENDING",
+    "triggerMode": "AUTO",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": "2026-11-07",
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_084",
+    "loanId": "loan_012",
+    "tenantId": "tenant_004",
+    "milestoneNumber": 7,
+    "milestoneKey": "POST_CLOSING_RETENTION",
+    "name": "Post-Closing & Retention",
+    "status": "PENDING",
+    "triggerMode": "AUTO",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_085",
+    "loanId": "loan_013",
+    "tenantId": "tenant_004",
+    "milestoneNumber": 1,
+    "milestoneKey": "LEAD_INTAKE",
+    "name": "Lead Intake",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-10-03T13:00:00Z",
+    "completedAt": "2026-10-12T02:30:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": false,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_041"
+  },
+  {
+    "id": "loan_milestone_086",
+    "loanId": "loan_013",
+    "tenantId": "tenant_004",
+    "milestoneNumber": 2,
+    "milestoneKey": "PRE_QUALIFICATION_PRE_APPROVAL",
+    "name": "Pre-Qualification / Pre-Approval",
+    "status": "IN_PROGRESS",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-10-12T02:30:00Z",
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_087",
+    "loanId": "loan_013",
+    "tenantId": "tenant_004",
+    "milestoneNumber": 3,
+    "milestoneKey": "LOAN_SELECTION_SCENARIO_ANALYSIS",
+    "name": "Loan Selection & Scenario Analysis",
+    "status": "PENDING",
+    "triggerMode": "MANUAL",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_088",
+    "loanId": "loan_013",
+    "tenantId": "tenant_004",
+    "milestoneNumber": 4,
+    "milestoneKey": "APPLICATION_PROCESSING",
+    "name": "Application & Processing",
+    "status": "PENDING",
+    "triggerMode": "AUTO",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_089",
+    "loanId": "loan_013",
+    "tenantId": "tenant_004",
+    "milestoneNumber": 5,
+    "milestoneKey": "UNDERWRITING_CLEAR_TO_CLOSE",
+    "name": "Underwriting & Clear to Close",
+    "status": "PENDING",
+    "triggerMode": "MANUAL",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_090",
+    "loanId": "loan_013",
+    "tenantId": "tenant_004",
+    "milestoneNumber": 6,
+    "milestoneKey": "CLOSING_FUNDING",
+    "name": "Closing & Funding",
+    "status": "PENDING",
+    "triggerMode": "AUTO",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_091",
+    "loanId": "loan_013",
+    "tenantId": "tenant_004",
+    "milestoneNumber": 7,
+    "milestoneKey": "POST_CLOSING_RETENTION",
+    "name": "Post-Closing & Retention",
+    "status": "PENDING",
+    "triggerMode": "AUTO",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_092",
+    "loanId": "loan_014",
+    "tenantId": "tenant_006",
+    "milestoneNumber": 1,
+    "milestoneKey": "LEAD_INTAKE",
+    "name": "Lead Intake",
+    "status": "COMPLETED",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-10-11T13:00:00Z",
+    "completedAt": "2026-10-16T02:30:00Z",
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": false,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": "user_061"
+  },
+  {
+    "id": "loan_milestone_093",
+    "loanId": "loan_014",
+    "tenantId": "tenant_006",
+    "milestoneNumber": 2,
+    "milestoneKey": "PRE_QUALIFICATION_PRE_APPROVAL",
+    "name": "Pre-Qualification / Pre-Approval",
+    "status": "IN_PROGRESS",
+    "triggerMode": "AUTO",
+    "startedAt": "2026-10-16T02:30:00Z",
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_094",
+    "loanId": "loan_014",
+    "tenantId": "tenant_006",
+    "milestoneNumber": 3,
+    "milestoneKey": "LOAN_SELECTION_SCENARIO_ANALYSIS",
+    "name": "Loan Selection & Scenario Analysis",
+    "status": "PENDING",
+    "triggerMode": "MANUAL",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_095",
+    "loanId": "loan_014",
+    "tenantId": "tenant_006",
+    "milestoneNumber": 4,
+    "milestoneKey": "APPLICATION_PROCESSING",
+    "name": "Application & Processing",
+    "status": "PENDING",
+    "triggerMode": "AUTO",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_096",
+    "loanId": "loan_014",
+    "tenantId": "tenant_006",
+    "milestoneNumber": 5,
+    "milestoneKey": "UNDERWRITING_CLEAR_TO_CLOSE",
+    "name": "Underwriting & Clear to Close",
+    "status": "PENDING",
+    "triggerMode": "MANUAL",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_097",
+    "loanId": "loan_014",
+    "tenantId": "tenant_006",
+    "milestoneNumber": 6,
+    "milestoneKey": "CLOSING_FUNDING",
+    "name": "Closing & Funding",
+    "status": "PENDING",
+    "triggerMode": "AUTO",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  },
+  {
+    "id": "loan_milestone_098",
+    "loanId": "loan_014",
+    "tenantId": "tenant_006",
+    "milestoneNumber": 7,
+    "milestoneKey": "POST_CLOSING_RETENTION",
+    "name": "Post-Closing & Retention",
+    "status": "PENDING",
+    "triggerMode": "AUTO",
+    "startedAt": null,
+    "completedAt": null,
+    "dueDate": null,
+    "autoTriggers": {
+      "borrowerMessaging": true,
+      "realtorUpdate": false,
+      "internalTasks": true
+    },
+    "completedByUserId": null
+  }
+]

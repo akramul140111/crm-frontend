@@ -1,0 +1,338 @@
+[
+  {
+    "id": "integration_accountchek",
+    "key": "ACCOUNTCHEK",
+    "name": "AccountChek",
+    "category": "VERIFICATION",
+    "phase1Mode": "MANUAL_IMPORT",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_arive",
+    "key": "ARIVE",
+    "name": "ARIVE",
+    "category": "LOS",
+    "phase1Mode": "EXPORT_IMPORT",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_bankrate",
+    "key": "BANKRATE",
+    "name": "Bankrate",
+    "category": "LEAD_SOURCE",
+    "phase1Mode": "API",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_blend",
+    "key": "BLEND",
+    "name": "Blend",
+    "category": "LOS",
+    "phase1Mode": "EXPORT_IMPORT",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_blue_sage",
+    "key": "BLUE_SAGE",
+    "name": "Blue Sage",
+    "category": "LOS",
+    "phase1Mode": "EXPORT_IMPORT",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_byte",
+    "key": "BYTE",
+    "name": "Byte",
+    "category": "LOS",
+    "phase1Mode": "EXPORT_IMPORT",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_calyx",
+    "key": "CALYX",
+    "name": "Calyx",
+    "category": "LOS",
+    "phase1Mode": "EXPORT_IMPORT",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_chargebee",
+    "key": "CHARGEBEE",
+    "name": "Chargebee",
+    "category": "PAYMENT",
+    "phase1Mode": "API",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_credit_karma",
+    "key": "CREDIT_KARMA",
+    "name": "Credit Karma",
+    "category": "LEAD_SOURCE",
+    "phase1Mode": "API",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_dataverify",
+    "key": "DATAVERIFY",
+    "name": "DataVerify",
+    "category": "FRAUD",
+    "phase1Mode": "MANUAL_IMPORT",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_encompass",
+    "key": "ENCOMPASS",
+    "name": "Encompass",
+    "category": "LOS",
+    "phase1Mode": "EXPORT_IMPORT",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_esignature",
+    "key": "ESIGNATURE",
+    "name": "E-Signature Provider (mock)",
+    "category": "ESIGNATURE",
+    "phase1Mode": "API",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_facebook_ads",
+    "key": "FACEBOOK_ADS",
+    "name": "Facebook Ads",
+    "category": "ADS",
+    "phase1Mode": "API",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_finicity",
+    "key": "FINICITY",
+    "name": "Finicity",
+    "category": "VERIFICATION",
+    "phase1Mode": "MANUAL_IMPORT",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_fraud_guard",
+    "key": "FRAUD_GUARD",
+    "name": "Fraud Guard",
+    "category": "FRAUD",
+    "phase1Mode": "MANUAL_IMPORT",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_gmail_api",
+    "key": "GMAIL_API",
+    "name": "Gmail (API)",
+    "category": "EMAIL",
+    "phase1Mode": "API",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_google_ads",
+    "key": "GOOGLE_ADS",
+    "name": "Google Ads",
+    "category": "ADS",
+    "phase1Mode": "API",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_google_calendar",
+    "key": "GOOGLE_CALENDAR",
+    "name": "Google Calendar",
+    "category": "CALENDAR",
+    "phase1Mode": "API",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_google_meet",
+    "key": "GOOGLE_MEET",
+    "name": "Google Meet",
+    "category": "MEETING",
+    "phase1Mode": "API",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_homes_com",
+    "key": "HOMES_COM",
+    "name": "Homes.com",
+    "category": "LEAD_SOURCE",
+    "phase1Mode": "API",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_idx_mls",
+    "key": "IDX_MLS",
+    "name": "IDX / MLS Feed",
+    "category": "IDX_MLS",
+    "phase1Mode": "API",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_imap_email",
+    "key": "IMAP_EMAIL",
+    "name": "IMAP Email",
+    "category": "EMAIL",
+    "phase1Mode": "API",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_lead_aggregator_api",
+    "key": "LEAD_AGGREGATOR_API",
+    "name": "Generic Lead Aggregator API",
+    "category": "LEAD_SOURCE",
+    "phase1Mode": "API",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_lending_box",
+    "key": "LENDING_BOX",
+    "name": "Lending Box",
+    "category": "LOS",
+    "phase1Mode": "EXPORT_IMPORT",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_lendingpad",
+    "key": "LENDINGPAD",
+    "name": "LendingPad",
+    "category": "LOS",
+    "phase1Mode": "EXPORT_IMPORT",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_lendingtree",
+    "key": "LENDINGTREE",
+    "name": "LendingTree",
+    "category": "LEAD_SOURCE",
+    "phase1Mode": "API",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_linkedin",
+    "key": "LINKEDIN",
+    "name": "LinkedIn Lead Gen",
+    "category": "ADS",
+    "phase1Mode": "API",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_mx",
+    "key": "MX",
+    "name": "MX",
+    "category": "VERIFICATION",
+    "phase1Mode": "MANUAL_IMPORT",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_nerdwallet",
+    "key": "NERDWALLET",
+    "name": "NerdWallet",
+    "category": "LEAD_SOURCE",
+    "phase1Mode": "API",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_outlook_calendar",
+    "key": "OUTLOOK_CALENDAR",
+    "name": "Microsoft Outlook Calendar",
+    "category": "CALENDAR",
+    "phase1Mode": "API",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_plaid",
+    "key": "PLAID",
+    "name": "Plaid",
+    "category": "VERIFICATION",
+    "phase1Mode": "MANUAL_IMPORT",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_real_geeks",
+    "key": "REAL_GEEKS",
+    "name": "Real Geeks",
+    "category": "LEAD_SOURCE",
+    "phase1Mode": "API",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_realtor_com",
+    "key": "REALTOR_COM",
+    "name": "Realtor.com",
+    "category": "LEAD_SOURCE",
+    "phase1Mode": "API",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_redfin",
+    "key": "REDFIN",
+    "name": "Redfin",
+    "category": "LEAD_SOURCE",
+    "phase1Mode": "API",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_sierra",
+    "key": "SIERRA",
+    "name": "Sierra Interactive",
+    "category": "LEAD_SOURCE",
+    "phase1Mode": "API",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_sms_gateway",
+    "key": "SMS_GATEWAY",
+    "name": "SMS Gateway (mock)",
+    "category": "SMS",
+    "phase1Mode": "API",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_stripe",
+    "key": "STRIPE",
+    "name": "Stripe",
+    "category": "PAYMENT",
+    "phase1Mode": "API",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_tiktok_ads",
+    "key": "TIKTOK_ADS",
+    "name": "TikTok Ads",
+    "category": "ADS",
+    "phase1Mode": "API",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_voip_telephony",
+    "key": "VOIP_TELEPHONY",
+    "name": "VoIP / Click-to-call Provider (mock)",
+    "category": "TELEPHONY",
+    "phase1Mode": "API",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_work_number",
+    "key": "WORK_NUMBER",
+    "name": "The Work Number",
+    "category": "VERIFICATION",
+    "phase1Mode": "MANUAL_IMPORT",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_zillow",
+    "key": "ZILLOW",
+    "name": "Zillow",
+    "category": "LEAD_SOURCE",
+    "phase1Mode": "API",
+    "isAvailable": true
+  },
+  {
+    "id": "integration_zoom",
+    "key": "ZOOM",
+    "name": "Zoom",
+    "category": "MEETING",
+    "phase1Mode": "API",
+    "isAvailable": true
+  }
+]

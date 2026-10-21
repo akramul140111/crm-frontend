@@ -1,0 +1,123 @@
+[
+  {
+    "id": "seq_enrollment_001",
+    "sequenceId": "sequence_001",
+    "leadId": "lead_008",
+    "tenantId": "tenant_001",
+    "status": "ACTIVE",
+    "currentStep": 2,
+    "enrolledAt": "2026-10-19T13:02:00Z",
+    "exitReason": null,
+    "nextStepAt": "2026-10-21T17:00:00Z"
+  },
+  {
+    "id": "seq_enrollment_002",
+    "sequenceId": "sequence_001",
+    "leadId": "lead_009",
+    "tenantId": "tenant_001",
+    "status": "COMPLETED",
+    "currentStep": 5,
+    "enrolledAt": "2026-10-10T13:02:00Z",
+    "exitReason": "FINISHED",
+    "nextStepAt": null
+  },
+  {
+    "id": "seq_enrollment_003",
+    "sequenceId": "sequence_001",
+    "leadId": "lead_013",
+    "tenantId": "tenant_001",
+    "status": "ACTIVE",
+    "currentStep": 3,
+    "enrolledAt": "2026-10-18T13:02:00Z",
+    "exitReason": null,
+    "nextStepAt": "2026-10-23T17:00:00Z"
+  },
+  {
+    "id": "seq_enrollment_004",
+    "sequenceId": "sequence_001",
+    "leadId": "lead_014",
+    "tenantId": "tenant_001",
+    "status": "EXITED",
+    "currentStep": 2,
+    "enrolledAt": "2026-09-20T13:02:00Z",
+    "exitReason": "SMS_OPT_OUT",
+    "nextStepAt": null
+  },
+  {
+    "id": "seq_enrollment_005",
+    "sequenceId": "sequence_002",
+    "leadId": "lead_029",
+    "tenantId": "tenant_002",
+    "status": "ACTIVE",
+    "currentStep": 1,
+    "enrolledAt": "2026-10-19T13:02:00Z",
+    "exitReason": null,
+    "nextStepAt": "2026-10-22T17:00:00Z"
+  },
+  {
+    "id": "seq_enrollment_006",
+    "sequenceId": "sequence_002",
+    "leadId": "lead_025",
+    "tenantId": "tenant_002",
+    "status": "EXITED",
+    "currentStep": 3,
+    "enrolledAt": "2026-08-03T13:02:00Z",
+    "exitReason": "REPLIED",
+    "nextStepAt": null
+  },
+  {
+    "id": "seq_enrollment_007",
+    "sequenceId": "sequence_003",
+    "leadId": "lead_005",
+    "tenantId": "tenant_001",
+    "status": "ACTIVE",
+    "currentStep": 2,
+    "enrolledAt": "2026-06-12T13:02:00Z",
+    "exitReason": null,
+    "nextStepAt": "2026-10-21T17:00:00Z"
+  },
+  {
+    "id": "seq_enrollment_008",
+    "sequenceId": "sequence_004",
+    "leadId": "lead_028",
+    "tenantId": "tenant_002",
+    "status": "ACTIVE",
+    "currentStep": 1,
+    "enrolledAt": "2026-06-20T13:02:00Z",
+    "exitReason": null,
+    "nextStepAt": "2026-10-22T17:00:00Z"
+  },
+  {
+    "id": "seq_enrollment_009",
+    "sequenceId": "sequence_004",
+    "leadId": "lead_041",
+    "tenantId": "tenant_002",
+    "status": "ACTIVE",
+    "currentStep": 2,
+    "enrolledAt": "2026-03-02T13:02:00Z",
+    "exitReason": null,
+    "nextStepAt": "2026-10-23T17:00:00Z"
+  },
+  {
+    "id": "seq_enrollment_010",
+    "sequenceId": "sequence_005",
+    "leadId": "lead_016",
+    "tenantId": "tenant_003",
+    "status": "PAUSED",
+    "currentStep": 2,
+    "enrolledAt": "2026-08-27T13:02:00Z",
+    "exitReason": null,
+    "nextStepAt": null
+  },
+  {
+    "id": "seq_enrollment_011",
+    "sequenceId": "sequence_001",
+    "leadId": "lead_010",
+    "tenantId": "tenant_001",
+    "status": "COMPLETED",
+    "currentStep": 5,
+    "enrolledAt": "2026-07-15T13:02:00Z",
+    "exitReason": "FINISHED",
+    "nextStepAt": null
+  }
+]

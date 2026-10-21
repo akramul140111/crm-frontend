@@ -1,0 +1,168 @@
+[
+  {
+    "id": "verification_001",
+    "loanId": "loan_008",
+    "tenantId": "tenant_003",
+    "borrowerId": "borrower_008",
+    "verificationType": "VOE",
+    "provider": "WORK_NUMBER",
+    "status": "RECEIVED",
+    "data": {
+      "employerName": "Buckeye Analytics (Mock)",
+      "employmentStatus": "ACTIVE",
+      "monthlyIncome": 10200
+    },
+    "missingAlertRaised": false,
+    "importedByUserId": "user_032",
+    "documentId": "loan_document_065",
+    "importedAt": "2026-09-20T15:00:00Z",
+    "requestedAt": "2026-09-14T15:00:00Z"
+  },
+  {
+    "id": "verification_002",
+    "loanId": "loan_008",
+    "tenantId": "tenant_003",
+    "borrowerId": "borrower_008",
+    "verificationType": "VOA",
+    "provider": "PLAID",
+    "status": "RECEIVED",
+    "data": {
+      "accountsCount": 2,
+      "totalBalance": 142500,
+      "averageBalance60Days": 131200
+    },
+    "missingAlertRaised": false,
+    "importedByUserId": "user_032",
+    "documentId": null,
+    "importedAt": "2026-09-21T15:00:00Z",
+    "requestedAt": "2026-09-14T15:00:00Z"
+  },
+  {
+    "id": "verification_003",
+    "loanId": "loan_008",
+    "tenantId": "tenant_003",
+    "borrowerId": "borrower_008",
+    "verificationType": "VOD",
+    "provider": "ACCOUNTCHEK",
+    "status": "MISSING",
+    "data": null,
+    "missingAlertRaised": true,
+    "importedByUserId": "user_032",
+    "documentId": null,
+    "importedAt": null,
+    "requestedAt": "2026-09-14T15:00:00Z"
+  },
+  {
+    "id": "verification_004",
+    "loanId": "loan_009",
+    "tenantId": "tenant_003",
+    "borrowerId": "borrower_009",
+    "verificationType": "VOE",
+    "provider": "WORK_NUMBER",
+    "status": "MISMATCH",
+    "data": {
+      "employerName": "Olentangy Media Holdings (Mock)",
+      "employmentStatus": "ACTIVE",
+      "monthlyIncome": 6100
+    },
+    "missingAlertRaised": false,
+    "importedByUserId": "user_032",
+    "documentId": "loan_document_076",
+    "importedAt": "2026-09-18T15:00:00Z",
+    "requestedAt": "2026-09-09T15:00:00Z"
+  },
+  {
+    "id": "verification_005",
+    "loanId": "loan_009",
+    "tenantId": "tenant_003",
+    "borrowerId": "borrower_009",
+    "verificationType": "VOI",
+    "provider": "FINICITY",
+    "status": "RECEIVED",
+    "data": {
+      "verifiedMonthlyIncome": 6100,
+      "statedMonthlyIncome": 7400,
+      "varianceAmount": 1300
+    },
+    "missingAlertRaised": false,
+    "importedByUserId": "user_032",
+    "documentId": null,
+    "importedAt": "2026-09-19T15:00:00Z",
+    "requestedAt": "2026-09-09T15:00:00Z"
+  },
+  {
+    "id": "verification_006",
+    "loanId": "loan_010",
+    "tenantId": "tenant_003",
+    "borrowerId": "borrower_010",
+    "verificationType": "VOD",
+    "provider": "MX",
+    "status": "RECEIVED",
+    "data": {
+      "accountsCount": 1,
+      "totalBalance": 9800,
+      "monthlyDebtsVerified": 1450
+    },
+    "missingAlertRaised": false,
+    "importedByUserId": "user_032",
+    "documentId": null,
+    "importedAt": "2026-08-28T15:00:00Z",
+    "requestedAt": "2026-08-17T15:00:00Z"
+  },
+  {
+    "id": "verification_007",
+    "loanId": "loan_011",
+    "tenantId": "tenant_003",
+    "borrowerId": "borrower_011",
+    "verificationType": "VOE",
+    "provider": "WORK_NUMBER",
+    "status": "RECEIVED",
+    "data": {
+      "employerName": "Ohio Valley Rail (Mock)",
+      "employmentStatus": "ACTIVE",
+      "monthlyIncome": 8900
+    },
+    "missingAlertRaised": false,
+    "importedByUserId": "user_032",
+    "documentId": "loan_document_107",
+    "importedAt": "2026-05-16T15:00:00Z",
+    "requestedAt": "2026-05-04T15:00:00Z"
+  },
+  {
+    "id": "verification_008",
+    "loanId": "loan_011",
+    "tenantId": "tenant_003",
+    "borrowerId": "borrower_011",
+    "verificationType": "VOA",
+    "provider": "FINICITY",
+    "status": "RECEIVED",
+    "data": {
+      "accountsCount": 3,
+      "totalBalance": 61200
+    },
+    "missingAlertRaised": false,
+    "importedByUserId": "user_032",
+    "documentId": null,
+    "importedAt": "2026-05-17T15:00:00Z",
+    "requestedAt": "2026-05-04T15:00:00Z"
+  },
+  {
+    "id": "verification_009",
+    "loanId": "loan_002",
+    "tenantId": "tenant_001",
+    "borrowerId": "borrower_002",
+    "verificationType": "VOE",
+    "provider": "WORK_NUMBER",
+    "status": "RECEIVED",
+    "data": {
+      "employerName": "Lone Star Logistics (Mock)",
+      "employmentStatus": "ACTIVE",
+      "monthlyIncome": 11500
+    },
+    "missingAlertRaised": false,
+    "importedByUserId": "user_014",
+    "documentId": null,
+    "importedAt": "2026-09-20T15:00:00Z",
+    "requestedAt": "2026-09-06T15:00:00Z"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "billing_adjustment_001",
+    "tenantId": "tenant_001",
+    "invoiceId": "invoice_001",
+    "adjustmentType": "DISCOUNT",
+    "amount": 69.9,
+    "reason": "Loyalty discount 10% on plan (July)",
+    "appliedByUserId": "user_001",
+    "appliedAt": "2026-07-01T15:00:00Z"
+  },
+  {
+    "id": "billing_adjustment_002",
+    "tenantId": "tenant_004",
+    "invoiceId": "invoice_015",
+    "adjustmentType": "CREDIT",
+    "amount": 50,
+    "reason": "Service credit for IDX feed outage",
+    "appliedByUserId": "user_004",
+    "appliedAt": "2026-09-01T15:00:00Z"
+  },
+  {
+    "id": "billing_adjustment_003",
+    "tenantId": "tenant_006",
+    "invoiceId": "invoice_018",
+    "adjustmentType": "PRORATION_REFUND",
+    "amount": 135.1,
+    "reason": "Gold plan unused 12/31 days refunded on downgrade",
+    "appliedByUserId": null,
+    "appliedAt": "2026-08-20T15:00:00Z"
+  },
+  {
+    "id": "billing_adjustment_004",
+    "tenantId": "tenant_001",
+    "invoiceId": "invoice_003",
+    "adjustmentType": "REFUND",
+    "amount": 748,
+    "reason": "Duplicate charge refunded",
+    "appliedByUserId": "user_003",
+    "appliedAt": "2026-09-03T15:00:00Z"
+  }
+]

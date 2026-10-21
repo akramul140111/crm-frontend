@@ -1,0 +1,54 @@
+[
+  {
+    "id": "aml_kyc_001",
+    "loanId": "loan_008",
+    "tenantId": "tenant_003",
+    "borrowerId": "borrower_008",
+    "identityVerificationResult": "PASS",
+    "pepMatch": false,
+    "adverseMedia": "NONE",
+    "riskScore": 12,
+    "complianceFlags": [],
+    "reviewedByUserId": "user_033",
+    "reviewedAt": "2026-09-22T17:00:00Z"
+  },
+  {
+    "id": "aml_kyc_002",
+    "loanId": "loan_009",
+    "tenantId": "tenant_003",
+    "borrowerId": "borrower_009",
+    "identityVerificationResult": "REVIEW",
+    "pepMatch": false,
+    "adverseMedia": "FOUND_NOT_RELEVANT",
+    "riskScore": 72,
+    "complianceFlags": ["INCOME_SOURCE_REVIEW"],
+    "reviewedByUserId": "user_034",
+    "reviewedAt": "2026-09-17T17:00:00Z"
+  },
+  {
+    "id": "aml_kyc_003",
+    "loanId": "loan_010",
+    "tenantId": "tenant_003",
+    "borrowerId": "borrower_010",
+    "identityVerificationResult": "PASS",
+    "pepMatch": false,
+    "adverseMedia": "NONE",
+    "riskScore": 22,
+    "complianceFlags": [],
+    "reviewedByUserId": "user_033",
+    "reviewedAt": "2026-08-25T17:00:00Z"
+  },
+  {
+    "id": "aml_kyc_004",
+    "loanId": "loan_011",
+    "tenantId": "tenant_003",
+    "borrowerId": "borrower_011",
+    "identityVerificationResult": "PASS",
+    "pepMatch": false,
+    "adverseMedia": "NONE",
+    "riskScore": 27,
+    "complianceFlags": [],
+    "reviewedByUserId": "user_034",
+    "reviewedAt": "2026-05-12T17:00:00Z"
+  }
+]

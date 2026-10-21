@@ -1,0 +1,604 @@
+[
+  {
+    "id": "lead_score_001",
+    "leadId": "lead_001",
+    "tenantId": "tenant_001",
+    "score": 80,
+    "temperature": "HOT",
+    "method": "RULE_BASED",
+    "breakdown": {
+      "recency": 32,
+      "engagement": 28,
+      "fit": 20
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_002",
+    "leadId": "lead_002",
+    "tenantId": "tenant_001",
+    "score": 62,
+    "temperature": "WARM",
+    "method": "RULE_BASED",
+    "breakdown": {
+      "recency": 25,
+      "engagement": 22,
+      "fit": 15
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_003",
+    "leadId": "lead_003",
+    "tenantId": "tenant_001",
+    "score": 83,
+    "temperature": "HOT",
+    "method": "RULE_BASED",
+    "breakdown": {
+      "recency": 33,
+      "engagement": 29,
+      "fit": 21
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_004",
+    "leadId": "lead_004",
+    "tenantId": "tenant_001",
+    "score": 65,
+    "temperature": "WARM",
+    "method": "RULE_BASED",
+    "breakdown": {
+      "recency": 26,
+      "engagement": 23,
+      "fit": 16
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_005",
+    "leadId": "lead_005",
+    "tenantId": "tenant_001",
+    "score": 61,
+    "temperature": "WARM",
+    "method": "RULE_BASED",
+    "breakdown": {
+      "recency": 24,
+      "engagement": 21,
+      "fit": 16
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_006",
+    "leadId": "lead_006",
+    "tenantId": "tenant_001",
+    "score": 27,
+    "temperature": "COLD",
+    "method": "RULE_BASED",
+    "breakdown": {
+      "recency": 11,
+      "engagement": 9,
+      "fit": 7
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_007",
+    "leadId": "lead_007",
+    "tenantId": "tenant_001",
+    "score": 64,
+    "temperature": "WARM",
+    "method": "RULE_BASED",
+    "breakdown": {
+      "recency": 26,
+      "engagement": 22,
+      "fit": 16
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_008",
+    "leadId": "lead_008",
+    "tenantId": "tenant_001",
+    "score": 85,
+    "temperature": "HOT",
+    "method": "RULE_BASED",
+    "breakdown": {
+      "recency": 34,
+      "engagement": 30,
+      "fit": 21
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_009",
+    "leadId": "lead_009",
+    "tenantId": "tenant_001",
+    "score": 56,
+    "temperature": "WARM",
+    "method": "RULE_BASED",
+    "breakdown": {
+      "recency": 22,
+      "engagement": 20,
+      "fit": 14
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_010",
+    "leadId": "lead_010",
+    "tenantId": "tenant_001",
+    "score": 33,
+    "temperature": "COLD",
+    "method": "RULE_BASED",
+    "breakdown": {
+      "recency": 13,
+      "engagement": 12,
+      "fit": 8
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_011",
+    "leadId": "lead_011",
+    "tenantId": "tenant_001",
+    "score": 4,
+    "temperature": "DEAD",
+    "method": "RULE_BASED",
+    "breakdown": {
+      "recency": 2,
+      "engagement": 1,
+      "fit": 1
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_012",
+    "leadId": "lead_013",
+    "tenantId": "tenant_001",
+    "score": 55,
+    "temperature": "WARM",
+    "method": "RULE_BASED",
+    "breakdown": {
+      "recency": 22,
+      "engagement": 19,
+      "fit": 14
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_013",
+    "leadId": "lead_014",
+    "tenantId": "tenant_001",
+    "score": 32,
+    "temperature": "COLD",
+    "method": "RULE_BASED",
+    "breakdown": {
+      "recency": 13,
+      "engagement": 11,
+      "fit": 8
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_014",
+    "leadId": "lead_015",
+    "tenantId": "tenant_001",
+    "score": 58,
+    "temperature": "WARM",
+    "method": "RULE_BASED",
+    "breakdown": {
+      "recency": 23,
+      "engagement": 20,
+      "fit": 15
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_015",
+    "leadId": "lead_016",
+    "tenantId": "tenant_003",
+    "score": 90,
+    "temperature": "HOT",
+    "method": "RULE_BASED",
+    "breakdown": {
+      "recency": 36,
+      "engagement": 31,
+      "fit": 23
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_016",
+    "leadId": "lead_017",
+    "tenantId": "tenant_003",
+    "score": 61,
+    "temperature": "WARM",
+    "method": "RULE_BASED",
+    "breakdown": {
+      "recency": 24,
+      "engagement": 21,
+      "fit": 16
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_017",
+    "leadId": "lead_018",
+    "tenantId": "tenant_003",
+    "score": 27,
+    "temperature": "COLD",
+    "method": "RULE_BASED",
+    "breakdown": {
+      "recency": 11,
+      "engagement": 9,
+      "fit": 7
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_018",
+    "leadId": "lead_019",
+    "tenantId": "tenant_003",
+    "score": 64,
+    "temperature": "WARM",
+    "method": "RULE_BASED",
+    "breakdown": {
+      "recency": 26,
+      "engagement": 22,
+      "fit": 16
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_019",
+    "leadId": "lead_020",
+    "tenantId": "tenant_003",
+    "score": 85,
+    "temperature": "HOT",
+    "method": "RULE_BASED",
+    "breakdown": {
+      "recency": 34,
+      "engagement": 30,
+      "fit": 21
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_020",
+    "leadId": "lead_021",
+    "tenantId": "tenant_004",
+    "score": 81,
+    "temperature": "HOT",
+    "method": "ENGAGEMENT_SCORING",
+    "breakdown": {
+      "recency": 32,
+      "engagement": 28,
+      "fit": 21
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_021",
+    "leadId": "lead_022",
+    "tenantId": "tenant_004",
+    "score": 63,
+    "temperature": "WARM",
+    "method": "ENGAGEMENT_SCORING",
+    "breakdown": {
+      "recency": 25,
+      "engagement": 22,
+      "fit": 16
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_022",
+    "leadId": "lead_023",
+    "tenantId": "tenant_004",
+    "score": 59,
+    "temperature": "WARM",
+    "method": "ENGAGEMENT_SCORING",
+    "breakdown": {
+      "recency": 24,
+      "engagement": 21,
+      "fit": 14
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_023",
+    "leadId": "lead_024",
+    "tenantId": "tenant_002",
+    "score": 80,
+    "temperature": "HOT",
+    "method": "ENGAGEMENT_SCORING",
+    "breakdown": {
+      "recency": 32,
+      "engagement": 28,
+      "fit": 20
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_024",
+    "leadId": "lead_025",
+    "tenantId": "tenant_002",
+    "score": 87,
+    "temperature": "HOT",
+    "method": "ENGAGEMENT_SCORING",
+    "breakdown": {
+      "recency": 35,
+      "engagement": 30,
+      "fit": 22
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_025",
+    "leadId": "lead_026",
+    "tenantId": "tenant_002",
+    "score": 83,
+    "temperature": "HOT",
+    "method": "ENGAGEMENT_SCORING",
+    "breakdown": {
+      "recency": 33,
+      "engagement": 29,
+      "fit": 21
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_026",
+    "leadId": "lead_027",
+    "tenantId": "tenant_002",
+    "score": 65,
+    "temperature": "WARM",
+    "method": "ENGAGEMENT_SCORING",
+    "breakdown": {
+      "recency": 26,
+      "engagement": 23,
+      "fit": 16
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_027",
+    "leadId": "lead_028",
+    "tenantId": "tenant_002",
+    "score": 61,
+    "temperature": "WARM",
+    "method": "ENGAGEMENT_SCORING",
+    "breakdown": {
+      "recency": 24,
+      "engagement": 21,
+      "fit": 16
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_028",
+    "leadId": "lead_029",
+    "tenantId": "tenant_002",
+    "score": 82,
+    "temperature": "HOT",
+    "method": "ENGAGEMENT_SCORING",
+    "breakdown": {
+      "recency": 33,
+      "engagement": 29,
+      "fit": 20
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_029",
+    "leadId": "lead_030",
+    "tenantId": "tenant_002",
+    "score": 64,
+    "temperature": "WARM",
+    "method": "ENGAGEMENT_SCORING",
+    "breakdown": {
+      "recency": 26,
+      "engagement": 22,
+      "fit": 16
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_030",
+    "leadId": "lead_031",
+    "tenantId": "tenant_002",
+    "score": 60,
+    "temperature": "WARM",
+    "method": "ENGAGEMENT_SCORING",
+    "breakdown": {
+      "recency": 24,
+      "engagement": 21,
+      "fit": 15
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_031",
+    "leadId": "lead_032",
+    "tenantId": "tenant_002",
+    "score": 1,
+    "temperature": "DEAD",
+    "method": "ENGAGEMENT_SCORING",
+    "breakdown": {
+      "recency": 0,
+      "engagement": 0,
+      "fit": 1
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_032",
+    "leadId": "lead_033",
+    "tenantId": "tenant_002",
+    "score": 63,
+    "temperature": "WARM",
+    "method": "ENGAGEMENT_SCORING",
+    "breakdown": {
+      "recency": 25,
+      "engagement": 22,
+      "fit": 16
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_033",
+    "leadId": "lead_034",
+    "tenantId": "tenant_002",
+    "score": 29,
+    "temperature": "COLD",
+    "method": "ENGAGEMENT_SCORING",
+    "breakdown": {
+      "recency": 12,
+      "engagement": 10,
+      "fit": 7
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_034",
+    "leadId": "lead_035",
+    "tenantId": "tenant_002",
+    "score": 55,
+    "temperature": "WARM",
+    "method": "ENGAGEMENT_SCORING",
+    "breakdown": {
+      "recency": 22,
+      "engagement": 19,
+      "fit": 14
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_035",
+    "leadId": "lead_036",
+    "tenantId": "tenant_005",
+    "score": 62,
+    "temperature": "WARM",
+    "method": "ENGAGEMENT_SCORING",
+    "breakdown": {
+      "recency": 25,
+      "engagement": 22,
+      "fit": 15
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_036",
+    "leadId": "lead_037",
+    "tenantId": "tenant_005",
+    "score": 83,
+    "temperature": "HOT",
+    "method": "ENGAGEMENT_SCORING",
+    "breakdown": {
+      "recency": 33,
+      "engagement": 29,
+      "fit": 21
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_037",
+    "leadId": "lead_038",
+    "tenantId": "tenant_006",
+    "score": 65,
+    "temperature": "WARM",
+    "method": "RULE_BASED",
+    "breakdown": {
+      "recency": 26,
+      "engagement": 23,
+      "fit": 16
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_038",
+    "leadId": "lead_039",
+    "tenantId": "tenant_006",
+    "score": 31,
+    "temperature": "COLD",
+    "method": "RULE_BASED",
+    "breakdown": {
+      "recency": 12,
+      "engagement": 11,
+      "fit": 8
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_039",
+    "leadId": "lead_040",
+    "tenantId": "tenant_007",
+    "score": 57,
+    "temperature": "WARM",
+    "method": "RULE_BASED",
+    "breakdown": {
+      "recency": 23,
+      "engagement": 20,
+      "fit": 14
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_040",
+    "leadId": "lead_041",
+    "tenantId": "tenant_002",
+    "score": 64,
+    "temperature": "WARM",
+    "method": "ENGAGEMENT_SCORING",
+    "breakdown": {
+      "recency": 26,
+      "engagement": 22,
+      "fit": 16
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_041",
+    "leadId": "lead_042",
+    "tenantId": "tenant_004",
+    "score": 85,
+    "temperature": "HOT",
+    "method": "RULE_BASED",
+    "breakdown": {
+      "recency": 34,
+      "engagement": 30,
+      "fit": 21
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_042",
+    "leadId": "lead_043",
+    "tenantId": "tenant_004",
+    "score": 56,
+    "temperature": "WARM",
+    "method": "RULE_BASED",
+    "breakdown": {
+      "recency": 22,
+      "engagement": 20,
+      "fit": 14
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  },
+  {
+    "id": "lead_score_043",
+    "leadId": "lead_044",
+    "tenantId": "tenant_002",
+    "score": 63,
+    "temperature": "WARM",
+    "method": "ENGAGEMENT_SCORING",
+    "breakdown": {
+      "recency": 25,
+      "engagement": 22,
+      "fit": 16
+    },
+    "scoredAt": "2026-10-20T06:00:00Z"
+  }
+]

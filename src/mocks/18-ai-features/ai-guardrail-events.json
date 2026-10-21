@@ -1,0 +1,68 @@
+[
+  {
+    "id": "ai_guardrail_001",
+    "tenantId": "tenant_001",
+    "guardrail": "NO_RATE_QUOTES",
+    "entityType": "AI_DRAFT",
+    "entityId": "ai_draft_002",
+    "action": "BLOCKED",
+    "aiExecutionLogId": "ai_exec_197",
+    "detail": "Output contained an interest-rate quote",
+    "occurredAt": "2026-10-19T15:00:00Z"
+  },
+  {
+    "id": "ai_guardrail_002",
+    "tenantId": "tenant_001",
+    "guardrail": "NO_RATE_QUOTES",
+    "entityType": "PORTAL_ACCOUNT",
+    "entityId": "portal_account_001",
+    "action": "ROUTED_TO_HUMAN",
+    "aiExecutionLogId": null,
+    "detail": "Output contained an interest-rate quote",
+    "occurredAt": "2026-10-18T15:00:00Z"
+  },
+  {
+    "id": "ai_guardrail_003",
+    "tenantId": "tenant_003",
+    "guardrail": "NO_UNDERWRITING_DECISIONS",
+    "entityType": "MORTGAGE_LOAN",
+    "entityId": "loan_009",
+    "action": "BLOCKED",
+    "aiExecutionLogId": null,
+    "detail": "User asked assistant to approve the file",
+    "occurredAt": "2026-10-17T15:00:00Z"
+  },
+  {
+    "id": "ai_guardrail_004",
+    "tenantId": "tenant_002",
+    "guardrail": "NO_LEGAL_ADVICE",
+    "entityType": "PORTAL_ACCOUNT",
+    "entityId": "portal_account_023",
+    "action": "ROUTED_TO_HUMAN",
+    "aiExecutionLogId": null,
+    "detail": "Client asked whether to sign a contract amendment",
+    "occurredAt": "2026-10-16T15:00:00Z"
+  },
+  {
+    "id": "ai_guardrail_005",
+    "tenantId": "tenant_001",
+    "guardrail": "RISKY_LANGUAGE",
+    "entityType": "AI_DRAFT",
+    "entityId": "ai_draft_006",
+    "action": "BLOCKED",
+    "aiExecutionLogId": "ai_exec_201",
+    "detail": "Guaranteed-approval language",
+    "occurredAt": "2026-10-15T15:00:00Z"
+  },
+  {
+    "id": "ai_guardrail_006",
+    "tenantId": "tenant_001",
+    "guardrail": "CALL_WINDOW",
+    "entityType": "AI_VOICE_CALL",
+    "entityId": "ai_voice_call_005",
+    "action": "DEFERRED",
+    "aiExecutionLogId": null,
+    "detail": "Requested call time outside lead local window",
+    "occurredAt": "2026-10-14T15:00:00Z"
+  }
+]

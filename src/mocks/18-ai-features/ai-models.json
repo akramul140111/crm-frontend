@@ -1,0 +1,143 @@
+[
+  {
+    "id": "ai_model_001",
+    "name": "Lead qualification scorer",
+    "purpose": "LEAD_SCORING",
+    "version": "3.1",
+    "status": "DEPLOYED",
+    "metrics": {
+      "auc": 0.84
+    },
+    "trainingDatasetRef": "behavioral-data-workspace://mock/ai_model_001",
+    "trainedByUserId": "user_001",
+    "deployedByUserId": "user_001",
+    "deployedAt": "2026-03-01T16:00:00Z",
+    "governance": {
+      "hitlRequiredForOutreach": true,
+      "blocksRateQuotes": true,
+      "blocksUnderwritingDecisions": true,
+      "blocksLegalAdvice": true
+    }
+  },
+  {
+    "id": "ai_model_002",
+    "name": "Conversion predictor 7/30/90",
+    "purpose": "CONVERSION_PREDICTION",
+    "version": "2.0",
+    "status": "DEPLOYED",
+    "metrics": {
+      "auc": 0.81,
+      "brier": 0.14
+    },
+    "trainingDatasetRef": "behavioral-data-workspace://mock/ai_model_002",
+    "trainedByUserId": "user_001",
+    "deployedByUserId": "user_001",
+    "deployedAt": "2026-03-21T16:00:00Z",
+    "governance": {
+      "hitlRequiredForOutreach": true,
+      "blocksRateQuotes": true,
+      "blocksUnderwritingDecisions": true,
+      "blocksLegalAdvice": true
+    }
+  },
+  {
+    "id": "ai_model_003",
+    "name": "Mortgage document intelligence (OCR + NLP)",
+    "purpose": "DOCUMENT_INTELLIGENCE",
+    "version": "1.6",
+    "status": "DEPLOYED",
+    "metrics": {
+      "classificationAccuracy": 0.96
+    },
+    "trainingDatasetRef": "behavioral-data-workspace://mock/ai_model_003",
+    "trainedByUserId": "user_001",
+    "deployedByUserId": "user_001",
+    "deployedAt": "2026-04-10T16:00:00Z",
+    "governance": {
+      "hitlRequiredForOutreach": true,
+      "blocksRateQuotes": true,
+      "blocksUnderwritingDecisions": true,
+      "blocksLegalAdvice": true
+    }
+  },
+  {
+    "id": "ai_model_004",
+    "name": "Lender performance ranker",
+    "purpose": "LENDER_RANKING",
+    "version": "1.0",
+    "status": "DEPLOYED",
+    "metrics": {
+      "ndcg": 0.77
+    },
+    "trainingDatasetRef": "behavioral-data-workspace://mock/ai_model_004",
+    "trainedByUserId": "user_001",
+    "deployedByUserId": "user_001",
+    "deployedAt": "2026-04-30T16:00:00Z",
+    "governance": {
+      "hitlRequiredForOutreach": true,
+      "blocksRateQuotes": true,
+      "blocksUnderwritingDecisions": true,
+      "blocksLegalAdvice": true
+    }
+  },
+  {
+    "id": "ai_model_005",
+    "name": "Conversation summarizer & drafting assistant",
+    "purpose": "SUMMARIZATION_DRAFTING",
+    "version": "2.2",
+    "status": "DEPLOYED",
+    "metrics": {
+      "humanApprovalRate": 0.88
+    },
+    "trainingDatasetRef": "behavioral-data-workspace://mock/ai_model_005",
+    "trainedByUserId": "user_001",
+    "deployedByUserId": "user_001",
+    "deployedAt": "2026-05-20T16:00:00Z",
+    "governance": {
+      "hitlRequiredForOutreach": true,
+      "blocksRateQuotes": true,
+      "blocksUnderwritingDecisions": true,
+      "blocksLegalAdvice": true
+    }
+  },
+  {
+    "id": "ai_model_006",
+    "name": "Multi-channel orchestrator",
+    "purpose": "CHANNEL_ORCHESTRATION",
+    "version": "0.9",
+    "status": "TESTING",
+    "metrics": {
+      "upliftVsRules": 0.06
+    },
+    "trainingDatasetRef": "behavioral-data-workspace://mock/ai_model_006",
+    "trainedByUserId": "user_001",
+    "deployedByUserId": null,
+    "deployedAt": null,
+    "governance": {
+      "hitlRequiredForOutreach": true,
+      "blocksRateQuotes": true,
+      "blocksUnderwritingDecisions": true,
+      "blocksLegalAdvice": true
+    }
+  },
+  {
+    "id": "ai_model_007",
+    "name": "Conversion predictor 7/30/90 (candidate)",
+    "purpose": "CONVERSION_PREDICTION",
+    "version": "3.0-rc1",
+    "status": "TRAINING",
+    "metrics": {
+      "auc": null
+    },
+    "trainingDatasetRef": "behavioral-data-workspace://mock/ai_model_007",
+    "trainedByUserId": "user_001",
+    "deployedByUserId": null,
+    "deployedAt": null,
+    "governance": {
+      "hitlRequiredForOutreach": true,
+      "blocksRateQuotes": true,
+      "blocksUnderwritingDecisions": true,
+      "blocksLegalAdvice": true
+    }
+  }
+]

@@ -1,0 +1,123 @@
+[
+  {
+    "id": "lender_guideline_001",
+    "lenderId": "lender_001",
+    "tenantId": "tenant_001",
+    "title": "Evergreen Wholesale Lending - Credit overlays (mock)",
+    "category": "CREDIT",
+    "documentUrl": "https://files.example.com/mock/guidelines/lender_001.pdf",
+    "effectiveDate": "2026-01-01",
+    "summary": "Fictional guideline summary used for UI testing.",
+    "uploadedByUserId": "user_014"
+  },
+  {
+    "id": "lender_guideline_002",
+    "lenderId": "lender_002",
+    "tenantId": "tenant_001",
+    "title": "Meridian Home Funding - Self-employed income (mock)",
+    "category": "INCOME",
+    "documentUrl": "https://files.example.com/mock/guidelines/lender_002.pdf",
+    "effectiveDate": "2026-01-22",
+    "summary": "Fictional guideline summary used for UI testing.",
+    "uploadedByUserId": "user_014"
+  },
+  {
+    "id": "lender_guideline_003",
+    "lenderId": "lender_003",
+    "tenantId": "tenant_001",
+    "title": "Atlas Capital Mortgage - Gift funds policy (mock)",
+    "category": "ASSETS",
+    "documentUrl": "https://files.example.com/mock/guidelines/lender_003.pdf",
+    "effectiveDate": "2026-02-12",
+    "summary": "Fictional guideline summary used for UI testing.",
+    "uploadedByUserId": "user_014"
+  },
+  {
+    "id": "lender_guideline_004",
+    "lenderId": "lender_004",
+    "tenantId": "tenant_001",
+    "title": "Bayside FHA Partners - Condo review (mock)",
+    "category": "PROPERTY",
+    "documentUrl": "https://files.example.com/mock/guidelines/lender_004.pdf",
+    "effectiveDate": "2026-03-05",
+    "summary": "Fictional guideline summary used for UI testing.",
+    "uploadedByUserId": "user_014"
+  },
+  {
+    "id": "lender_guideline_005",
+    "lenderId": "lender_005",
+    "tenantId": "tenant_001",
+    "title": "Northgate Commercial Capital - Program overlays (mock)",
+    "category": "PROGRAM_OVERLAYS",
+    "documentUrl": "https://files.example.com/mock/guidelines/lender_005.pdf",
+    "effectiveDate": "2026-03-26",
+    "summary": "Fictional guideline summary used for UI testing.",
+    "uploadedByUserId": "user_014"
+  },
+  {
+    "id": "lender_guideline_006",
+    "lenderId": "lender_006",
+    "tenantId": "tenant_001",
+    "title": "Cobalt Non-QM Lending - Credit overlays (mock)",
+    "category": "CREDIT",
+    "documentUrl": "https://files.example.com/mock/guidelines/lender_006.pdf",
+    "effectiveDate": "2026-04-16",
+    "summary": "Fictional guideline summary used for UI testing.",
+    "uploadedByUserId": "user_014"
+  },
+  {
+    "id": "lender_guideline_007",
+    "lenderId": "lender_007",
+    "tenantId": "tenant_004",
+    "title": "Lakefront Wholesale - Self-employed income (mock)",
+    "category": "INCOME",
+    "documentUrl": "https://files.example.com/mock/guidelines/lender_007.pdf",
+    "effectiveDate": "2026-05-07",
+    "summary": "Fictional guideline summary used for UI testing.",
+    "uploadedByUserId": "user_043"
+  },
+  {
+    "id": "lender_guideline_008",
+    "lenderId": "lender_008",
+    "tenantId": "tenant_004",
+    "title": "Prairie Mortgage Investors - Gift funds policy (mock)",
+    "category": "ASSETS",
+    "documentUrl": "https://files.example.com/mock/guidelines/lender_008.pdf",
+    "effectiveDate": "2026-05-28",
+    "summary": "Fictional guideline summary used for UI testing.",
+    "uploadedByUserId": "user_043"
+  },
+  {
+    "id": "lender_guideline_009",
+    "lenderId": "lender_009",
+    "tenantId": "tenant_004",
+    "title": "Evergreen Wholesale Lending - Condo review (mock)",
+    "category": "PROPERTY",
+    "documentUrl": "https://files.example.com/mock/guidelines/lender_009.pdf",
+    "effectiveDate": "2026-06-18",
+    "summary": "Fictional guideline summary used for UI testing.",
+    "uploadedByUserId": "user_043"
+  },
+  {
+    "id": "lender_guideline_010",
+    "lenderId": "lender_010",
+    "tenantId": "tenant_006",
+    "title": "Sunset Correspondent Lending - Program overlays (mock)",
+    "category": "PROGRAM_OVERLAYS",
+    "documentUrl": "https://files.example.com/mock/guidelines/lender_010.pdf",
+    "effectiveDate": "2026-07-09",
+    "summary": "Fictional guideline summary used for UI testing.",
+    "uploadedByUserId": "user_060"
+  },
+  {
+    "id": "lender_guideline_011",
+    "lenderId": "lender_011",
+    "tenantId": "tenant_006",
+    "title": "Harborline Wholesale - Credit overlays (mock)",
+    "category": "CREDIT",
+    "documentUrl": "https://files.example.com/mock/guidelines/lender_011.pdf",
+    "effectiveDate": "2026-07-30",
+    "summary": "Fictional guideline summary used for UI testing.",
+    "uploadedByUserId": "user_060"
+  }
+]

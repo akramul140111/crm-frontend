@@ -1,0 +1,128 @@
+[
+  {
+    "id": "processing_fee_001",
+    "tenantId": "tenant_001",
+    "loanId": "loan_001",
+    "feeType": "PROCESSING_FEE",
+    "amount": 795,
+    "status": "PENDING",
+    "chargedAt": null
+  },
+  {
+    "id": "processing_fee_002",
+    "tenantId": "tenant_001",
+    "loanId": "loan_002",
+    "feeType": "PROCESSING_FEE",
+    "amount": 795,
+    "status": "PENDING",
+    "chargedAt": null
+  },
+  {
+    "id": "processing_fee_003",
+    "tenantId": "tenant_001",
+    "loanId": "loan_003",
+    "feeType": "PROCESSING_FEE",
+    "amount": 795,
+    "status": "PENDING",
+    "chargedAt": null
+  },
+  {
+    "id": "processing_fee_004",
+    "tenantId": "tenant_001",
+    "loanId": "loan_005",
+    "feeType": "PROCESSING_FEE",
+    "amount": 795,
+    "status": "CHARGED",
+    "chargedAt": "2026-08-14T20:00:00Z"
+  },
+  {
+    "id": "processing_fee_005",
+    "tenantId": "tenant_001",
+    "loanId": "loan_006",
+    "feeType": "PROCESSING_FEE",
+    "amount": 795,
+    "status": "WAIVED",
+    "chargedAt": null
+  },
+  {
+    "id": "processing_fee_006",
+    "tenantId": "tenant_003",
+    "loanId": "loan_008",
+    "feeType": "UNDERWRITING_FEE",
+    "amount": 995,
+    "status": "PENDING",
+    "chargedAt": null
+  },
+  {
+    "id": "processing_fee_007",
+    "tenantId": "tenant_003",
+    "loanId": "loan_008",
+    "feeType": "PROCESSING_FEE",
+    "amount": 650,
+    "status": "PENDING",
+    "chargedAt": null
+  },
+  {
+    "id": "processing_fee_008",
+    "tenantId": "tenant_003",
+    "loanId": "loan_009",
+    "feeType": "UNDERWRITING_FEE",
+    "amount": 995,
+    "status": "PENDING",
+    "chargedAt": null
+  },
+  {
+    "id": "processing_fee_009",
+    "tenantId": "tenant_003",
+    "loanId": "loan_009",
+    "feeType": "PROCESSING_FEE",
+    "amount": 650,
+    "status": "PENDING",
+    "chargedAt": null
+  },
+  {
+    "id": "processing_fee_010",
+    "tenantId": "tenant_003",
+    "loanId": "loan_010",
+    "feeType": "UNDERWRITING_FEE",
+    "amount": 995,
+    "status": "WAIVED",
+    "chargedAt": null
+  },
+  {
+    "id": "processing_fee_011",
+    "tenantId": "tenant_003",
+    "loanId": "loan_010",
+    "feeType": "PROCESSING_FEE",
+    "amount": 650,
+    "status": "WAIVED",
+    "chargedAt": null
+  },
+  {
+    "id": "processing_fee_012",
+    "tenantId": "tenant_003",
+    "loanId": "loan_011",
+    "feeType": "UNDERWRITING_FEE",
+    "amount": 995,
+    "status": "CHARGED",
+    "chargedAt": "2026-06-30T20:00:00Z"
+  },
+  {
+    "id": "processing_fee_013",
+    "tenantId": "tenant_003",
+    "loanId": "loan_011",
+    "feeType": "PROCESSING_FEE",
+    "amount": 650,
+    "status": "CHARGED",
+    "chargedAt": "2026-06-30T20:00:00Z"
+  },
+  {
+    "id": "processing_fee_014",
+    "tenantId": "tenant_004",
+    "loanId": "loan_012",
+    "feeType": "PROCESSING_FEE",
+    "amount": 695,
+    "status": "PENDING",
+    "chargedAt": null
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "id": "sub_addon_001",
+    "subscriptionId": "subscription_001",
+    "tenantId": "tenant_001",
+    "moduleId": "module_screen_share",
+    "priceMonthly": 49,
+    "status": "ACTIVE",
+    "activatedAt": "2026-03-01T15:00:00Z"
+  },
+  {
+    "id": "sub_addon_002",
+    "subscriptionId": "subscription_001",
+    "tenantId": "tenant_001",
+    "moduleId": "module_ai_voice",
+    "priceMonthly": 0,
+    "status": "TRIAL",
+    "activatedAt": "2026-03-16T15:00:00Z"
+  },
+  {
+    "id": "sub_addon_003",
+    "subscriptionId": "subscription_002",
+    "tenantId": "tenant_002",
+    "moduleId": "module_marketing_tools",
+    "priceMonthly": 79,
+    "status": "ACTIVE",
+    "activatedAt": "2026-03-31T15:00:00Z"
+  },
+  {
+    "id": "sub_addon_004",
+    "subscriptionId": "subscription_002",
+    "tenantId": "tenant_002",
+    "moduleId": "module_vendor_marketplace",
+    "priceMonthly": 29,
+    "status": "ACTIVE",
+    "activatedAt": "2026-04-15T15:00:00Z"
+  },
+  {
+    "id": "sub_addon_005",
+    "subscriptionId": "subscription_002",
+    "tenantId": "tenant_002",
+    "moduleId": "module_email_marketing",
+    "priceMonthly": 59,
+    "status": "ACTIVE",
+    "activatedAt": "2026-04-30T15:00:00Z"
+  },
+  {
+    "id": "sub_addon_006",
+    "subscriptionId": "subscription_004",
+    "tenantId": "tenant_004",
+    "moduleId": "module_live_transfer",
+    "priceMonthly": 0,
+    "status": "TRIAL",
+    "activatedAt": "2026-05-15T15:00:00Z"
+  },
+  {
+    "id": "sub_addon_007",
+    "subscriptionId": "subscription_006",
+    "tenantId": "tenant_006",
+    "moduleId": "module_esignature",
+    "priceMonthly": 0,
+    "status": "ENDED",
+    "activatedAt": "2026-05-30T15:00:00Z"
+  }
+]

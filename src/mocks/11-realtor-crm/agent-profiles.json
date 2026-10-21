@@ -1,0 +1,74 @@
+[
+  {
+    "id": "agent_profile_001",
+    "userId": "user_020",
+    "tenantId": "tenant_002",
+    "licenseNumber": "MOCK-RE-30200",
+    "licenseState": "CO",
+    "mlsMemberId": "MOCK-MLS-AGT-900",
+    "serviceAreas": ["Aurora", "Centennial", "Lakewood", "Englewood"],
+    "specialties": ["Brokerage management"],
+    "commissionSplitPercent": 100,
+    "isAcceptingLeads": true
+  },
+  {
+    "id": "agent_profile_002",
+    "userId": "user_021",
+    "tenantId": "tenant_002",
+    "licenseNumber": "MOCK-RE-30201",
+    "licenseState": "CO",
+    "mlsMemberId": "MOCK-MLS-AGT-901",
+    "serviceAreas": ["Aurora", "Centennial", "Lakewood", "Englewood"],
+    "specialties": ["Listings", "Relocation"],
+    "commissionSplitPercent": 70,
+    "isAcceptingLeads": true
+  },
+  {
+    "id": "agent_profile_003",
+    "userId": "user_022",
+    "tenantId": "tenant_002",
+    "licenseNumber": "MOCK-RE-30202",
+    "licenseState": "CO",
+    "mlsMemberId": "MOCK-MLS-AGT-902",
+    "serviceAreas": ["Aurora", "Centennial", "Lakewood", "Englewood"],
+    "specialties": ["First-time buyers", "Condos"],
+    "commissionSplitPercent": 70,
+    "isAcceptingLeads": true
+  },
+  {
+    "id": "agent_profile_004",
+    "userId": "user_024",
+    "tenantId": "tenant_002",
+    "licenseNumber": "MOCK-RE-30203",
+    "licenseState": "CO",
+    "mlsMemberId": "MOCK-MLS-AGT-903",
+    "serviceAreas": ["Aurora", "Centennial", "Lakewood", "Englewood"],
+    "specialties": ["Luxury"],
+    "commissionSplitPercent": 70,
+    "isAcceptingLeads": false
+  },
+  {
+    "id": "agent_profile_005",
+    "userId": "user_042",
+    "tenantId": "tenant_004",
+    "licenseNumber": "MOCK-RE-30204",
+    "licenseState": "IL",
+    "mlsMemberId": "MOCK-MLS-AGT-904",
+    "serviceAreas": ["Evanston", "Skokie", "Wilmette"],
+    "specialties": ["Buyer + finance bundles"],
+    "commissionSplitPercent": 70,
+    "isAcceptingLeads": true
+  },
+  {
+    "id": "agent_profile_006",
+    "userId": "user_051",
+    "tenantId": "tenant_005",
+    "licenseNumber": "MOCK-RE-30205",
+    "licenseState": "TX",
+    "mlsMemberId": "MOCK-MLS-AGT-905",
+    "serviceAreas": ["Austin"],
+    "specialties": ["Open houses"],
+    "commissionSplitPercent": 70,
+    "isAcceptingLeads": true
+  }
+]

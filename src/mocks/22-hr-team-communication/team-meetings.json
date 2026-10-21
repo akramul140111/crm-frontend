@@ -1,0 +1,54 @@
+[
+  {
+    "id": "team_meeting_001",
+    "tenantId": "tenant_002",
+    "organizerUserId": "user_020",
+    "attendeeUserIds": ["user_021", "user_022", "user_023"],
+    "provider": "ZOOM",
+    "title": "Weekly sales meeting",
+    "startsAt": "2026-10-19T15:30:00Z",
+    "endsAt": "2026-10-19T16:15:00Z",
+    "status": "COMPLETED",
+    "joinUrl": "https://meet.example.com/mock/1",
+    "integrationConfigurationId": "integration_config_014"
+  },
+  {
+    "id": "team_meeting_002",
+    "tenantId": "tenant_002",
+    "organizerUserId": "user_020",
+    "attendeeUserIds": ["user_021", "user_022", "user_023"],
+    "provider": "ZOOM",
+    "title": "Weekly sales meeting",
+    "startsAt": "2026-10-26T15:30:00Z",
+    "endsAt": "2026-10-26T16:15:00Z",
+    "status": "SCHEDULED",
+    "joinUrl": "https://meet.example.com/mock/2",
+    "integrationConfigurationId": "integration_config_014"
+  },
+  {
+    "id": "team_meeting_003",
+    "tenantId": "tenant_003",
+    "organizerUserId": "user_035",
+    "attendeeUserIds": ["user_031", "user_032", "user_033", "user_034"],
+    "provider": "GOOGLE_MEET",
+    "title": "Pipeline & conditions huddle",
+    "startsAt": "2026-10-20T13:30:00Z",
+    "endsAt": "2026-10-20T14:15:00Z",
+    "status": "COMPLETED",
+    "joinUrl": "https://meet.example.com/mock/3",
+    "integrationConfigurationId": "integration_config_017"
+  },
+  {
+    "id": "team_meeting_004",
+    "tenantId": "tenant_001",
+    "organizerUserId": "user_011",
+    "attendeeUserIds": ["user_012", "user_013", "user_014"],
+    "provider": "ZOOM",
+    "title": "Stuck files review",
+    "startsAt": "2026-10-21T15:00:00Z",
+    "endsAt": "2026-10-21T15:45:00Z",
+    "status": "SCHEDULED",
+    "joinUrl": "https://meet.example.com/mock/4",
+    "integrationConfigurationId": null
+  }
+]

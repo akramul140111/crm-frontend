@@ -1,0 +1,42 @@
+[
+  {
+    "id": "reseller_gateway_001",
+    "resellerId": "reseller_001",
+    "gateway": "STRIPE",
+    "status": "CONNECTED",
+    "connectedAccountRef": "acct_mock_reseller_001_stripe",
+    "applicationFeePercent": 20,
+    "feeDeductionTiming": "AT_TRANSACTION",
+    "connectedAt": "2025-12-01T12:00:00Z"
+  },
+  {
+    "id": "reseller_gateway_002",
+    "resellerId": "reseller_001",
+    "gateway": "CHARGEBEE",
+    "status": "CONNECTED",
+    "connectedAccountRef": "acct_mock_reseller_001_chargebee",
+    "applicationFeePercent": 20,
+    "feeDeductionTiming": "AT_TRANSACTION",
+    "connectedAt": "2025-12-31T12:00:00Z"
+  },
+  {
+    "id": "reseller_gateway_003",
+    "resellerId": "reseller_002",
+    "gateway": "STRIPE",
+    "status": "CONNECTED",
+    "connectedAccountRef": "acct_mock_reseller_002_stripe",
+    "applicationFeePercent": 25,
+    "feeDeductionTiming": "AT_TRANSACTION",
+    "connectedAt": "2026-01-30T12:00:00Z"
+  },
+  {
+    "id": "reseller_gateway_004",
+    "resellerId": "reseller_003",
+    "gateway": "STRIPE",
+    "status": "RESTRICTED",
+    "connectedAccountRef": "acct_mock_reseller_003_stripe",
+    "applicationFeePercent": 20,
+    "feeDeductionTiming": "AT_TRANSACTION",
+    "connectedAt": "2026-03-01T12:00:00Z"
+  }
+]

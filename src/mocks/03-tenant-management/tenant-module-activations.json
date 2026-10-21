@@ -1,0 +1,603 @@
+[
+  {
+    "id": "module_activation_001",
+    "tenantId": "tenant_001",
+    "moduleId": "module_mortgage_crm",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_001",
+    "activatedAt": "2026-01-10T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_002",
+    "tenantId": "tenant_001",
+    "moduleId": "module_customer_portals",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_001",
+    "activatedAt": "2026-01-13T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_003",
+    "tenantId": "tenant_001",
+    "moduleId": "module_hr_tracking",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_001",
+    "activatedAt": "2026-01-16T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_004",
+    "tenantId": "tenant_001",
+    "moduleId": "module_team_communication",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_001",
+    "activatedAt": "2026-01-19T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_005",
+    "tenantId": "tenant_001",
+    "moduleId": "module_esignature",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_001",
+    "activatedAt": "2026-01-22T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_006",
+    "tenantId": "tenant_001",
+    "moduleId": "module_ai_drafting",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_001",
+    "activatedAt": "2026-01-25T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_007",
+    "tenantId": "tenant_001",
+    "moduleId": "module_ai_nurture_bot",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_001",
+    "activatedAt": "2026-01-28T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_008",
+    "tenantId": "tenant_001",
+    "moduleId": "module_email_marketing",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_001",
+    "activatedAt": "2026-01-31T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_009",
+    "tenantId": "tenant_001",
+    "moduleId": "module_dnc_scrubber",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_001",
+    "activatedAt": "2026-02-03T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_010",
+    "tenantId": "tenant_001",
+    "moduleId": "module_ai_voice",
+    "status": "TRIAL",
+    "source": "ADD_ON",
+    "usageCap": {
+      "unit": "ACTIONS_PER_MONTH",
+      "value": 2500
+    },
+    "activatedByUserId": "user_001",
+    "activatedAt": "2026-02-06T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_011",
+    "tenantId": "tenant_001",
+    "moduleId": "module_screen_share",
+    "status": "ACTIVE",
+    "source": "ADD_ON",
+    "usageCap": {
+      "unit": "ACTIONS_PER_MONTH",
+      "value": 2500
+    },
+    "activatedByUserId": "user_001",
+    "activatedAt": "2026-02-09T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_012",
+    "tenantId": "tenant_002",
+    "moduleId": "module_realtor_crm",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_004",
+    "activatedAt": "2026-02-12T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_013",
+    "tenantId": "tenant_002",
+    "moduleId": "module_customer_portals",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_004",
+    "activatedAt": "2026-02-15T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_014",
+    "tenantId": "tenant_002",
+    "moduleId": "module_hr_tracking",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_004",
+    "activatedAt": "2026-02-18T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_015",
+    "tenantId": "tenant_002",
+    "moduleId": "module_team_communication",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_004",
+    "activatedAt": "2026-02-21T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_016",
+    "tenantId": "tenant_002",
+    "moduleId": "module_esignature",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_004",
+    "activatedAt": "2026-02-24T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_017",
+    "tenantId": "tenant_002",
+    "moduleId": "module_ai_drafting",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_004",
+    "activatedAt": "2026-02-27T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_018",
+    "tenantId": "tenant_002",
+    "moduleId": "module_marketing_tools",
+    "status": "ACTIVE",
+    "source": "ADD_ON",
+    "usageCap": {
+      "unit": "ACTIONS_PER_MONTH",
+      "value": 2500
+    },
+    "activatedByUserId": "user_004",
+    "activatedAt": "2026-03-02T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_019",
+    "tenantId": "tenant_002",
+    "moduleId": "module_vendor_marketplace",
+    "status": "ACTIVE",
+    "source": "ADD_ON",
+    "usageCap": {
+      "unit": "ACTIONS_PER_MONTH",
+      "value": 2500
+    },
+    "activatedByUserId": "user_004",
+    "activatedAt": "2026-03-05T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_020",
+    "tenantId": "tenant_002",
+    "moduleId": "module_email_marketing",
+    "status": "ACTIVE",
+    "source": "ADD_ON",
+    "usageCap": {
+      "unit": "ACTIONS_PER_MONTH",
+      "value": 2500
+    },
+    "activatedByUserId": "user_004",
+    "activatedAt": "2026-03-08T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_021",
+    "tenantId": "tenant_003",
+    "moduleId": "module_mortgage_crm",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_001",
+    "activatedAt": "2026-03-11T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_022",
+    "tenantId": "tenant_003",
+    "moduleId": "module_customer_portals",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_001",
+    "activatedAt": "2026-03-14T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_023",
+    "tenantId": "tenant_003",
+    "moduleId": "module_hr_tracking",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_001",
+    "activatedAt": "2026-03-17T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_024",
+    "tenantId": "tenant_003",
+    "moduleId": "module_team_communication",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_001",
+    "activatedAt": "2026-03-20T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_025",
+    "tenantId": "tenant_003",
+    "moduleId": "module_esignature",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_001",
+    "activatedAt": "2026-03-23T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_026",
+    "tenantId": "tenant_003",
+    "moduleId": "module_ai_drafting",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_001",
+    "activatedAt": "2026-03-26T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_027",
+    "tenantId": "tenant_003",
+    "moduleId": "module_ai_nurture_bot",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_001",
+    "activatedAt": "2026-03-29T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_028",
+    "tenantId": "tenant_003",
+    "moduleId": "module_email_marketing",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_001",
+    "activatedAt": "2026-04-01T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_029",
+    "tenantId": "tenant_003",
+    "moduleId": "module_dnc_scrubber",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_001",
+    "activatedAt": "2026-04-04T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_030",
+    "tenantId": "tenant_003",
+    "moduleId": "module_direct_lender_layer",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_001",
+    "activatedAt": "2026-04-07T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_031",
+    "tenantId": "tenant_003",
+    "moduleId": "module_outbound_dialing",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_001",
+    "activatedAt": "2026-04-10T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_032",
+    "tenantId": "tenant_004",
+    "moduleId": "module_mortgage_crm",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_004",
+    "activatedAt": "2026-04-13T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_033",
+    "tenantId": "tenant_004",
+    "moduleId": "module_realtor_crm",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_004",
+    "activatedAt": "2026-04-16T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_034",
+    "tenantId": "tenant_004",
+    "moduleId": "module_customer_portals",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_004",
+    "activatedAt": "2026-04-19T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_035",
+    "tenantId": "tenant_004",
+    "moduleId": "module_hr_tracking",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_004",
+    "activatedAt": "2026-04-22T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_036",
+    "tenantId": "tenant_004",
+    "moduleId": "module_team_communication",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_004",
+    "activatedAt": "2026-04-25T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_037",
+    "tenantId": "tenant_004",
+    "moduleId": "module_esignature",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_004",
+    "activatedAt": "2026-04-28T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_038",
+    "tenantId": "tenant_004",
+    "moduleId": "module_ai_drafting",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_004",
+    "activatedAt": "2026-05-01T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_039",
+    "tenantId": "tenant_004",
+    "moduleId": "module_live_transfer",
+    "status": "TRIAL",
+    "source": "ADD_ON",
+    "usageCap": {
+      "unit": "ACTIONS_PER_MONTH",
+      "value": 2500
+    },
+    "activatedByUserId": "user_004",
+    "activatedAt": "2026-05-04T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_040",
+    "tenantId": "tenant_005",
+    "moduleId": "module_realtor_crm",
+    "status": "TRIAL",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_005",
+    "activatedAt": "2026-05-07T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_041",
+    "tenantId": "tenant_005",
+    "moduleId": "module_customer_portals",
+    "status": "TRIAL",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_005",
+    "activatedAt": "2026-05-10T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_042",
+    "tenantId": "tenant_005",
+    "moduleId": "module_hr_tracking",
+    "status": "TRIAL",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_005",
+    "activatedAt": "2026-05-13T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_043",
+    "tenantId": "tenant_005",
+    "moduleId": "module_team_communication",
+    "status": "TRIAL",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_005",
+    "activatedAt": "2026-05-16T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_044",
+    "tenantId": "tenant_006",
+    "moduleId": "module_mortgage_crm",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_005",
+    "activatedAt": "2026-05-19T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_045",
+    "tenantId": "tenant_006",
+    "moduleId": "module_customer_portals",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_005",
+    "activatedAt": "2026-05-22T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_046",
+    "tenantId": "tenant_006",
+    "moduleId": "module_hr_tracking",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_005",
+    "activatedAt": "2026-05-25T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_047",
+    "tenantId": "tenant_006",
+    "moduleId": "module_team_communication",
+    "status": "ACTIVE",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_005",
+    "activatedAt": "2026-05-28T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_048",
+    "tenantId": "tenant_006",
+    "moduleId": "module_esignature",
+    "status": "READ_ONLY",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_005",
+    "activatedAt": "2026-05-31T12:00:00Z",
+    "readOnlySince": "2026-09-01T00:00:00Z"
+  },
+  {
+    "id": "module_activation_049",
+    "tenantId": "tenant_006",
+    "moduleId": "module_ai_drafting",
+    "status": "READ_ONLY",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_005",
+    "activatedAt": "2026-06-03T12:00:00Z",
+    "readOnlySince": "2026-09-01T00:00:00Z"
+  },
+  {
+    "id": "module_activation_050",
+    "tenantId": "tenant_007",
+    "moduleId": "module_mortgage_crm",
+    "status": "SUSPENDED",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_001",
+    "activatedAt": "2026-06-06T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_051",
+    "tenantId": "tenant_007",
+    "moduleId": "module_customer_portals",
+    "status": "SUSPENDED",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_001",
+    "activatedAt": "2026-06-09T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_052",
+    "tenantId": "tenant_007",
+    "moduleId": "module_hr_tracking",
+    "status": "SUSPENDED",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_001",
+    "activatedAt": "2026-06-12T12:00:00Z",
+    "readOnlySince": null
+  },
+  {
+    "id": "module_activation_053",
+    "tenantId": "tenant_007",
+    "moduleId": "module_team_communication",
+    "status": "SUSPENDED",
+    "source": "PLAN",
+    "usageCap": null,
+    "activatedByUserId": "user_001",
+    "activatedAt": "2026-06-15T12:00:00Z",
+    "readOnlySince": null
+  }
+]

@@ -1,0 +1,252 @@
+[
+  {
+    "id": "integration_config_001",
+    "tenantId": null,
+    "integrationId": "integration_stripe",
+    "status": "CONNECTED",
+    "credentialRef": "vault://mock/platform/stripe",
+    "settings": {},
+    "connectedByUserId": "user_001",
+    "connectedAt": "2026-01-10T15:00:00Z",
+    "lastSyncAt": "2026-10-20T10:00:00Z",
+    "lastError": null
+  },
+  {
+    "id": "integration_config_002",
+    "tenantId": null,
+    "integrationId": "integration_chargebee",
+    "status": "CONNECTED",
+    "credentialRef": "vault://mock/platform/chargebee",
+    "settings": {},
+    "connectedByUserId": "user_001",
+    "connectedAt": "2026-01-19T15:00:00Z",
+    "lastSyncAt": "2026-10-20T11:00:00Z",
+    "lastError": null
+  },
+  {
+    "id": "integration_config_003",
+    "tenantId": "tenant_001",
+    "integrationId": "integration_arive",
+    "status": "CONNECTED",
+    "credentialRef": "vault://mock/tenant_001/arive",
+    "settings": {},
+    "connectedByUserId": "user_010",
+    "connectedAt": "2026-01-28T15:00:00Z",
+    "lastSyncAt": "2026-10-20T12:00:00Z",
+    "lastError": null
+  },
+  {
+    "id": "integration_config_004",
+    "tenantId": "tenant_001",
+    "integrationId": "integration_zillow",
+    "status": "CONNECTED",
+    "credentialRef": "vault://mock/tenant_001/zillow",
+    "settings": {},
+    "connectedByUserId": "user_010",
+    "connectedAt": "2026-02-06T15:00:00Z",
+    "lastSyncAt": "2026-10-20T13:00:00Z",
+    "lastError": null
+  },
+  {
+    "id": "integration_config_005",
+    "tenantId": "tenant_001",
+    "integrationId": "integration_lendingtree",
+    "status": "CONNECTED",
+    "credentialRef": "vault://mock/tenant_001/lendingtree",
+    "settings": {},
+    "connectedByUserId": "user_010",
+    "connectedAt": "2026-02-15T15:00:00Z",
+    "lastSyncAt": "2026-10-20T14:00:00Z",
+    "lastError": null
+  },
+  {
+    "id": "integration_config_006",
+    "tenantId": "tenant_001",
+    "integrationId": "integration_google_calendar",
+    "status": "CONNECTED",
+    "credentialRef": "vault://mock/tenant_001/google_calendar",
+    "settings": {
+      "twoWaySync": true
+    },
+    "connectedByUserId": "user_012",
+    "connectedAt": "2026-02-24T15:00:00Z",
+    "lastSyncAt": "2026-10-20T15:00:00Z",
+    "lastError": null
+  },
+  {
+    "id": "integration_config_007",
+    "tenantId": "tenant_001",
+    "integrationId": "integration_facebook_ads",
+    "status": "ERROR",
+    "credentialRef": "vault://mock/tenant_001/facebook_ads",
+    "settings": {},
+    "connectedByUserId": "user_010",
+    "connectedAt": "2026-03-05T15:00:00Z",
+    "lastSyncAt": "2026-10-18T09:00:00Z",
+    "lastError": "OAuth token expired - reconnect required (mock)"
+  },
+  {
+    "id": "integration_config_008",
+    "tenantId": "tenant_001",
+    "integrationId": "integration_voip_telephony",
+    "status": "CONNECTED",
+    "credentialRef": "vault://mock/tenant_001/voip_telephony",
+    "settings": {},
+    "connectedByUserId": "user_010",
+    "connectedAt": "2026-03-14T15:00:00Z",
+    "lastSyncAt": "2026-10-20T11:00:00Z",
+    "lastError": null
+  },
+  {
+    "id": "integration_config_009",
+    "tenantId": "tenant_001",
+    "integrationId": "integration_bankrate",
+    "status": "CONNECTED",
+    "credentialRef": "vault://mock/tenant_001/bankrate",
+    "settings": {},
+    "connectedByUserId": "user_010",
+    "connectedAt": "2026-03-23T15:00:00Z",
+    "lastSyncAt": "2026-10-20T12:00:00Z",
+    "lastError": null
+  },
+  {
+    "id": "integration_config_010",
+    "tenantId": "tenant_002",
+    "integrationId": "integration_idx_mls",
+    "status": "CONNECTED",
+    "credentialRef": "vault://mock/tenant_002/idx_mls",
+    "settings": {
+      "mlsBoard": "MOCK-MLS-BOARD",
+      "refreshMinutes": 15
+    },
+    "connectedByUserId": "user_020",
+    "connectedAt": "2026-04-01T15:00:00Z",
+    "lastSyncAt": "2026-10-20T13:00:00Z",
+    "lastError": null
+  },
+  {
+    "id": "integration_config_011",
+    "tenantId": "tenant_002",
+    "integrationId": "integration_redfin",
+    "status": "CONNECTED",
+    "credentialRef": "vault://mock/tenant_002/redfin",
+    "settings": {},
+    "connectedByUserId": "user_020",
+    "connectedAt": "2026-04-10T15:00:00Z",
+    "lastSyncAt": "2026-10-20T14:00:00Z",
+    "lastError": null
+  },
+  {
+    "id": "integration_config_012",
+    "tenantId": "tenant_002",
+    "integrationId": "integration_outlook_calendar",
+    "status": "CONNECTED",
+    "credentialRef": "vault://mock/tenant_002/outlook_calendar",
+    "settings": {
+      "twoWaySync": true
+    },
+    "connectedByUserId": "user_021",
+    "connectedAt": "2026-04-19T15:00:00Z",
+    "lastSyncAt": "2026-10-20T15:00:00Z",
+    "lastError": null
+  },
+  {
+    "id": "integration_config_013",
+    "tenantId": "tenant_002",
+    "integrationId": "integration_real_geeks",
+    "status": "DISCONNECTED",
+    "credentialRef": "vault://mock/tenant_002/real_geeks",
+    "settings": {},
+    "connectedByUserId": "user_020",
+    "connectedAt": "2026-04-28T15:00:00Z",
+    "lastSyncAt": null,
+    "lastError": null
+  },
+  {
+    "id": "integration_config_014",
+    "tenantId": "tenant_002",
+    "integrationId": "integration_zoom",
+    "status": "CONNECTED",
+    "credentialRef": "vault://mock/tenant_002/zoom",
+    "settings": {},
+    "connectedByUserId": "user_020",
+    "connectedAt": "2026-05-07T15:00:00Z",
+    "lastSyncAt": "2026-10-20T11:00:00Z",
+    "lastError": null
+  },
+  {
+    "id": "integration_config_015",
+    "tenantId": "tenant_003",
+    "integrationId": "integration_encompass",
+    "status": "CONNECTED",
+    "credentialRef": "vault://mock/tenant_003/encompass",
+    "settings": {},
+    "connectedByUserId": "user_030",
+    "connectedAt": "2026-05-16T15:00:00Z",
+    "lastSyncAt": "2026-10-20T12:00:00Z",
+    "lastError": null
+  },
+  {
+    "id": "integration_config_016",
+    "tenantId": "tenant_003",
+    "integrationId": "integration_gmail_api",
+    "status": "CONNECTED",
+    "credentialRef": "vault://mock/tenant_003/gmail_api",
+    "settings": {},
+    "connectedByUserId": "user_030",
+    "connectedAt": "2026-05-25T15:00:00Z",
+    "lastSyncAt": "2026-10-20T13:00:00Z",
+    "lastError": null
+  },
+  {
+    "id": "integration_config_017",
+    "tenantId": "tenant_003",
+    "integrationId": "integration_google_meet",
+    "status": "CONNECTED",
+    "credentialRef": "vault://mock/tenant_003/google_meet",
+    "settings": {},
+    "connectedByUserId": "user_030",
+    "connectedAt": "2026-06-03T15:00:00Z",
+    "lastSyncAt": "2026-10-20T14:00:00Z",
+    "lastError": null
+  },
+  {
+    "id": "integration_config_018",
+    "tenantId": "tenant_004",
+    "integrationId": "integration_lendingpad",
+    "status": "PENDING_AUTH",
+    "credentialRef": "vault://mock/tenant_004/lendingpad",
+    "settings": {},
+    "connectedByUserId": "user_040",
+    "connectedAt": "2026-06-12T15:00:00Z",
+    "lastSyncAt": null,
+    "lastError": null
+  },
+  {
+    "id": "integration_config_019",
+    "tenantId": "tenant_004",
+    "integrationId": "integration_idx_mls",
+    "status": "CONNECTED",
+    "credentialRef": "vault://mock/tenant_004/idx_mls",
+    "settings": {
+      "mlsBoard": "MOCK-MLS-BOARD",
+      "refreshMinutes": 15
+    },
+    "connectedByUserId": "user_040",
+    "connectedAt": "2026-06-21T15:00:00Z",
+    "lastSyncAt": "2026-10-20T10:00:00Z",
+    "lastError": null
+  },
+  {
+    "id": "integration_config_020",
+    "tenantId": "tenant_006",
+    "integrationId": "integration_imap_email",
+    "status": "CONNECTED",
+    "credentialRef": "vault://mock/tenant_006/imap_email",
+    "settings": {},
+    "connectedByUserId": "user_060",
+    "connectedAt": "2026-06-30T15:00:00Z",
+    "lastSyncAt": "2026-10-20T11:00:00Z",
+    "lastError": null
+  }
+]

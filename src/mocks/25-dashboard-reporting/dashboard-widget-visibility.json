@@ -1,0 +1,82 @@
+[
+  {
+    "id": "widget_visibility_001",
+    "tenantId": "tenant_001",
+    "roleId": "role_loan_officer",
+    "widgetKey": "revenueProjection",
+    "isVisible": true,
+    "configuredByUserId": "user_010"
+  },
+  {
+    "id": "widget_visibility_002",
+    "tenantId": "tenant_001",
+    "roleId": "role_assistant_lo",
+    "widgetKey": "revenueProjection",
+    "isVisible": false,
+    "configuredByUserId": "user_010"
+  },
+  {
+    "id": "widget_visibility_003",
+    "tenantId": "tenant_001",
+    "roleId": "role_loan_processor",
+    "widgetKey": "processingAlerts",
+    "isVisible": true,
+    "configuredByUserId": "user_010"
+  },
+  {
+    "id": "widget_visibility_004",
+    "tenantId": "tenant_001",
+    "roleId": "role_loan_processor",
+    "widgetKey": "commissionAnalytics",
+    "isVisible": false,
+    "configuredByUserId": "user_010"
+  },
+  {
+    "id": "widget_visibility_005",
+    "tenantId": "tenant_001",
+    "roleId": "role_branch_manager",
+    "widgetKey": "teamPerformance",
+    "isVisible": true,
+    "configuredByUserId": "user_010"
+  },
+  {
+    "id": "widget_visibility_006",
+    "tenantId": "tenant_002",
+    "roleId": "role_realtor",
+    "widgetKey": "commissionAnalytics",
+    "isVisible": true,
+    "configuredByUserId": "user_020"
+  },
+  {
+    "id": "widget_visibility_007",
+    "tenantId": "tenant_002",
+    "roleId": "role_assistant",
+    "widgetKey": "commissionAnalytics",
+    "isVisible": false,
+    "configuredByUserId": "user_020"
+  },
+  {
+    "id": "widget_visibility_008",
+    "tenantId": "tenant_003",
+    "roleId": "role_underwriter",
+    "widgetKey": "riskFlags",
+    "isVisible": true,
+    "configuredByUserId": "user_030"
+  },
+  {
+    "id": "widget_visibility_009",
+    "tenantId": "tenant_003",
+    "roleId": "role_loan_officer",
+    "widgetKey": "riskFlags",
+    "isVisible": false,
+    "configuredByUserId": "user_030"
+  },
+  {
+    "id": "widget_visibility_010",
+    "tenantId": "tenant_004",
+    "roleId": "role_realtor",
+    "widgetKey": "mortgagePipeline",
+    "isVisible": true,
+    "configuredByUserId": "user_040"
+  }
+]

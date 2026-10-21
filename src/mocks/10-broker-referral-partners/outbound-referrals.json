@@ -1,0 +1,68 @@
+[
+  {
+    "id": "outbound_referral_001",
+    "tenantId": "tenant_001",
+    "leadId": "lead_007",
+    "fromUserId": "user_012",
+    "partnerId": "partner_002",
+    "referredAt": "2026-10-03T16:00:00Z",
+    "outcome": "PENDING",
+    "outcomeAt": null,
+    "notes": null
+  },
+  {
+    "id": "outbound_referral_002",
+    "tenantId": "tenant_001",
+    "leadId": "lead_011",
+    "fromUserId": "user_013",
+    "partnerId": "partner_001",
+    "referredAt": "2025-09-01T16:00:00Z",
+    "outcome": "DECLINED",
+    "outcomeAt": "2025-09-20T16:00:00Z",
+    "notes": null
+  },
+  {
+    "id": "outbound_referral_003",
+    "tenantId": "tenant_002",
+    "leadId": "lead_025",
+    "fromUserId": "user_022",
+    "partnerId": "partner_005",
+    "referredAt": "2026-08-05T16:00:00Z",
+    "outcome": "ACCEPTED",
+    "outcomeAt": "2026-08-07T16:00:00Z",
+    "notes": null
+  },
+  {
+    "id": "outbound_referral_004",
+    "tenantId": "tenant_002",
+    "leadId": "lead_034",
+    "fromUserId": "user_021",
+    "partnerId": "partner_006",
+    "referredAt": "2026-10-16T16:00:00Z",
+    "outcome": "ACCEPTED",
+    "outcomeAt": "2026-10-17T16:00:00Z",
+    "notes": null
+  },
+  {
+    "id": "outbound_referral_005",
+    "tenantId": "tenant_003",
+    "leadId": "lead_020",
+    "fromUserId": "user_031",
+    "partnerId": "partner_007",
+    "referredAt": "2026-10-14T16:00:00Z",
+    "outcome": "ACCEPTED",
+    "outcomeAt": "2026-10-15T16:00:00Z",
+    "notes": null
+  },
+  {
+    "id": "outbound_referral_006",
+    "tenantId": "tenant_004",
+    "leadId": "lead_023",
+    "fromUserId": "user_042",
+    "partnerId": "partner_008",
+    "referredAt": "2026-09-03T16:00:00Z",
+    "outcome": "DECLINED",
+    "outcomeAt": "2026-09-10T16:00:00Z",
+    "notes": "Partner inactive - not accepting referrals"
+  }
+]

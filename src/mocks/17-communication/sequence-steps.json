@@ -1,0 +1,200 @@
+[
+  {
+    "id": "sequence_step_001",
+    "sequenceId": "sequence_001",
+    "tenantId": "tenant_001",
+    "stepOrder": 1,
+    "channel": "CALL",
+    "delayHours": 0,
+    "templateId": null,
+    "taskTypeId": "tasktype_follow_up_call",
+    "createsTask": true
+  },
+  {
+    "id": "sequence_step_002",
+    "sequenceId": "sequence_001",
+    "tenantId": "tenant_001",
+    "stepOrder": 2,
+    "channel": "SMS",
+    "delayHours": 0.1,
+    "templateId": "comm_template_004",
+    "taskTypeId": null,
+    "createsTask": false
+  },
+  {
+    "id": "sequence_step_003",
+    "sequenceId": "sequence_001",
+    "tenantId": "tenant_001",
+    "stepOrder": 3,
+    "channel": "EMAIL",
+    "delayHours": 24,
+    "templateId": "comm_template_005",
+    "taskTypeId": null,
+    "createsTask": false
+  },
+  {
+    "id": "sequence_step_004",
+    "sequenceId": "sequence_001",
+    "tenantId": "tenant_001",
+    "stepOrder": 4,
+    "channel": "CALL",
+    "delayHours": 72,
+    "templateId": null,
+    "taskTypeId": "tasktype_follow_up_call",
+    "createsTask": true
+  },
+  {
+    "id": "sequence_step_005",
+    "sequenceId": "sequence_001",
+    "tenantId": "tenant_001",
+    "stepOrder": 5,
+    "channel": "EMAIL",
+    "delayHours": 168,
+    "templateId": "comm_template_005",
+    "taskTypeId": null,
+    "createsTask": false
+  },
+  {
+    "id": "sequence_step_006",
+    "sequenceId": "sequence_002",
+    "tenantId": "tenant_002",
+    "stepOrder": 1,
+    "channel": "SMS",
+    "delayHours": 0,
+    "templateId": "comm_template_012",
+    "taskTypeId": null,
+    "createsTask": false
+  },
+  {
+    "id": "sequence_step_007",
+    "sequenceId": "sequence_002",
+    "tenantId": "tenant_002",
+    "stepOrder": 2,
+    "channel": "EMAIL",
+    "delayHours": 48,
+    "templateId": "comm_template_013",
+    "taskTypeId": null,
+    "createsTask": false
+  },
+  {
+    "id": "sequence_step_008",
+    "sequenceId": "sequence_002",
+    "tenantId": "tenant_002",
+    "stepOrder": 3,
+    "channel": "CALL",
+    "delayHours": 120,
+    "templateId": null,
+    "taskTypeId": "tasktype_follow_up_call",
+    "createsTask": true
+  },
+  {
+    "id": "sequence_step_009",
+    "sequenceId": "sequence_002",
+    "tenantId": "tenant_002",
+    "stepOrder": 4,
+    "channel": "EMAIL",
+    "delayHours": 336,
+    "templateId": "comm_template_013",
+    "taskTypeId": null,
+    "createsTask": false
+  },
+  {
+    "id": "sequence_step_010",
+    "sequenceId": "sequence_003",
+    "tenantId": "tenant_001",
+    "stepOrder": 1,
+    "channel": "EMAIL",
+    "delayHours": 720,
+    "templateId": "comm_template_005",
+    "taskTypeId": null,
+    "createsTask": false
+  },
+  {
+    "id": "sequence_step_011",
+    "sequenceId": "sequence_003",
+    "tenantId": "tenant_001",
+    "stepOrder": 2,
+    "channel": "CALL",
+    "delayHours": 4320,
+    "templateId": null,
+    "taskTypeId": "tasktype_follow_up_call",
+    "createsTask": true
+  },
+  {
+    "id": "sequence_step_012",
+    "sequenceId": "sequence_003",
+    "tenantId": "tenant_001",
+    "stepOrder": 3,
+    "channel": "EMAIL",
+    "delayHours": 8760,
+    "templateId": "comm_template_005",
+    "taskTypeId": null,
+    "createsTask": false
+  },
+  {
+    "id": "sequence_step_013",
+    "sequenceId": "sequence_004",
+    "tenantId": "tenant_002",
+    "stepOrder": 1,
+    "channel": "EMAIL",
+    "delayHours": 24,
+    "templateId": "comm_template_013",
+    "taskTypeId": null,
+    "createsTask": false
+  },
+  {
+    "id": "sequence_step_014",
+    "sequenceId": "sequence_004",
+    "tenantId": "tenant_002",
+    "stepOrder": 2,
+    "channel": "SMS",
+    "delayHours": 2160,
+    "templateId": "comm_template_012",
+    "taskTypeId": null,
+    "createsTask": false
+  },
+  {
+    "id": "sequence_step_015",
+    "sequenceId": "sequence_004",
+    "tenantId": "tenant_002",
+    "stepOrder": 3,
+    "channel": "EMAIL",
+    "delayHours": 8760,
+    "templateId": "comm_template_013",
+    "taskTypeId": null,
+    "createsTask": false
+  },
+  {
+    "id": "sequence_step_016",
+    "sequenceId": "sequence_005",
+    "tenantId": "tenant_003",
+    "stepOrder": 1,
+    "channel": "EMAIL",
+    "delayHours": 0,
+    "templateId": "comm_template_018",
+    "taskTypeId": null,
+    "createsTask": false
+  },
+  {
+    "id": "sequence_step_017",
+    "sequenceId": "sequence_005",
+    "tenantId": "tenant_003",
+    "stepOrder": 2,
+    "channel": "SMS",
+    "delayHours": 48,
+    "templateId": "comm_template_018",
+    "taskTypeId": null,
+    "createsTask": false
+  },
+  {
+    "id": "sequence_step_018",
+    "sequenceId": "sequence_005",
+    "tenantId": "tenant_003",
+    "stepOrder": 3,
+    "channel": "CALL",
+    "delayHours": 96,
+    "templateId": null,
+    "taskTypeId": "tasktype_follow_up_call",
+    "createsTask": true
+  }
+]

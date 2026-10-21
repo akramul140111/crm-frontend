@@ -1,0 +1,52 @@
+[
+  {
+    "id": "chat_channel_001",
+    "tenantId": "tenant_001",
+    "teamId": "team_002",
+    "name": "lending",
+    "channelType": "GROUP",
+    "memberUserIds": ["user_010", "user_011", "user_012", "user_013", "user_015"],
+    "createdByUserId": "user_010",
+    "createdAt": "2026-02-01T15:00:00Z"
+  },
+  {
+    "id": "chat_channel_002",
+    "tenantId": "tenant_001",
+    "teamId": "team_003",
+    "name": "processing",
+    "channelType": "GROUP",
+    "memberUserIds": ["user_011", "user_014", "user_016"],
+    "createdByUserId": "user_011",
+    "createdAt": "2026-02-11T15:00:00Z"
+  },
+  {
+    "id": "chat_channel_003",
+    "tenantId": "tenant_001",
+    "teamId": null,
+    "name": "announcements",
+    "channelType": "ANNOUNCEMENT",
+    "memberUserIds": ["user_010", "user_011", "user_012", "user_013", "user_014", "user_015", "user_016"],
+    "createdByUserId": "user_010",
+    "createdAt": "2026-02-21T15:00:00Z"
+  },
+  {
+    "id": "chat_channel_004",
+    "tenantId": "tenant_002",
+    "teamId": "team_005",
+    "name": "listings",
+    "channelType": "GROUP",
+    "memberUserIds": ["user_020", "user_021", "user_023"],
+    "createdByUserId": "user_020",
+    "createdAt": "2026-03-03T15:00:00Z"
+  },
+  {
+    "id": "chat_channel_005",
+    "tenantId": "tenant_003",
+    "teamId": null,
+    "name": "natalie-samuel",
+    "channelType": "DIRECT",
+    "memberUserIds": ["user_031", "user_032"],
+    "createdByUserId": "user_031",
+    "createdAt": "2026-03-13T15:00:00Z"
+  }
+]

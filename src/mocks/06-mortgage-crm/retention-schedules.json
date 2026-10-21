@@ -1,0 +1,68 @@
+[
+  {
+    "id": "retention_001",
+    "loanId": "loan_005",
+    "tenantId": "tenant_001",
+    "playbookStep": "REFI_CHECK_IN",
+    "scheduledFor": "2026-10-13",
+    "status": "COMPLETED",
+    "taskId": "task_023",
+    "resultingLeadId": "lead_015",
+    "ownerUserId": "user_012"
+  },
+  {
+    "id": "retention_002",
+    "loanId": "loan_005",
+    "tenantId": "tenant_001",
+    "playbookStep": "REFERRAL_ASK",
+    "scheduledFor": "2026-09-13",
+    "status": "COMPLETED",
+    "taskId": "task_024",
+    "resultingLeadId": null,
+    "ownerUserId": "user_012"
+  },
+  {
+    "id": "retention_003",
+    "loanId": "loan_005",
+    "tenantId": "tenant_001",
+    "playbookStep": "ANNUAL_REVIEW",
+    "scheduledFor": "2027-08-14",
+    "status": "SCHEDULED",
+    "taskId": "task_025",
+    "resultingLeadId": null,
+    "ownerUserId": "user_012"
+  },
+  {
+    "id": "retention_004",
+    "loanId": "loan_011",
+    "tenantId": "tenant_003",
+    "playbookStep": "REFI_CHECK_IN",
+    "scheduledFor": "2026-08-29",
+    "status": "COMPLETED",
+    "taskId": "task_026",
+    "resultingLeadId": null,
+    "ownerUserId": "user_031"
+  },
+  {
+    "id": "retention_005",
+    "loanId": "loan_011",
+    "tenantId": "tenant_003",
+    "playbookStep": "REFERRAL_ASK",
+    "scheduledFor": "2026-07-30",
+    "status": "COMPLETED",
+    "taskId": "task_027",
+    "resultingLeadId": null,
+    "ownerUserId": "user_031"
+  },
+  {
+    "id": "retention_006",
+    "loanId": "loan_011",
+    "tenantId": "tenant_003",
+    "playbookStep": "ANNUAL_REVIEW",
+    "scheduledFor": "2027-06-30",
+    "status": "SCHEDULED",
+    "taskId": "task_028",
+    "resultingLeadId": null,
+    "ownerUserId": "user_031"
+  }
+]

@@ -1,0 +1,366 @@
+[
+  {
+    "id": "onboarding_001",
+    "tenantId": "tenant_001",
+    "ownerUserId": "user_010",
+    "steps": [
+      {
+        "step": "ACCOUNT_CREATED",
+        "completed": true,
+        "completedAt": "2025-10-01T16:00:00Z"
+      },
+      {
+        "step": "BRANDING",
+        "completed": true,
+        "completedAt": "2025-10-03T16:00:00Z"
+      },
+      {
+        "step": "USERS_INVITED",
+        "completed": true,
+        "completedAt": "2025-10-05T16:00:00Z"
+      },
+      {
+        "step": "PIPELINES_CONFIGURED",
+        "completed": true,
+        "completedAt": "2025-10-07T16:00:00Z"
+      },
+      {
+        "step": "TAGS_AND_ROUTING",
+        "completed": true,
+        "completedAt": "2025-10-09T16:00:00Z"
+      },
+      {
+        "step": "TEMPLATES_IMPORTED",
+        "completed": true,
+        "completedAt": "2025-10-11T16:00:00Z"
+      },
+      {
+        "step": "INTEGRATIONS_CONNECTED",
+        "completed": true,
+        "completedAt": "2025-10-13T16:00:00Z"
+      },
+      {
+        "step": "PLATFORM_TOUR_COMPLETED",
+        "completed": true,
+        "completedAt": "2025-10-15T16:00:00Z"
+      }
+    ],
+    "completedSteps": 8,
+    "totalSteps": 8,
+    "percentComplete": 100,
+    "status": "COMPLETED",
+    "platformTourCompleted": true
+  },
+  {
+    "id": "onboarding_002",
+    "tenantId": "tenant_002",
+    "ownerUserId": "user_020",
+    "steps": [
+      {
+        "step": "ACCOUNT_CREATED",
+        "completed": true,
+        "completedAt": "2025-12-05T16:00:00Z"
+      },
+      {
+        "step": "BRANDING",
+        "completed": true,
+        "completedAt": "2025-12-07T16:00:00Z"
+      },
+      {
+        "step": "USERS_INVITED",
+        "completed": true,
+        "completedAt": "2025-12-09T16:00:00Z"
+      },
+      {
+        "step": "PIPELINES_CONFIGURED",
+        "completed": true,
+        "completedAt": "2025-12-11T16:00:00Z"
+      },
+      {
+        "step": "TAGS_AND_ROUTING",
+        "completed": true,
+        "completedAt": "2025-12-13T16:00:00Z"
+      },
+      {
+        "step": "TEMPLATES_IMPORTED",
+        "completed": true,
+        "completedAt": "2025-12-15T16:00:00Z"
+      },
+      {
+        "step": "INTEGRATIONS_CONNECTED",
+        "completed": true,
+        "completedAt": "2025-12-17T16:00:00Z"
+      },
+      {
+        "step": "PLATFORM_TOUR_COMPLETED",
+        "completed": true,
+        "completedAt": "2025-12-19T16:00:00Z"
+      }
+    ],
+    "completedSteps": 8,
+    "totalSteps": 8,
+    "percentComplete": 100,
+    "status": "COMPLETED",
+    "platformTourCompleted": true
+  },
+  {
+    "id": "onboarding_003",
+    "tenantId": "tenant_003",
+    "ownerUserId": "user_030",
+    "steps": [
+      {
+        "step": "ACCOUNT_CREATED",
+        "completed": true,
+        "completedAt": "2025-11-17T16:00:00Z"
+      },
+      {
+        "step": "BRANDING",
+        "completed": true,
+        "completedAt": "2025-11-19T16:00:00Z"
+      },
+      {
+        "step": "USERS_INVITED",
+        "completed": true,
+        "completedAt": "2025-11-21T16:00:00Z"
+      },
+      {
+        "step": "PIPELINES_CONFIGURED",
+        "completed": true,
+        "completedAt": "2025-11-23T16:00:00Z"
+      },
+      {
+        "step": "TAGS_AND_ROUTING",
+        "completed": true,
+        "completedAt": "2025-11-25T16:00:00Z"
+      },
+      {
+        "step": "TEMPLATES_IMPORTED",
+        "completed": true,
+        "completedAt": "2025-11-27T16:00:00Z"
+      },
+      {
+        "step": "INTEGRATIONS_CONNECTED",
+        "completed": true,
+        "completedAt": "2025-11-29T16:00:00Z"
+      },
+      {
+        "step": "PLATFORM_TOUR_COMPLETED",
+        "completed": true,
+        "completedAt": "2025-12-01T16:00:00Z"
+      }
+    ],
+    "completedSteps": 8,
+    "totalSteps": 8,
+    "percentComplete": 100,
+    "status": "COMPLETED",
+    "platformTourCompleted": true
+  },
+  {
+    "id": "onboarding_004",
+    "tenantId": "tenant_004",
+    "ownerUserId": "user_040",
+    "steps": [
+      {
+        "step": "ACCOUNT_CREATED",
+        "completed": true,
+        "completedAt": "2026-02-09T16:00:00Z"
+      },
+      {
+        "step": "BRANDING",
+        "completed": true,
+        "completedAt": "2026-02-11T16:00:00Z"
+      },
+      {
+        "step": "USERS_INVITED",
+        "completed": true,
+        "completedAt": "2026-02-13T16:00:00Z"
+      },
+      {
+        "step": "PIPELINES_CONFIGURED",
+        "completed": true,
+        "completedAt": "2026-02-15T16:00:00Z"
+      },
+      {
+        "step": "TAGS_AND_ROUTING",
+        "completed": true,
+        "completedAt": "2026-02-17T16:00:00Z"
+      },
+      {
+        "step": "TEMPLATES_IMPORTED",
+        "completed": true,
+        "completedAt": "2026-02-19T16:00:00Z"
+      },
+      {
+        "step": "INTEGRATIONS_CONNECTED",
+        "completed": true,
+        "completedAt": "2026-02-21T16:00:00Z"
+      },
+      {
+        "step": "PLATFORM_TOUR_COMPLETED",
+        "completed": false,
+        "completedAt": null
+      }
+    ],
+    "completedSteps": 7,
+    "totalSteps": 8,
+    "percentComplete": 88,
+    "status": "IN_PROGRESS",
+    "platformTourCompleted": false
+  },
+  {
+    "id": "onboarding_005",
+    "tenantId": "tenant_005",
+    "ownerUserId": "user_050",
+    "steps": [
+      {
+        "step": "ACCOUNT_CREATED",
+        "completed": true,
+        "completedAt": "2026-10-01T16:00:00Z"
+      },
+      {
+        "step": "BRANDING",
+        "completed": true,
+        "completedAt": "2026-10-03T16:00:00Z"
+      },
+      {
+        "step": "USERS_INVITED",
+        "completed": true,
+        "completedAt": "2026-10-05T16:00:00Z"
+      },
+      {
+        "step": "PIPELINES_CONFIGURED",
+        "completed": false,
+        "completedAt": null
+      },
+      {
+        "step": "TAGS_AND_ROUTING",
+        "completed": false,
+        "completedAt": null
+      },
+      {
+        "step": "TEMPLATES_IMPORTED",
+        "completed": false,
+        "completedAt": null
+      },
+      {
+        "step": "INTEGRATIONS_CONNECTED",
+        "completed": false,
+        "completedAt": null
+      },
+      {
+        "step": "PLATFORM_TOUR_COMPLETED",
+        "completed": false,
+        "completedAt": null
+      }
+    ],
+    "completedSteps": 3,
+    "totalSteps": 8,
+    "percentComplete": 38,
+    "status": "IN_PROGRESS",
+    "platformTourCompleted": false
+  },
+  {
+    "id": "onboarding_006",
+    "tenantId": "tenant_006",
+    "ownerUserId": "user_060",
+    "steps": [
+      {
+        "step": "ACCOUNT_CREATED",
+        "completed": true,
+        "completedAt": "2026-03-03T16:00:00Z"
+      },
+      {
+        "step": "BRANDING",
+        "completed": true,
+        "completedAt": "2026-03-05T16:00:00Z"
+      },
+      {
+        "step": "USERS_INVITED",
+        "completed": true,
+        "completedAt": "2026-03-07T16:00:00Z"
+      },
+      {
+        "step": "PIPELINES_CONFIGURED",
+        "completed": true,
+        "completedAt": "2026-03-09T16:00:00Z"
+      },
+      {
+        "step": "TAGS_AND_ROUTING",
+        "completed": true,
+        "completedAt": "2026-03-11T16:00:00Z"
+      },
+      {
+        "step": "TEMPLATES_IMPORTED",
+        "completed": true,
+        "completedAt": "2026-03-13T16:00:00Z"
+      },
+      {
+        "step": "INTEGRATIONS_CONNECTED",
+        "completed": true,
+        "completedAt": "2026-03-15T16:00:00Z"
+      },
+      {
+        "step": "PLATFORM_TOUR_COMPLETED",
+        "completed": true,
+        "completedAt": "2026-03-17T16:00:00Z"
+      }
+    ],
+    "completedSteps": 8,
+    "totalSteps": 8,
+    "percentComplete": 100,
+    "status": "COMPLETED",
+    "platformTourCompleted": true
+  },
+  {
+    "id": "onboarding_007",
+    "tenantId": "tenant_007",
+    "ownerUserId": "user_070",
+    "steps": [
+      {
+        "step": "ACCOUNT_CREATED",
+        "completed": true,
+        "completedAt": "2026-04-21T16:00:00Z"
+      },
+      {
+        "step": "BRANDING",
+        "completed": true,
+        "completedAt": "2026-04-23T16:00:00Z"
+      },
+      {
+        "step": "USERS_INVITED",
+        "completed": true,
+        "completedAt": "2026-04-25T16:00:00Z"
+      },
+      {
+        "step": "PIPELINES_CONFIGURED",
+        "completed": true,
+        "completedAt": "2026-04-27T16:00:00Z"
+      },
+      {
+        "step": "TAGS_AND_ROUTING",
+        "completed": true,
+        "completedAt": "2026-04-29T16:00:00Z"
+      },
+      {
+        "step": "TEMPLATES_IMPORTED",
+        "completed": true,
+        "completedAt": "2026-05-01T16:00:00Z"
+      },
+      {
+        "step": "INTEGRATIONS_CONNECTED",
+        "completed": false,
+        "completedAt": null
+      },
+      {
+        "step": "PLATFORM_TOUR_COMPLETED",
+        "completed": false,
+        "completedAt": null
+      }
+    ],
+    "completedSteps": 6,
+    "totalSteps": 8,
+    "percentComplete": 75,
+    "status": "BLOCKED",
+    "platformTourCompleted": false
+  }
+]

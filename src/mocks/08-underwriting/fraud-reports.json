@@ -1,0 +1,75 @@
+[
+  {
+    "id": "fraud_report_001",
+    "loanId": "loan_008",
+    "tenantId": "tenant_003",
+    "provider": "FRAUD_GUARD",
+    "overallRisk": "LOW",
+    "alerts": [
+      {
+        "code": "ADDRESS_VARIANCE",
+        "severity": "LOW",
+        "description": "Prior address formatting variance"
+      }
+    ],
+    "alertsCount": 1,
+    "autoFlagged": false,
+    "documentId": "loan_document_066",
+    "uploadedByUserId": "user_032",
+    "triggeredTaskId": null,
+    "uploadedAt": "2026-09-27T16:00:00Z"
+  },
+  {
+    "id": "fraud_report_002",
+    "loanId": "loan_009",
+    "tenantId": "tenant_003",
+    "provider": "DATAVERIFY",
+    "overallRisk": "HIGH",
+    "alerts": [
+      {
+        "code": "EMPLOYER_MISMATCH",
+        "severity": "HIGH",
+        "description": "Employer on application differs from VOE"
+      },
+      {
+        "code": "INCOME_VARIANCE",
+        "severity": "MEDIUM",
+        "description": "Stated income 21% above verified income"
+      }
+    ],
+    "alertsCount": 2,
+    "autoFlagged": true,
+    "documentId": "loan_document_077",
+    "uploadedByUserId": "user_032",
+    "triggeredTaskId": "task_022",
+    "uploadedAt": "2026-09-22T16:00:00Z"
+  },
+  {
+    "id": "fraud_report_003",
+    "loanId": "loan_010",
+    "tenantId": "tenant_003",
+    "provider": "FRAUD_GUARD",
+    "overallRisk": "LOW",
+    "alerts": [],
+    "alertsCount": 0,
+    "autoFlagged": false,
+    "documentId": "loan_document_087",
+    "uploadedByUserId": "user_032",
+    "triggeredTaskId": null,
+    "uploadedAt": "2026-08-30T16:00:00Z"
+  },
+  {
+    "id": "fraud_report_004",
+    "loanId": "loan_011",
+    "tenantId": "tenant_003",
+    "provider": "DATAVERIFY",
+    "overallRisk": "LOW",
+    "alerts": [],
+    "alertsCount": 0,
+    "autoFlagged": false,
+    "documentId": "loan_document_108",
+    "uploadedByUserId": "user_032",
+    "triggeredTaskId": null,
+    "uploadedAt": "2026-05-17T16:00:00Z"
+  }
+]

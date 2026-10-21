@@ -1,0 +1,112 @@
+[
+  {
+    "id": "stage_task_001",
+    "pipelineId": "pipeline_005",
+    "stageId": "stage_035",
+    "tenantId": "tenant_001",
+    "title": "Collect signed application & disclosures",
+    "taskTypeId": "tasktype_document_collection",
+    "isMandatory": true,
+    "dueOffsetHours": 24,
+    "assigneeRoleId": "role_loan_officer"
+  },
+  {
+    "id": "stage_task_002",
+    "pipelineId": "pipeline_005",
+    "stageId": "stage_036",
+    "tenantId": "tenant_001",
+    "title": "Order appraisal",
+    "taskTypeId": "tasktype_processing",
+    "isMandatory": true,
+    "dueOffsetHours": 48,
+    "assigneeRoleId": "role_loan_processor"
+  },
+  {
+    "id": "stage_task_003",
+    "pipelineId": "pipeline_005",
+    "stageId": "stage_036",
+    "tenantId": "tenant_001",
+    "title": "Send realtor status update",
+    "taskTypeId": "tasktype_email_follow_up",
+    "isMandatory": false,
+    "dueOffsetHours": 24,
+    "assigneeRoleId": "role_loan_officer"
+  },
+  {
+    "id": "stage_task_004",
+    "pipelineId": "pipeline_005",
+    "stageId": "stage_039",
+    "tenantId": "tenant_001",
+    "title": "Schedule closing with title company",
+    "taskTypeId": "tasktype_processing",
+    "isMandatory": true,
+    "dueOffsetHours": 24,
+    "assigneeRoleId": "role_loan_processor"
+  },
+  {
+    "id": "stage_task_005",
+    "pipelineId": "pipeline_009",
+    "stageId": "stage_073",
+    "tenantId": "tenant_003",
+    "title": "Mandatory OFAC re-check before final approval",
+    "taskTypeId": "tasktype_compliance",
+    "isMandatory": true,
+    "dueOffsetHours": 72,
+    "assigneeRoleId": "role_underwriter"
+  },
+  {
+    "id": "stage_task_006",
+    "pipelineId": "pipeline_014",
+    "stageId": "stage_114",
+    "tenantId": "tenant_002",
+    "title": "Upload executed contract to deal room",
+    "taskTypeId": "tasktype_offer",
+    "isMandatory": true,
+    "dueOffsetHours": 24,
+    "assigneeRoleId": "role_realtor"
+  },
+  {
+    "id": "stage_task_007",
+    "pipelineId": "pipeline_014",
+    "stageId": "stage_114",
+    "tenantId": "tenant_002",
+    "title": "Book home inspection",
+    "taskTypeId": "tasktype_showing",
+    "isMandatory": false,
+    "dueOffsetHours": 48,
+    "assigneeRoleId": "role_realtor"
+  },
+  {
+    "id": "stage_task_008",
+    "pipelineId": "pipeline_015",
+    "stageId": "stage_120",
+    "tenantId": "tenant_002",
+    "title": "Collect showing feedback weekly",
+    "taskTypeId": "tasktype_follow_up_call",
+    "isMandatory": false,
+    "dueOffsetHours": 168,
+    "assigneeRoleId": "role_realtor"
+  },
+  {
+    "id": "stage_task_009",
+    "pipelineId": "pipeline_016",
+    "stageId": "stage_125",
+    "tenantId": "tenant_002",
+    "title": "Run rental application screening",
+    "taskTypeId": "tasktype_internal_review",
+    "isMandatory": true,
+    "dueOffsetHours": 48,
+    "assigneeRoleId": "role_realtor"
+  },
+  {
+    "id": "stage_task_010",
+    "pipelineId": "pipeline_012",
+    "stageId": "stage_100",
+    "tenantId": "tenant_004",
+    "title": "Notify LO collaborator of contract dates",
+    "taskTypeId": "tasktype_email_follow_up",
+    "isMandatory": true,
+    "dueOffsetHours": 4,
+    "assigneeRoleId": "role_realtor"
+  }
+]

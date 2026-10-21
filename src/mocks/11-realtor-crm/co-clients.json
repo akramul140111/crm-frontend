@@ -1,0 +1,62 @@
+[
+  {
+    "id": "co_client_001",
+    "tenantId": "tenant_002",
+    "clientType": "CO_BUYER",
+    "buyerId": "buyer_001",
+    "sellerId": null,
+    "contactId": "contact_032",
+    "relationshipToPrimary": "SPOUSE",
+    "portalSeat": 2,
+    "sharedAccess": true,
+    "createdAt": "2026-08-15T16:00:00Z"
+  },
+  {
+    "id": "co_client_002",
+    "tenantId": "tenant_002",
+    "clientType": "CO_SELLER",
+    "buyerId": null,
+    "sellerId": "seller_001",
+    "contactId": "contact_035",
+    "relationshipToPrimary": "SPOUSE",
+    "portalSeat": 2,
+    "sharedAccess": true,
+    "createdAt": "2026-08-29T16:00:00Z"
+  },
+  {
+    "id": "co_client_003",
+    "tenantId": "tenant_004",
+    "clientType": "CO_BUYER",
+    "buyerId": "buyer_007",
+    "sellerId": null,
+    "contactId": "contact_028",
+    "relationshipToPrimary": "SPOUSE",
+    "portalSeat": 2,
+    "sharedAccess": true,
+    "createdAt": "2026-08-22T16:00:00Z"
+  },
+  {
+    "id": "co_client_004",
+    "tenantId": "tenant_002",
+    "clientType": "CO_BUYER",
+    "buyerId": "buyer_005",
+    "sellerId": null,
+    "contactId": "contact_041",
+    "relationshipToPrimary": "SPOUSE",
+    "portalSeat": 2,
+    "sharedAccess": true,
+    "createdAt": "2026-09-18T16:00:00Z"
+  },
+  {
+    "id": "co_client_005",
+    "tenantId": "tenant_005",
+    "clientType": "CO_SELLER",
+    "buyerId": null,
+    "sellerId": "seller_006",
+    "contactId": "contact_048",
+    "relationshipToPrimary": "SPOUSE",
+    "portalSeat": 2,
+    "sharedAccess": true,
+    "createdAt": "2026-09-28T16:00:00Z"
+  }
+]

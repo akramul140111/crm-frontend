@@ -1,0 +1,58 @@
+[
+  {
+    "id": "dup_match_001",
+    "tenantId": "tenant_001",
+    "leadId": "lead_012",
+    "matchedLeadId": "lead_008",
+    "matchType": "PHONE",
+    "confidence": 0.97,
+    "status": "MERGED",
+    "survivingLeadId": "lead_008",
+    "resolvedByUserId": "user_013",
+    "resolvedAt": "2026-10-19T15:10:00Z",
+    "note": "Same phone; name typo (Jasmin vs Jasmine). Merged into lead_008.",
+    "detectedAt": "2026-10-19T13:00:00Z"
+  },
+  {
+    "id": "dup_match_002",
+    "tenantId": "tenant_001",
+    "leadId": "lead_015",
+    "matchedLeadId": "lead_005",
+    "matchType": "PHONE_AND_EMAIL",
+    "confidence": 0.99,
+    "status": "DISMISSED",
+    "survivingLeadId": null,
+    "resolvedByUserId": "user_012",
+    "resolvedAt": "2026-10-15T16:00:00Z",
+    "note": "Same customer, separate project (post-close refinance) - kept both.",
+    "detectedAt": "2026-10-15T13:00:00Z"
+  },
+  {
+    "id": "dup_match_003",
+    "tenantId": "tenant_004",
+    "leadId": "lead_042",
+    "matchedLeadId": "lead_021",
+    "matchType": "PHONE_AND_EMAIL",
+    "confidence": 0.99,
+    "status": "DISMISSED",
+    "survivingLeadId": null,
+    "resolvedByUserId": "user_040",
+    "resolvedAt": "2026-09-23T14:00:00Z",
+    "note": "Buyer project and mortgage project for the same customer.",
+    "detectedAt": "2026-09-23T13:00:00Z"
+  },
+  {
+    "id": "dup_match_004",
+    "tenantId": "tenant_004",
+    "leadId": "lead_043",
+    "matchedLeadId": "lead_022",
+    "matchType": "PHONE_AND_EMAIL",
+    "confidence": 0.99,
+    "status": "PENDING_REVIEW",
+    "survivingLeadId": null,
+    "resolvedByUserId": null,
+    "resolvedAt": null,
+    "note": "Awaiting confirmation that these are separate buyer / borrower projects.",
+    "detectedAt": "2026-10-03T13:00:00Z"
+  }
+]

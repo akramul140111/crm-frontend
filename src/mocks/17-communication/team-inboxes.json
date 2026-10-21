@@ -1,0 +1,47 @@
+[
+  {
+    "id": "team_inbox_001",
+    "tenantId": "tenant_001",
+    "teamId": "team_002",
+    "name": "BluePeak Loans Inbox",
+    "channels": ["EMAIL", "SMS"],
+    "memberUserIds": ["user_011", "user_012", "user_013", "user_015"],
+    "address": "inbox1@tenant001.example.com"
+  },
+  {
+    "id": "team_inbox_002",
+    "tenantId": "tenant_001",
+    "teamId": "team_003",
+    "name": "BluePeak Processing Inbox",
+    "channels": ["EMAIL", "SMS"],
+    "memberUserIds": ["user_014", "user_016"],
+    "address": "inbox2@tenant001.example.com"
+  },
+  {
+    "id": "team_inbox_003",
+    "tenantId": "tenant_002",
+    "teamId": "team_004",
+    "name": "Keystone Shared Inbox",
+    "channels": ["EMAIL", "SMS"],
+    "memberUserIds": ["user_020", "user_021", "user_022", "user_023"],
+    "address": "inbox3@tenant002.example.com"
+  },
+  {
+    "id": "team_inbox_004",
+    "tenantId": "tenant_003",
+    "teamId": "team_006",
+    "name": "Riverbend Retail Inbox",
+    "channels": ["EMAIL", "SMS"],
+    "memberUserIds": ["user_031", "user_032", "user_035"],
+    "address": "inbox4@tenant003.example.com"
+  },
+  {
+    "id": "team_inbox_005",
+    "tenantId": "tenant_004",
+    "teamId": null,
+    "name": "Lakeshore Team Inbox",
+    "channels": ["EMAIL", "SMS"],
+    "memberUserIds": ["user_040", "user_041", "user_042", "user_043"],
+    "address": "inbox5@tenant004.example.com"
+  }
+]

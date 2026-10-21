@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "perm_ai_draft_approve",
+    "resource": "ai_draft",
+    "module": "AI",
+    "action": "APPROVE",
+    "key": "ai_draft:approve",
+    "description": "Approve ai draft",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_ai_draft_read",
+    "resource": "ai_draft",
+    "module": "AI",
+    "action": "READ",
+    "key": "ai_draft:read",
+    "description": "Read ai draft",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_ai_governance_update",
+    "resource": "ai_governance",
+    "module": "AI",
+    "action": "UPDATE",
+    "key": "ai_governance:update",
+    "description": "Update ai governance",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_ai_model_create",
+    "resource": "ai_model",
+    "module": "AI",
+    "action": "CREATE",
+    "key": "ai_model:create",
+    "description": "Create ai model",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_ai_model_deploy",
+    "resource": "ai_model",
+    "module": "AI",
+    "action": "DEPLOY",
+    "key": "ai_model:deploy",
+    "description": "Deploy ai model",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_ai_model_read",
+    "resource": "ai_model",
+    "module": "AI",
+    "action": "READ",
+    "key": "ai_model:read",
+    "description": "Read ai model",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_ai_voice_schedule_approve",
+    "resource": "ai_voice_schedule",
+    "module": "AI",
+    "action": "APPROVE",
+    "key": "ai_voice_schedule:approve",
+    "description": "Approve ai voice schedule",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_ai_voice_schedule_read",
+    "resource": "ai_voice_schedule",
+    "module": "AI",
+    "action": "READ",
+    "key": "ai_voice_schedule:read",
+    "description": "Read ai voice schedule",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_attendance_approve",
+    "resource": "attendance",
+    "module": "HR",
+    "action": "APPROVE",
+    "key": "attendance:approve",
+    "description": "Approve attendance",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_attendance_create",
+    "resource": "attendance",
+    "module": "HR",
+    "action": "CREATE",
+    "key": "attendance:create",
+    "description": "Create attendance",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_attendance_export",
+    "resource": "attendance",
+    "module": "HR",
+    "action": "EXPORT",
+    "key": "attendance:export",
+    "description": "Export attendance",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_attendance_read",
+    "resource": "attendance",
+    "module": "HR",
+    "action": "READ",
+    "key": "attendance:read",
+    "description": "Read attendance",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_attendance_update",
+    "resource": "attendance",
+    "module": "HR",
+    "action": "UPDATE",
+    "key": "attendance:update",
+    "description": "Update attendance",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_audit_log_export",
+    "resource": "audit_log",
+    "module": "COMPLIANCE",
+    "action": "EXPORT",
+    "key": "audit_log:export",
+    "description": "Export audit log",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_audit_log_read",
+    "resource": "audit_log",
+    "module": "COMPLIANCE",
+    "action": "READ",
+    "key": "audit_log:read",
+    "description": "Read audit log",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_aus_finding_create",
+    "resource": "aus_finding",
+    "module": "UNDERWRITING",
+    "action": "CREATE",
+    "key": "aus_finding:create",
+    "description": "Create aus finding",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_aus_finding_read",
+    "resource": "aus_finding",
+    "module": "UNDERWRITING",
+    "action": "READ",
+    "key": "aus_finding:read",
+    "description": "Read aus finding",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_billing_read",
+    "resource": "billing",
+    "module": "BILLING",
+    "action": "READ",
+    "key": "billing:read",
+    "description": "Read billing",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_billing_update",
+    "resource": "billing",
+    "module": "BILLING",
+    "action": "UPDATE",
+    "key": "billing:update",
+    "description": "Update billing",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_branding_read",
+    "resource": "branding",
+    "module": "WHITE_LABEL",
+    "action": "READ",
+    "key": "branding:read",
+    "description": "Read branding",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_branding_update",
+    "resource": "branding",
+    "module": "WHITE_LABEL",
+    "action": "UPDATE",
+    "key": "branding:update",
+    "description": "Update branding",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_call_recording_read",
+    "resource": "call_recording",
+    "module": "COMMUNICATION",
+    "action": "READ",
+    "key": "call_recording:read",
+    "description": "Read call recording",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_call_routing_read",
+    "resource": "call_routing",
+    "module": "COMMUNICATION",
+    "action": "READ",
+    "key": "call_routing:read",
+    "description": "Read call routing",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_call_routing_update",
+    "resource": "call_routing",
+    "module": "COMMUNICATION",
+    "action": "UPDATE",
+    "key": "call_routing:update",
+    "description": "Update call routing",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_call_window_rule_read",
+    "resource": "call_window_rule",
+    "module": "COMMUNICATION",
+    "action": "READ",
+    "key": "call_window_rule:read",
+    "description": "Read call window rule",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_call_window_rule_update",
+    "resource": "call_window_rule",
+    "module": "COMMUNICATION",
+    "action": "UPDATE",
+    "key": "call_window_rule:update",
+    "description": "Update call window rule",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_communication_create",
+    "resource": "communication",
+    "module": "COMMUNICATION",
+    "action": "CREATE",
+    "key": "communication:create",
+    "description": "Create communication",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_communication_read",
+    "resource": "communication",
+    "module": "COMMUNICATION",
+    "action": "READ",
+    "key": "communication:read",
+    "description": "Read communication",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_communication_template_create",
+    "resource": "communication_template",
+    "module": "COMMUNICATION",
+    "action": "CREATE",
+    "key": "communication_template:create",
+    "description": "Create communication template",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_communication_template_delete",
+    "resource": "communication_template",
+    "module": "COMMUNICATION",
+    "action": "DELETE",
+    "key": "communication_template:delete",
+    "description": "Delete communication template",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_communication_template_read",
+    "resource": "communication_template",
+    "module": "COMMUNICATION",
+    "action": "READ",
+    "key": "communication_template:read",
+    "description": "Read communication template",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_communication_template_update",
+    "resource": "communication_template",
+    "module": "COMMUNICATION",
+    "action": "UPDATE",
+    "key": "communication_template:update",
+    "description": "Update communication template",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_compliance_global_update",
+    "resource": "compliance_global",
+    "module": "COMPLIANCE",
+    "action": "UPDATE",
+    "key": "compliance_global:update",
+    "description": "Update compliance global",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_consent_override_approve",
+    "resource": "consent_override",
+    "module": "COMPLIANCE",
+    "action": "APPROVE",
+    "key": "consent_override:approve",
+    "description": "Approve consent override",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_consent_record_create",
+    "resource": "consent_record",
+    "module": "COMPLIANCE",
+    "action": "CREATE",
+    "key": "consent_record:create",
+    "description": "Create consent record",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_consent_record_read",
+    "resource": "consent_record",
+    "module": "COMPLIANCE",
+    "action": "READ",
+    "key": "consent_record:read",
+    "description": "Read consent record",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_credit_report_read",
+    "resource": "credit_report",
+    "module": "MORTGAGE",
+    "action": "READ",
+    "key": "credit_report:read",
+    "description": "Read credit report",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_dashboard_configure",
+    "resource": "dashboard",
+    "module": "REPORTING",
+    "action": "CONFIGURE",
+    "key": "dashboard:configure",
+    "description": "Configure dashboard",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_dashboard_read",
+    "resource": "dashboard",
+    "module": "REPORTING",
+    "action": "READ",
+    "key": "dashboard:read",
+    "description": "Read dashboard",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_dnc_list_create",
+    "resource": "dnc_list",
+    "module": "COMPLIANCE",
+    "action": "CREATE",
+    "key": "dnc_list:create",
+    "description": "Create dnc list",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_dnc_list_read",
+    "resource": "dnc_list",
+    "module": "COMPLIANCE",
+    "action": "READ",
+    "key": "dnc_list:read",
+    "description": "Read dnc list",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_dnc_list_update",
+    "resource": "dnc_list",
+    "module": "COMPLIANCE",
+    "action": "UPDATE",
+    "key": "dnc_list:update",
+    "description": "Update dnc list",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_financial_ledger_read",
+    "resource": "financial_ledger",
+    "module": "FINANCIAL_GOVERNANCE",
+    "action": "READ",
+    "key": "financial_ledger:read",
+    "description": "Read financial ledger",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_fraud_compliance_check_create",
+    "resource": "fraud_compliance_check",
+    "module": "UNDERWRITING",
+    "action": "CREATE",
+    "key": "fraud_compliance_check:create",
+    "description": "Create fraud compliance check",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_fraud_compliance_check_read",
+    "resource": "fraud_compliance_check",
+    "module": "UNDERWRITING",
+    "action": "READ",
+    "key": "fraud_compliance_check:read",
+    "description": "Read fraud compliance check",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_impersonation_execute",
+    "resource": "impersonation",
+    "module": "IAM",
+    "action": "EXECUTE",
+    "key": "impersonation:execute",
+    "description": "Execute impersonation",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_invoice_create",
+    "resource": "invoice",
+    "module": "BILLING",
+    "action": "CREATE",
+    "key": "invoice:create",
+    "description": "Create invoice",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_invoice_read",
+    "resource": "invoice",
+    "module": "BILLING",
+    "action": "READ",
+    "key": "invoice:read",
+    "description": "Read invoice",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_invoice_update",
+    "resource": "invoice",
+    "module": "BILLING",
+    "action": "UPDATE",
+    "key": "invoice:update",
+    "description": "Update invoice",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_lead_assign",
+    "resource": "lead",
+    "module": "LEADS",
+    "action": "ASSIGN",
+    "key": "lead:assign",
+    "description": "Assign lead",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_lead_create",
+    "resource": "lead",
+    "module": "LEADS",
+    "action": "CREATE",
+    "key": "lead:create",
+    "description": "Create lead",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_lead_delete",
+    "resource": "lead",
+    "module": "LEADS",
+    "action": "DELETE",
+    "key": "lead:delete",
+    "description": "Delete lead",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_lead_export",
+    "resource": "lead",
+    "module": "LEADS",
+    "action": "EXPORT",
+    "key": "lead:export",
+    "description": "Export lead",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_lead_import",
+    "resource": "lead",
+    "module": "LEADS",
+    "action": "IMPORT",
+    "key": "lead:import",
+    "description": "Import lead",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_lead_read",
+    "resource": "lead",
+    "module": "LEADS",
+    "action": "READ",
+    "key": "lead:read",
+    "description": "Read lead",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_lead_routing_rule_create",
+    "resource": "lead_routing_rule",
+    "module": "LEADS",
+    "action": "CREATE",
+    "key": "lead_routing_rule:create",
+    "description": "Create lead routing rule",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_lead_routing_rule_read",
+    "resource": "lead_routing_rule",
+    "module": "LEADS",
+    "action": "READ",
+    "key": "lead_routing_rule:read",
+    "description": "Read lead routing rule",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_lead_routing_rule_update",
+    "resource": "lead_routing_rule",
+    "module": "LEADS",
+    "action": "UPDATE",
+    "key": "lead_routing_rule:update",
+    "description": "Update lead routing rule",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_lead_update",
+    "resource": "lead",
+    "module": "LEADS",
+    "action": "UPDATE",
+    "key": "lead:update",
+    "description": "Update lead",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_lender_create",
+    "resource": "lender",
+    "module": "LENDERS",
+    "action": "CREATE",
+    "key": "lender:create",
+    "description": "Create lender",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_lender_match_assign",
+    "resource": "lender_match",
+    "module": "LENDERS",
+    "action": "ASSIGN",
+    "key": "lender_match:assign",
+    "description": "Assign lender match",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_lender_match_read",
+    "resource": "lender_match",
+    "module": "LENDERS",
+    "action": "READ",
+    "key": "lender_match:read",
+    "description": "Read lender match",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_lender_read",
+    "resource": "lender",
+    "module": "LENDERS",
+    "action": "READ",
+    "key": "lender:read",
+    "description": "Read lender",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_lender_update",
+    "resource": "lender",
+    "module": "LENDERS",
+    "action": "UPDATE",
+    "key": "lender:update",
+    "description": "Update lender",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_listing_create",
+    "resource": "listing",
+    "module": "REALTOR",
+    "action": "CREATE",
+    "key": "listing:create",
+    "description": "Create listing",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_listing_read",
+    "resource": "listing",
+    "module": "REALTOR",
+    "action": "READ",
+    "key": "listing:read",
+    "description": "Read listing",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_listing_update",
+    "resource": "listing",
+    "module": "REALTOR",
+    "action": "UPDATE",
+    "key": "listing:update",
+    "description": "Update listing",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_loan_condition_create",
+    "resource": "loan_condition",
+    "module": "MORTGAGE",
+    "action": "CREATE",
+    "key": "loan_condition:create",
+    "description": "Create loan condition",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_loan_condition_read",
+    "resource": "loan_condition",
+    "module": "MORTGAGE",
+    "action": "READ",
+    "key": "loan_condition:read",
+    "description": "Read loan condition",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_loan_condition_update",
+    "resource": "loan_condition",
+    "module": "MORTGAGE",
+    "action": "UPDATE",
+    "key": "loan_condition:update",
+    "description": "Update loan condition",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_loan_document_create",
+    "resource": "loan_document",
+    "module": "MORTGAGE",
+    "action": "CREATE",
+    "key": "loan_document:create",
+    "description": "Create loan document",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_loan_document_read",
+    "resource": "loan_document",
+    "module": "MORTGAGE",
+    "action": "READ",
+    "key": "loan_document:read",
+    "description": "Read loan document",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_loan_document_update",
+    "resource": "loan_document",
+    "module": "MORTGAGE",
+    "action": "UPDATE",
+    "key": "loan_document:update",
+    "description": "Update loan document",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_marketing_campaign_create",
+    "resource": "marketing_campaign",
+    "module": "MARKETING",
+    "action": "CREATE",
+    "key": "marketing_campaign:create",
+    "description": "Create marketing campaign",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_marketing_campaign_read",
+    "resource": "marketing_campaign",
+    "module": "MARKETING",
+    "action": "READ",
+    "key": "marketing_campaign:read",
+    "description": "Read marketing campaign",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_marketing_campaign_update",
+    "resource": "marketing_campaign",
+    "module": "MARKETING",
+    "action": "UPDATE",
+    "key": "marketing_campaign:update",
+    "description": "Update marketing campaign",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_module_activation_read",
+    "resource": "module_activation",
+    "module": "TENANT",
+    "action": "READ",
+    "key": "module_activation:read",
+    "description": "Read module activation",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_module_activation_update",
+    "resource": "module_activation",
+    "module": "TENANT",
+    "action": "UPDATE",
+    "key": "module_activation:update",
+    "description": "Update module activation",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_mortgage_loan_create",
+    "resource": "mortgage_loan",
+    "module": "MORTGAGE",
+    "action": "CREATE",
+    "key": "mortgage_loan:create",
+    "description": "Create mortgage loan",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_mortgage_loan_read",
+    "resource": "mortgage_loan",
+    "module": "MORTGAGE",
+    "action": "READ",
+    "key": "mortgage_loan:read",
+    "description": "Read mortgage loan",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_mortgage_loan_update",
+    "resource": "mortgage_loan",
+    "module": "MORTGAGE",
+    "action": "UPDATE",
+    "key": "mortgage_loan:update",
+    "description": "Update mortgage loan",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_offer_create",
+    "resource": "offer",
+    "module": "REALTOR",
+    "action": "CREATE",
+    "key": "offer:create",
+    "description": "Create offer",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_offer_read",
+    "resource": "offer",
+    "module": "REALTOR",
+    "action": "READ",
+    "key": "offer:read",
+    "description": "Read offer",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_offer_update",
+    "resource": "offer",
+    "module": "REALTOR",
+    "action": "UPDATE",
+    "key": "offer:update",
+    "description": "Update offer",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_partner_lead_create",
+    "resource": "partner_lead",
+    "module": "PORTAL",
+    "action": "CREATE",
+    "key": "partner_lead:create",
+    "description": "Create partner lead",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": true
+  },
+  {
+    "id": "perm_partner_lead_read",
+    "resource": "partner_lead",
+    "module": "PORTAL",
+    "action": "READ",
+    "key": "partner_lead:read",
+    "description": "Read partner lead",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": true
+  },
+  {
+    "id": "perm_payment_create",
+    "resource": "payment",
+    "module": "BILLING",
+    "action": "CREATE",
+    "key": "payment:create",
+    "description": "Create payment",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_payment_read",
+    "resource": "payment",
+    "module": "BILLING",
+    "action": "READ",
+    "key": "payment:read",
+    "description": "Read payment",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_payment_refund",
+    "resource": "payment",
+    "module": "BILLING",
+    "action": "REFUND",
+    "key": "payment:refund",
+    "description": "Refund payment",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_pipeline_create",
+    "resource": "pipeline",
+    "module": "PIPELINE",
+    "action": "CREATE",
+    "key": "pipeline:create",
+    "description": "Create pipeline",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_pipeline_delete",
+    "resource": "pipeline",
+    "module": "PIPELINE",
+    "action": "DELETE",
+    "key": "pipeline:delete",
+    "description": "Delete pipeline",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_pipeline_read",
+    "resource": "pipeline",
+    "module": "PIPELINE",
+    "action": "READ",
+    "key": "pipeline:read",
+    "description": "Read pipeline",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_pipeline_template_create",
+    "resource": "pipeline_template",
+    "module": "PIPELINE",
+    "action": "CREATE",
+    "key": "pipeline_template:create",
+    "description": "Create pipeline template",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_pipeline_template_lock",
+    "resource": "pipeline_template",
+    "module": "PIPELINE",
+    "action": "LOCK",
+    "key": "pipeline_template:lock",
+    "description": "Lock pipeline template",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_pipeline_template_push",
+    "resource": "pipeline_template",
+    "module": "PIPELINE",
+    "action": "PUSH",
+    "key": "pipeline_template:push",
+    "description": "Push pipeline template",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_pipeline_update",
+    "resource": "pipeline",
+    "module": "PIPELINE",
+    "action": "UPDATE",
+    "key": "pipeline:update",
+    "description": "Update pipeline",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_platform_settings_read",
+    "resource": "platform_settings",
+    "module": "PLATFORM",
+    "action": "READ",
+    "key": "platform_settings:read",
+    "description": "Read platform settings",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_platform_settings_update",
+    "resource": "platform_settings",
+    "module": "PLATFORM",
+    "action": "UPDATE",
+    "key": "platform_settings:update",
+    "description": "Update platform settings",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_portal_document_create",
+    "resource": "portal_document",
+    "module": "PORTAL",
+    "action": "CREATE",
+    "key": "portal_document:create",
+    "description": "Create portal document",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": true
+  },
+  {
+    "id": "perm_portal_document_read",
+    "resource": "portal_document",
+    "module": "PORTAL",
+    "action": "READ",
+    "key": "portal_document:read",
+    "description": "Read portal document",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": true
+  },
+  {
+    "id": "perm_portal_esignature_sign",
+    "resource": "portal_esignature",
+    "module": "PORTAL",
+    "action": "SIGN",
+    "key": "portal_esignature:sign",
+    "description": "Sign portal esignature",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": true
+  },
+  {
+    "id": "perm_portal_listing_read",
+    "resource": "portal_listing",
+    "module": "PORTAL",
+    "action": "READ",
+    "key": "portal_listing:read",
+    "description": "Read portal listing",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": true
+  },
+  {
+    "id": "perm_portal_loan_read",
+    "resource": "portal_loan",
+    "module": "PORTAL",
+    "action": "READ",
+    "key": "portal_loan:read",
+    "description": "Read portal loan",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": true
+  },
+  {
+    "id": "perm_portal_message_create",
+    "resource": "portal_message",
+    "module": "PORTAL",
+    "action": "CREATE",
+    "key": "portal_message:create",
+    "description": "Create portal message",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": true
+  },
+  {
+    "id": "perm_portal_message_read",
+    "resource": "portal_message",
+    "module": "PORTAL",
+    "action": "READ",
+    "key": "portal_message:read",
+    "description": "Read portal message",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": true
+  },
+  {
+    "id": "perm_portal_offer_read",
+    "resource": "portal_offer",
+    "module": "PORTAL",
+    "action": "READ",
+    "key": "portal_offer:read",
+    "description": "Read portal offer",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": true
+  },
+  {
+    "id": "perm_portal_offer_respond",
+    "resource": "portal_offer",
+    "module": "PORTAL",
+    "action": "RESPOND",
+    "key": "portal_offer:respond",
+    "description": "Respond portal offer",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": true
+  },
+  {
+    "id": "perm_portal_property_read",
+    "resource": "portal_property",
+    "module": "PORTAL",
+    "action": "READ",
+    "key": "portal_property:read",
+    "description": "Read portal property",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": true
+  },
+  {
+    "id": "perm_portal_property_save",
+    "resource": "portal_property",
+    "module": "PORTAL",
+    "action": "SAVE",
+    "key": "portal_property:save",
+    "description": "Save portal property",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": true
+  },
+  {
+    "id": "perm_portal_screen_share_create",
+    "resource": "portal_screen_share",
+    "module": "PORTAL",
+    "action": "CREATE",
+    "key": "portal_screen_share:create",
+    "description": "Create portal screen share",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": true
+  },
+  {
+    "id": "perm_portal_showing_create",
+    "resource": "portal_showing",
+    "module": "PORTAL",
+    "action": "CREATE",
+    "key": "portal_showing:create",
+    "description": "Create portal showing",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": true
+  },
+  {
+    "id": "perm_portal_showing_update",
+    "resource": "portal_showing",
+    "module": "PORTAL",
+    "action": "UPDATE",
+    "key": "portal_showing:update",
+    "description": "Update portal showing",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": true
+  },
+  {
+    "id": "perm_property_create",
+    "resource": "property",
+    "module": "REALTOR",
+    "action": "CREATE",
+    "key": "property:create",
+    "description": "Create property",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_property_read",
+    "resource": "property",
+    "module": "REALTOR",
+    "action": "READ",
+    "key": "property:read",
+    "description": "Read property",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_property_update",
+    "resource": "property",
+    "module": "REALTOR",
+    "action": "UPDATE",
+    "key": "property:update",
+    "description": "Update property",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_referral_fee_create",
+    "resource": "referral_fee",
+    "module": "PARTNERS",
+    "action": "CREATE",
+    "key": "referral_fee:create",
+    "description": "Create referral fee",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_referral_fee_read",
+    "resource": "referral_fee",
+    "module": "PARTNERS",
+    "action": "READ",
+    "key": "referral_fee:read",
+    "description": "Read referral fee",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_referral_fee_update",
+    "resource": "referral_fee",
+    "module": "PARTNERS",
+    "action": "UPDATE",
+    "key": "referral_fee:update",
+    "description": "Update referral fee",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_referral_partner_create",
+    "resource": "referral_partner",
+    "module": "PARTNERS",
+    "action": "CREATE",
+    "key": "referral_partner:create",
+    "description": "Create referral partner",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_referral_partner_deactivate",
+    "resource": "referral_partner",
+    "module": "PARTNERS",
+    "action": "DEACTIVATE",
+    "key": "referral_partner:deactivate",
+    "description": "Deactivate referral partner",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_referral_partner_read",
+    "resource": "referral_partner",
+    "module": "PARTNERS",
+    "action": "READ",
+    "key": "referral_partner:read",
+    "description": "Read referral partner",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_referral_partner_update",
+    "resource": "referral_partner",
+    "module": "PARTNERS",
+    "action": "UPDATE",
+    "key": "referral_partner:update",
+    "description": "Update referral partner",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_report_export",
+    "resource": "report",
+    "module": "REPORTING",
+    "action": "EXPORT",
+    "key": "report:export",
+    "description": "Export report",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_report_read",
+    "resource": "report",
+    "module": "REPORTING",
+    "action": "READ",
+    "key": "report:read",
+    "description": "Read report",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_reseller_create",
+    "resource": "reseller",
+    "module": "WHITE_LABEL",
+    "action": "CREATE",
+    "key": "reseller:create",
+    "description": "Create reseller",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_reseller_read",
+    "resource": "reseller",
+    "module": "WHITE_LABEL",
+    "action": "READ",
+    "key": "reseller:read",
+    "description": "Read reseller",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_reseller_suspend",
+    "resource": "reseller",
+    "module": "WHITE_LABEL",
+    "action": "SUSPEND",
+    "key": "reseller:suspend",
+    "description": "Suspend reseller",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_reseller_update",
+    "resource": "reseller",
+    "module": "WHITE_LABEL",
+    "action": "UPDATE",
+    "key": "reseller:update",
+    "description": "Update reseller",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_role_create",
+    "resource": "role",
+    "module": "IAM",
+    "action": "CREATE",
+    "key": "role:create",
+    "description": "Create role",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_role_delete",
+    "resource": "role",
+    "module": "IAM",
+    "action": "DELETE",
+    "key": "role:delete",
+    "description": "Delete role",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_role_read",
+    "resource": "role",
+    "module": "IAM",
+    "action": "READ",
+    "key": "role:read",
+    "description": "Read role",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_role_update",
+    "resource": "role",
+    "module": "IAM",
+    "action": "UPDATE",
+    "key": "role:update",
+    "description": "Update role",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_seat_update",
+    "resource": "seat",
+    "module": "IAM",
+    "action": "UPDATE",
+    "key": "seat:update",
+    "description": "Update seat",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_showing_create",
+    "resource": "showing",
+    "module": "REALTOR",
+    "action": "CREATE",
+    "key": "showing:create",
+    "description": "Create showing",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_showing_read",
+    "resource": "showing",
+    "module": "REALTOR",
+    "action": "READ",
+    "key": "showing:read",
+    "description": "Read showing",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_showing_update",
+    "resource": "showing",
+    "module": "REALTOR",
+    "action": "UPDATE",
+    "key": "showing:update",
+    "description": "Update showing",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_subscription_plan_create",
+    "resource": "subscription_plan",
+    "module": "BILLING",
+    "action": "CREATE",
+    "key": "subscription_plan:create",
+    "description": "Create subscription plan",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_subscription_plan_read",
+    "resource": "subscription_plan",
+    "module": "BILLING",
+    "action": "READ",
+    "key": "subscription_plan:read",
+    "description": "Read subscription plan",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_subscription_plan_update",
+    "resource": "subscription_plan",
+    "module": "BILLING",
+    "action": "UPDATE",
+    "key": "subscription_plan:update",
+    "description": "Update subscription plan",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_support_ticket_create",
+    "resource": "support_ticket",
+    "module": "SUPPORT",
+    "action": "CREATE",
+    "key": "support_ticket:create",
+    "description": "Create support ticket",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_support_ticket_read",
+    "resource": "support_ticket",
+    "module": "SUPPORT",
+    "action": "READ",
+    "key": "support_ticket:read",
+    "description": "Read support ticket",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_support_ticket_update",
+    "resource": "support_ticket",
+    "module": "SUPPORT",
+    "action": "UPDATE",
+    "key": "support_ticket:update",
+    "description": "Update support ticket",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_task_assign",
+    "resource": "task",
+    "module": "TASKS",
+    "action": "ASSIGN",
+    "key": "task:assign",
+    "description": "Assign task",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_task_create",
+    "resource": "task",
+    "module": "TASKS",
+    "action": "CREATE",
+    "key": "task:create",
+    "description": "Create task",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_task_delete",
+    "resource": "task",
+    "module": "TASKS",
+    "action": "DELETE",
+    "key": "task:delete",
+    "description": "Delete task",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_task_read",
+    "resource": "task",
+    "module": "TASKS",
+    "action": "READ",
+    "key": "task:read",
+    "description": "Read task",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_task_update",
+    "resource": "task",
+    "module": "TASKS",
+    "action": "UPDATE",
+    "key": "task:update",
+    "description": "Update task",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_team_create",
+    "resource": "team",
+    "module": "IAM",
+    "action": "CREATE",
+    "key": "team:create",
+    "description": "Create team",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_team_delete",
+    "resource": "team",
+    "module": "IAM",
+    "action": "DELETE",
+    "key": "team:delete",
+    "description": "Delete team",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_team_read",
+    "resource": "team",
+    "module": "IAM",
+    "action": "READ",
+    "key": "team:read",
+    "description": "Read team",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_team_update",
+    "resource": "team",
+    "module": "IAM",
+    "action": "UPDATE",
+    "key": "team:update",
+    "description": "Update team",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_tenant_create",
+    "resource": "tenant",
+    "module": "TENANT",
+    "action": "CREATE",
+    "key": "tenant:create",
+    "description": "Create tenant",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_tenant_read",
+    "resource": "tenant",
+    "module": "TENANT",
+    "action": "READ",
+    "key": "tenant:read",
+    "description": "Read tenant",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_tenant_suspend",
+    "resource": "tenant",
+    "module": "TENANT",
+    "action": "SUSPEND",
+    "key": "tenant:suspend",
+    "description": "Suspend tenant",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_tenant_update",
+    "resource": "tenant",
+    "module": "TENANT",
+    "action": "UPDATE",
+    "key": "tenant:update",
+    "description": "Update tenant",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_transaction_create",
+    "resource": "transaction",
+    "module": "REALTOR",
+    "action": "CREATE",
+    "key": "transaction:create",
+    "description": "Create transaction",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_transaction_read",
+    "resource": "transaction",
+    "module": "REALTOR",
+    "action": "READ",
+    "key": "transaction:read",
+    "description": "Read transaction",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_transaction_update",
+    "resource": "transaction",
+    "module": "REALTOR",
+    "action": "UPDATE",
+    "key": "transaction:update",
+    "description": "Update transaction",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_underwriting_approve",
+    "resource": "underwriting",
+    "module": "UNDERWRITING",
+    "action": "APPROVE",
+    "key": "underwriting:approve",
+    "description": "Approve underwriting",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_underwriting_read",
+    "resource": "underwriting",
+    "module": "UNDERWRITING",
+    "action": "READ",
+    "key": "underwriting:read",
+    "description": "Read underwriting",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_usage_wallet_read",
+    "resource": "usage_wallet",
+    "module": "FINANCIAL_GOVERNANCE",
+    "action": "READ",
+    "key": "usage_wallet:read",
+    "description": "Read usage wallet",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_usage_wallet_update",
+    "resource": "usage_wallet",
+    "module": "FINANCIAL_GOVERNANCE",
+    "action": "UPDATE",
+    "key": "usage_wallet:update",
+    "description": "Update usage wallet",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_user_create",
+    "resource": "user",
+    "module": "IAM",
+    "action": "CREATE",
+    "key": "user:create",
+    "description": "Create user",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_user_delete",
+    "resource": "user",
+    "module": "IAM",
+    "action": "DELETE",
+    "key": "user:delete",
+    "description": "Delete user",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_user_read",
+    "resource": "user",
+    "module": "IAM",
+    "action": "READ",
+    "key": "user:read",
+    "description": "Read user",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_user_update",
+    "resource": "user",
+    "module": "IAM",
+    "action": "UPDATE",
+    "key": "user:update",
+    "description": "Update user",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_verification_report_create",
+    "resource": "verification_report",
+    "module": "UNDERWRITING",
+    "action": "CREATE",
+    "key": "verification_report:create",
+    "description": "Create verification report",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_verification_report_read",
+    "resource": "verification_report",
+    "module": "UNDERWRITING",
+    "action": "READ",
+    "key": "verification_report:read",
+    "description": "Read verification report",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_webhook_create",
+    "resource": "webhook",
+    "module": "PLATFORM",
+    "action": "CREATE",
+    "key": "webhook:create",
+    "description": "Create webhook",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_webhook_delete",
+    "resource": "webhook",
+    "module": "PLATFORM",
+    "action": "DELETE",
+    "key": "webhook:delete",
+    "description": "Delete webhook",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_webhook_read",
+    "resource": "webhook",
+    "module": "PLATFORM",
+    "action": "READ",
+    "key": "webhook:read",
+    "description": "Read webhook",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_webhook_update",
+    "resource": "webhook",
+    "module": "PLATFORM",
+    "action": "UPDATE",
+    "key": "webhook:update",
+    "description": "Update webhook",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_workflow_automation_create",
+    "resource": "workflow_automation",
+    "module": "PIPELINE",
+    "action": "CREATE",
+    "key": "workflow_automation:create",
+    "description": "Create workflow automation",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_workflow_automation_delete",
+    "resource": "workflow_automation",
+    "module": "PIPELINE",
+    "action": "DELETE",
+    "key": "workflow_automation:delete",
+    "description": "Delete workflow automation",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_workflow_automation_read",
+    "resource": "workflow_automation",
+    "module": "PIPELINE",
+    "action": "READ",
+    "key": "workflow_automation:read",
+    "description": "Read workflow automation",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_workflow_automation_update",
+    "resource": "workflow_automation",
+    "module": "PIPELINE",
+    "action": "UPDATE",
+    "key": "workflow_automation:update",
+    "description": "Update workflow automation",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "seat_alloc_001",
+    "tenantId": "tenant_001",
+    "licenseType": "MORTGAGE",
+    "seatsPurchased": 16,
+    "assignedUserIds": ["user_010", "user_011", "user_012", "user_013", "user_014", "user_015", "user_016"],
+    "seatsAssigned": 7,
+    "seatsAvailable": 9,
+    "updatedAt": "2026-09-15T10:00:00Z"
+  },
+  {
+    "id": "seat_alloc_002",
+    "tenantId": "tenant_002",
+    "licenseType": "REALTOR",
+    "seatsPurchased": 10,
+    "assignedUserIds": ["user_020", "user_021", "user_022", "user_023"],
+    "seatsAssigned": 4,
+    "seatsAvailable": 6,
+    "updatedAt": "2026-09-16T10:00:00Z"
+  },
+  {
+    "id": "seat_alloc_003",
+    "tenantId": "tenant_003",
+    "licenseType": "MORTGAGE",
+    "seatsPurchased": 40,
+    "assignedUserIds": ["user_030", "user_031", "user_032", "user_033", "user_034", "user_035"],
+    "seatsAssigned": 6,
+    "seatsAvailable": 34,
+    "updatedAt": "2026-09-17T10:00:00Z"
+  },
+  {
+    "id": "seat_alloc_004",
+    "tenantId": "tenant_004",
+    "licenseType": "MORTGAGE",
+    "seatsPurchased": 8,
+    "assignedUserIds": ["user_040", "user_041", "user_043"],
+    "seatsAssigned": 3,
+    "seatsAvailable": 5,
+    "updatedAt": "2026-09-18T10:00:00Z"
+  },
+  {
+    "id": "seat_alloc_005",
+    "tenantId": "tenant_004",
+    "licenseType": "REALTOR",
+    "seatsPurchased": 8,
+    "assignedUserIds": ["user_040", "user_042"],
+    "seatsAssigned": 2,
+    "seatsAvailable": 6,
+    "updatedAt": "2026-09-19T10:00:00Z"
+  },
+  {
+    "id": "seat_alloc_006",
+    "tenantId": "tenant_005",
+    "licenseType": "REALTOR",
+    "seatsPurchased": 2,
+    "assignedUserIds": ["user_050", "user_051"],
+    "seatsAssigned": 2,
+    "seatsAvailable": 0,
+    "updatedAt": "2026-09-20T10:00:00Z"
+  },
+  {
+    "id": "seat_alloc_007",
+    "tenantId": "tenant_006",
+    "licenseType": "MORTGAGE",
+    "seatsPurchased": 3,
+    "assignedUserIds": ["user_060", "user_061"],
+    "seatsAssigned": 2,
+    "seatsAvailable": 1,
+    "updatedAt": "2026-09-21T10:00:00Z"
+  },
+  {
+    "id": "seat_alloc_008",
+    "tenantId": "tenant_007",
+    "licenseType": "MORTGAGE",
+    "seatsPurchased": 3,
+    "assignedUserIds": ["user_070", "user_071"],
+    "seatsAssigned": 2,
+    "seatsAvailable": 1,
+    "updatedAt": "2026-09-22T10:00:00Z"
+  }
+]

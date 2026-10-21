@@ -1,0 +1,82 @@
+[
+  {
+    "id": "chat_message_001",
+    "channelId": "chat_channel_001",
+    "tenantId": "tenant_001",
+    "senderUserId": "user_012",
+    "body": "Turner file: updated pay stub just came in via portal.",
+    "sentAt": "2026-10-19T22:30:00Z"
+  },
+  {
+    "id": "chat_message_002",
+    "channelId": "chat_channel_001",
+    "tenantId": "tenant_001",
+    "senderUserId": "user_011",
+    "body": "Great - Grace please prioritize review today.",
+    "sentAt": "2026-10-20T13:10:00Z"
+  },
+  {
+    "id": "chat_message_003",
+    "channelId": "chat_channel_002",
+    "tenantId": "tenant_001",
+    "senderUserId": "user_014",
+    "body": "Reviewing Turner pay stub now; appraisal for Alvarez still pending repair photos.",
+    "sentAt": "2026-10-20T13:20:00Z"
+  },
+  {
+    "id": "chat_message_004",
+    "channelId": "chat_channel_002",
+    "tenantId": "tenant_001",
+    "senderUserId": "user_011",
+    "body": "Alvarez closes 10/30 - escalate to lender AE if no photos by Wed.",
+    "sentAt": "2026-10-20T13:25:00Z"
+  },
+  {
+    "id": "chat_message_005",
+    "channelId": "chat_channel_004",
+    "tenantId": "tenant_002",
+    "senderUserId": "user_021",
+    "body": "Two offers on Juniper Ridge - presenting to Grace tomorrow.",
+    "sentAt": "2026-10-17T18:30:00Z"
+  },
+  {
+    "id": "chat_message_006",
+    "channelId": "chat_channel_004",
+    "tenantId": "tenant_002",
+    "senderUserId": "user_020",
+    "body": "Run net sheets for both and loop in Lucas.",
+    "sentAt": "2026-10-17T18:40:00Z"
+  },
+  {
+    "id": "chat_message_007",
+    "channelId": "chat_channel_004",
+    "tenantId": "tenant_002",
+    "senderUserId": "user_023",
+    "body": "Net sheets uploaded to the portal.",
+    "sentAt": "2026-10-18T15:00:00Z"
+  },
+  {
+    "id": "chat_message_008",
+    "channelId": "chat_channel_005",
+    "tenantId": "tenant_003",
+    "senderUserId": "user_031",
+    "body": "Bell file: UW needs VOD - can you request it today?",
+    "sentAt": "2026-10-15T14:50:00Z"
+  },
+  {
+    "id": "chat_message_009",
+    "channelId": "chat_channel_005",
+    "tenantId": "tenant_003",
+    "senderUserId": "user_032",
+    "body": "Requested; borrower says tomorrow.",
+    "sentAt": "2026-10-15T15:10:00Z"
+  },
+  {
+    "id": "chat_message_010",
+    "channelId": "chat_channel_001",
+    "tenantId": "tenant_001",
+    "senderUserId": "user_013",
+    "body": "Jasmine Wright is a hot LendingTree lead - SMS consent pending, calling instead.",
+    "sentAt": "2026-10-19T17:00:00Z"
+  }
+]

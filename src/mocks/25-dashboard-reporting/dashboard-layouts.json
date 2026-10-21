@@ -1,0 +1,268 @@
+[
+  {
+    "id": "dashboard_layout_001",
+    "userId": "user_012",
+    "tenantId": "tenant_001",
+    "dashboardType": "MORTGAGE",
+    "widgets": [
+      {
+        "widgetKey": "aiRankedPriorityLeads",
+        "position": 0,
+        "size": "LARGE"
+      },
+      {
+        "widgetKey": "hotBorrowers",
+        "position": 1,
+        "size": "MEDIUM"
+      },
+      {
+        "widgetKey": "dealsAtRisk",
+        "position": 2,
+        "size": "MEDIUM"
+      },
+      {
+        "widgetKey": "tasksDueToday",
+        "position": 3,
+        "size": "MEDIUM"
+      },
+      {
+        "widgetKey": "revenueProjection",
+        "position": 4,
+        "size": "MEDIUM"
+      }
+    ],
+    "updatedAt": "2026-09-01T15:00:00Z"
+  },
+  {
+    "id": "dashboard_layout_002",
+    "userId": "user_014",
+    "tenantId": "tenant_001",
+    "dashboardType": "MORTGAGE",
+    "widgets": [
+      {
+        "widgetKey": "processingAlerts",
+        "position": 0,
+        "size": "LARGE"
+      },
+      {
+        "widgetKey": "conditionsDue",
+        "position": 1,
+        "size": "MEDIUM"
+      },
+      {
+        "widgetKey": "tasksDueToday",
+        "position": 2,
+        "size": "MEDIUM"
+      },
+      {
+        "widgetKey": "realtorUpdateRequests",
+        "position": 3,
+        "size": "MEDIUM"
+      }
+    ],
+    "updatedAt": "2026-09-05T15:00:00Z"
+  },
+  {
+    "id": "dashboard_layout_003",
+    "userId": "user_010",
+    "tenantId": "tenant_001",
+    "dashboardType": "TASK",
+    "widgets": [
+      {
+        "widgetKey": "openTasks",
+        "position": 0,
+        "size": "LARGE"
+      },
+      {
+        "widgetKey": "overdueByAssignee",
+        "position": 1,
+        "size": "MEDIUM"
+      },
+      {
+        "widgetKey": "teamProductivity",
+        "position": 2,
+        "size": "MEDIUM"
+      },
+      {
+        "widgetKey": "presentToday",
+        "position": 3,
+        "size": "MEDIUM"
+      },
+      {
+        "widgetKey": "usageWallet",
+        "position": 4,
+        "size": "MEDIUM"
+      }
+    ],
+    "updatedAt": "2026-09-09T15:00:00Z"
+  },
+  {
+    "id": "dashboard_layout_004",
+    "userId": "user_022",
+    "tenantId": "tenant_002",
+    "dashboardType": "REALTOR",
+    "widgets": [
+      {
+        "widgetKey": "aiRankedActiveLeads",
+        "position": 0,
+        "size": "LARGE"
+      },
+      {
+        "widgetKey": "hotBuyersAndSellers",
+        "position": 1,
+        "size": "MEDIUM"
+      },
+      {
+        "widgetKey": "followUpRequired",
+        "position": 2,
+        "size": "MEDIUM"
+      },
+      {
+        "widgetKey": "dealsInMotion",
+        "position": 3,
+        "size": "MEDIUM"
+      }
+    ],
+    "updatedAt": "2026-09-13T15:00:00Z"
+  },
+  {
+    "id": "dashboard_layout_005",
+    "userId": "user_021",
+    "tenantId": "tenant_002",
+    "dashboardType": "REALTOR",
+    "widgets": [
+      {
+        "widgetKey": "dealsInMotion",
+        "position": 0,
+        "size": "LARGE"
+      },
+      {
+        "widgetKey": "listingPerformance",
+        "position": 1,
+        "size": "MEDIUM"
+      },
+      {
+        "widgetKey": "referralOpportunities",
+        "position": 2,
+        "size": "MEDIUM"
+      },
+      {
+        "widgetKey": "campaignPerformance",
+        "position": 3,
+        "size": "MEDIUM"
+      }
+    ],
+    "updatedAt": "2026-09-17T15:00:00Z"
+  },
+  {
+    "id": "dashboard_layout_006",
+    "userId": "user_033",
+    "tenantId": "tenant_003",
+    "dashboardType": "UNDERWRITING",
+    "widgets": [
+      {
+        "widgetKey": "filesInUnderwriting",
+        "position": 0,
+        "size": "LARGE"
+      },
+      {
+        "widgetKey": "riskFlags",
+        "position": 1,
+        "size": "MEDIUM"
+      },
+      {
+        "widgetKey": "ofacRechecksDue",
+        "position": 2,
+        "size": "MEDIUM"
+      },
+      {
+        "widgetKey": "conditionsDue",
+        "position": 3,
+        "size": "MEDIUM"
+      }
+    ],
+    "updatedAt": "2026-09-21T15:00:00Z"
+  },
+  {
+    "id": "dashboard_layout_007",
+    "userId": "user_030",
+    "tenantId": "tenant_003",
+    "dashboardType": "HR",
+    "widgets": [
+      {
+        "widgetKey": "presentToday",
+        "position": 0,
+        "size": "LARGE"
+      },
+      {
+        "widgetKey": "absentToday",
+        "position": 1,
+        "size": "MEDIUM"
+      },
+      {
+        "widgetKey": "lateToday",
+        "position": 2,
+        "size": "MEDIUM"
+      },
+      {
+        "widgetKey": "attendanceVsProductivity",
+        "position": 3,
+        "size": "MEDIUM"
+      }
+    ],
+    "updatedAt": "2026-09-25T15:00:00Z"
+  },
+  {
+    "id": "dashboard_layout_008",
+    "userId": "user_001",
+    "tenantId": null,
+    "dashboardType": "PLATFORM",
+    "widgets": [
+      {
+        "widgetKey": "monthlyRecurringRevenue",
+        "position": 0,
+        "size": "LARGE"
+      },
+      {
+        "widgetKey": "activeTenants",
+        "position": 1,
+        "size": "MEDIUM"
+      },
+      {
+        "widgetKey": "resellerPlatformShareYtd",
+        "position": 2,
+        "size": "MEDIUM"
+      },
+      {
+        "widgetKey": "pastDueInvoices",
+        "position": 3,
+        "size": "MEDIUM"
+      }
+    ],
+    "updatedAt": "2026-09-29T15:00:00Z"
+  },
+  {
+    "id": "dashboard_layout_009",
+    "userId": "user_004",
+    "tenantId": null,
+    "dashboardType": "RESELLER",
+    "widgets": [
+      {
+        "widgetKey": "subTenantRevenue",
+        "position": 0,
+        "size": "LARGE"
+      },
+      {
+        "widgetKey": "usageAnalytics",
+        "position": 1,
+        "size": "MEDIUM"
+      },
+      {
+        "widgetKey": "openSupportTickets",
+        "position": 2,
+        "size": "MEDIUM"
+      }
+    ],
+    "updatedAt": "2026-10-03T15:00:00Z"
+  }
+]

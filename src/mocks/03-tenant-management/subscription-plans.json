@@ -1,0 +1,166 @@
+[
+  {
+    "id": "plan_bronze",
+    "name": "Bronze",
+    "tier": "BRONZE",
+    "resellerId": null,
+    "isCustomPackage": false,
+    "status": "ACTIVE",
+    "currency": "USD",
+    "priceMonthly": 149,
+    "priceAnnual": 1490,
+    "includedSeats": 3,
+    "maxUsers": 5,
+    "pricePerExtraSeatMonthly": 29,
+    "includedAllocations": {
+      "SMS_CREDITS": 1000,
+      "CALL_MINUTES": 300,
+      "AI_TOKENS": 200000
+    },
+    "includedModuleIds": ["module_customer_portals", "module_hr_tracking", "module_team_communication"],
+    "verticalsAllowed": ["MORTGAGE", "REALTOR"],
+    "apiRateLimitPerMinute": 120
+  },
+  {
+    "id": "plan_enterprise",
+    "name": "Enterprise",
+    "tier": "ENTERPRISE",
+    "resellerId": null,
+    "isCustomPackage": false,
+    "status": "ACTIVE",
+    "currency": "USD",
+    "priceMonthly": 1499,
+    "priceAnnual": 14990,
+    "includedSeats": 40,
+    "maxUsers": 100,
+    "pricePerExtraSeatMonthly": 39,
+    "includedAllocations": {
+      "SMS_CREDITS": 20000,
+      "CALL_MINUTES": 8000,
+      "AI_TOKENS": 5000000
+    },
+    "includedModuleIds": [
+      "module_customer_portals",
+      "module_hr_tracking",
+      "module_team_communication",
+      "module_esignature",
+      "module_ai_drafting",
+      "module_ai_nurture_bot",
+      "module_email_marketing",
+      "module_dnc_scrubber",
+      "module_direct_lender_layer",
+      "module_outbound_dialing"
+    ],
+    "verticalsAllowed": ["MORTGAGE", "REALTOR"],
+    "apiRateLimitPerMinute": 1200
+  },
+  {
+    "id": "plan_gold",
+    "name": "Gold",
+    "tier": "GOLD",
+    "resellerId": null,
+    "isCustomPackage": false,
+    "status": "ACTIVE",
+    "currency": "USD",
+    "priceMonthly": 349,
+    "priceAnnual": 3490,
+    "includedSeats": 8,
+    "maxUsers": 15,
+    "pricePerExtraSeatMonthly": 39,
+    "includedAllocations": {
+      "SMS_CREDITS": 3000,
+      "CALL_MINUTES": 1000,
+      "AI_TOKENS": 600000
+    },
+    "includedModuleIds": [
+      "module_customer_portals",
+      "module_hr_tracking",
+      "module_team_communication",
+      "module_esignature",
+      "module_ai_drafting"
+    ],
+    "verticalsAllowed": ["MORTGAGE", "REALTOR"],
+    "apiRateLimitPerMinute": 300
+  },
+  {
+    "id": "plan_harbor_starter",
+    "name": "HarborView Starter (custom package)",
+    "tier": "BRONZE",
+    "resellerId": "reseller_002",
+    "isCustomPackage": true,
+    "status": "ACTIVE",
+    "currency": "USD",
+    "priceMonthly": 129,
+    "priceAnnual": 1290,
+    "includedSeats": 2,
+    "maxUsers": 4,
+    "pricePerExtraSeatMonthly": 29,
+    "includedAllocations": {
+      "SMS_CREDITS": 800,
+      "CALL_MINUTES": 250,
+      "AI_TOKENS": 150000
+    },
+    "includedModuleIds": ["module_customer_portals", "module_hr_tracking", "module_team_communication"],
+    "verticalsAllowed": ["MORTGAGE", "REALTOR"],
+    "apiRateLimitPerMinute": 120
+  },
+  {
+    "id": "plan_platinum",
+    "name": "Platinum",
+    "tier": "PLATINUM",
+    "resellerId": null,
+    "isCustomPackage": false,
+    "status": "ACTIVE",
+    "currency": "USD",
+    "priceMonthly": 699,
+    "priceAnnual": 6990,
+    "includedSeats": 15,
+    "maxUsers": 30,
+    "pricePerExtraSeatMonthly": 39,
+    "includedAllocations": {
+      "SMS_CREDITS": 7500,
+      "CALL_MINUTES": 2500,
+      "AI_TOKENS": 1500000
+    },
+    "includedModuleIds": [
+      "module_customer_portals",
+      "module_hr_tracking",
+      "module_team_communication",
+      "module_esignature",
+      "module_ai_drafting",
+      "module_ai_nurture_bot",
+      "module_email_marketing",
+      "module_dnc_scrubber"
+    ],
+    "verticalsAllowed": ["MORTGAGE", "REALTOR"],
+    "apiRateLimitPerMinute": 600
+  },
+  {
+    "id": "plan_summit_gold_plus",
+    "name": "Summit Gold Plus (custom package)",
+    "tier": "GOLD",
+    "resellerId": "reseller_001",
+    "isCustomPackage": true,
+    "status": "ACTIVE",
+    "currency": "USD",
+    "priceMonthly": 399,
+    "priceAnnual": 3990,
+    "includedSeats": 10,
+    "maxUsers": 15,
+    "pricePerExtraSeatMonthly": 39,
+    "includedAllocations": {
+      "SMS_CREDITS": 4000,
+      "CALL_MINUTES": 1200,
+      "AI_TOKENS": 800000
+    },
+    "includedModuleIds": [
+      "module_customer_portals",
+      "module_hr_tracking",
+      "module_team_communication",
+      "module_esignature",
+      "module_ai_drafting"
+    ],
+    "verticalsAllowed": ["MORTGAGE", "REALTOR"],
+    "apiRateLimitPerMinute": 300
+  }
+]
