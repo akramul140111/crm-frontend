@@ -1,14 +1,14 @@
-'use client';
+'use client'
 
-import type { ReactNode } from 'react';
-import { ApiError } from '@/lib/api';
-import { useBranding } from '@/lib/hooks';
+import type { ReactNode } from 'react'
+import { ApiError } from '@/lib/api'
+import { useBranding } from '@/lib/hooks'
 
 /** Centered card with the tenant's logo and name, resolved from the Host the user opened. */
 export function AuthFrame({ children }: { children: ReactNode }) {
-  const { data, error } = useBranding();
-  const appName = data?.branding.appName ?? 'CliqCRM';
-  const unknownHost = error instanceof ApiError && error.status === 404;
+  const { data, error } = useBranding()
+  const appName = data?.branding.appName ?? 'CliqCRM'
+  const unknownHost = error instanceof ApiError && error.status === 404
 
   return (
     <div className="flex min-h-screen items-center justify-center px-4 py-12">
@@ -18,7 +18,7 @@ export function AuthFrame({ children }: { children: ReactNode }) {
             // eslint-disable-next-line @next/next/no-img-element -- tenant logos live on arbitrary hosts
             <img src={data.branding.logoUrl} alt="" className="h-10 w-auto" />
           ) : (
-            <span className="grid size-10 place-items-center rounded-lg bg-brand text-lg font-bold text-brand-contrast">
+            <span className="bg-brand text-brand-contrast grid size-10 place-items-center rounded-lg text-lg font-bold">
               {appName[0]}
             </span>
           )}
@@ -28,14 +28,14 @@ export function AuthFrame({ children }: { children: ReactNode }) {
           </div>
         </div>
         {unknownHost ? (
-          <div className="rounded-lg border border-border bg-surface p-6 text-center text-muted-foreground">
+          <div className="border-border bg-surface text-muted-foreground rounded-lg border p-6 text-center">
             This address is not linked to any CliqCRM workspace. Check the URL you were given.
           </div>
         ) : (
-          <div className="rounded-lg border border-border bg-surface p-6 shadow-sm">{children}</div>
+          <div className="border-border bg-surface rounded-lg border p-6 shadow-sm">{children}</div>
         )}
         {data?.branding.supportEmail && (
-          <p className="mt-4 text-center text-xs text-muted-foreground">
+          <p className="text-muted-foreground mt-4 text-center text-xs">
             Need help?{' '}
             <a className="underline" href={`mailto:${data.branding.supportEmail}`}>
               {data.branding.supportEmail}
@@ -44,5 +44,5 @@ export function AuthFrame({ children }: { children: ReactNode }) {
         )}
       </div>
     </div>
-  );
+  )
 }

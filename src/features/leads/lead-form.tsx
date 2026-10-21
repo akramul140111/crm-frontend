@@ -1,22 +1,22 @@
-'use client';
+'use client'
 
-import { useState, type FormEvent } from 'react';
-import { useUserDirectory } from '@/lib/hooks';
-import { humanize } from '@/lib/format';
-import { LEAD_STATUSES, VERTICALS, type Lead, type Vertical } from '@/types';
-import { Button, Input, Select } from '@/components/atoms';
-import { ErrorBox, Field } from '@/components/molecules';
+import { useState, type FormEvent } from 'react'
+import { useUserDirectory } from '@/lib/hooks'
+import { humanize } from '@/lib/format'
+import { LEAD_STATUSES, VERTICALS, type Lead, type Vertical } from '@/types'
+import { Button, Input, Select } from '@/components/atoms'
+import { ErrorBox, Field } from '@/components/molecules'
 
-export type LeadPayload = Record<string, unknown>;
+export type LeadPayload = Record<string, unknown>
 
-const num = (v: FormDataEntryValue | null) => (v === null || v === '' ? undefined : Number(v));
-const str = (v: FormDataEntryValue | null) => (v === null || v === '' ? undefined : String(v));
+const num = (v: FormDataEntryValue | null) => (v === null || v === '' ? undefined : Number(v))
+const str = (v: FormDataEntryValue | null) => (v === null || v === '' ? undefined : String(v))
 /** On edit, an emptied field must be sent as null to clear it. */
-const clearable = (v: FormDataEntryValue | null, editing: boolean) => str(v) ?? (editing ? null : undefined);
+const clearable = (v: FormDataEntryValue | null, editing: boolean) => str(v) ?? (editing ? null : undefined)
 
 function compact<T extends object>(o: T): T | undefined {
-  const entries = Object.entries(o).filter(([, v]) => v !== undefined);
-  return entries.length ? (Object.fromEntries(entries) as T) : undefined;
+  const entries = Object.entries(o).filter(([, v]) => v !== undefined)
+  return entries.length ? (Object.fromEntries(entries) as T) : undefined
 }
 
 /** Create/edit form for a lead, including the mortgage or realtor context for that vertical. */
@@ -25,19 +25,19 @@ export function LeadForm({
   onSubmit,
   submitLabel,
 }: {
-  lead?: Lead;
-  onSubmit: (payload: LeadPayload) => Promise<unknown>;
-  submitLabel: string;
+  lead?: Lead
+  onSubmit: (payload: LeadPayload) => Promise<unknown>
+  submitLabel: string
 }) {
-  const editing = Boolean(lead);
-  const { users } = useUserDirectory();
-  const [vertical, setVertical] = useState<Vertical>(lead?.vertical ?? 'GENERAL');
-  const [error, setError] = useState<unknown>(null);
-  const [busy, setBusy] = useState(false);
+  const editing = Boolean(lead)
+  const { users } = useUserDirectory()
+  const [vertical, setVertical] = useState<Vertical>(lead?.vertical ?? 'GENERAL')
+  const [error, setError] = useState<unknown>(null)
+  const [busy, setBusy] = useState(false)
 
   async function handle(e: FormEvent<HTMLFormElement>) {
-    e.preventDefault();
-    const f = new FormData(e.currentTarget);
+    e.preventDefault()
+    const f = new FormData(e.currentTarget)
     const payload: LeadPayload = {
       firstName: str(f.get('firstName')),
       lastName: str(f.get('lastName')),
@@ -46,15 +46,15 @@ export function LeadForm({
       status: str(f.get('status')),
       vertical,
       ownerId: clearable(f.get('ownerId'), editing),
-    };
+    }
     if (!editing) {
-      payload.source = str(f.get('source'));
-      const tags = str(f.get('tags'));
+      payload.source = str(f.get('source'))
+      const tags = str(f.get('tags'))
       if (tags)
         payload.tags = tags
           .split(',')
           .map((t) => t.trim())
-          .filter(Boolean);
+          .filter(Boolean)
     }
     if (vertical === 'MORTGAGE') {
       payload.mortgage = compact({
@@ -63,10 +63,10 @@ export function LeadForm({
         propertyType: str(f.get('propertyType')),
         creditScore: num(f.get('creditScore')),
         annualIncome: num(f.get('annualIncome')),
-      });
+      })
     }
     if (vertical === 'REALTOR') {
-      const zips = str(f.get('zipCodes'));
+      const zips = str(f.get('zipCodes'))
       payload.realtor = compact({
         intent: str(f.get('intent')),
         searchCriteria: str(f.get('searchCriteria')),
@@ -78,21 +78,21 @@ export function LeadForm({
               .map((z) => z.trim())
               .filter(Boolean)
           : undefined,
-      });
+      })
     }
-    setBusy(true);
-    setError(null);
+    setBusy(true)
+    setError(null)
     try {
-      await onSubmit(Object.fromEntries(Object.entries(payload).filter(([, v]) => v !== undefined)));
+      await onSubmit(Object.fromEntries(Object.entries(payload).filter(([, v]) => v !== undefined)))
     } catch (err) {
-      setError(err);
+      setError(err)
     } finally {
-      setBusy(false);
+      setBusy(false)
     }
   }
 
-  const m = lead?.mortgage ?? {};
-  const r = lead?.realtor ?? {};
+  const m = lead?.mortgage ?? {}
+  const r = lead?.realtor ?? {}
 
   return (
     <form onSubmit={handle} className="flex flex-col gap-4">
@@ -151,7 +151,7 @@ export function LeadForm({
       </div>
 
       {vertical === 'MORTGAGE' && (
-        <fieldset className="grid gap-3 rounded-md border border-border p-3 sm:grid-cols-2">
+        <fieldset className="border-border grid gap-3 rounded-md border p-3 sm:grid-cols-2">
           <legend className="px-1 font-medium">Mortgage</legend>
           <Field label="Loan amount">
             <Input name="loanAmount" type="number" min={0} defaultValue={m.loanAmount ?? ''} />
@@ -172,7 +172,7 @@ export function LeadForm({
       )}
 
       {vertical === 'REALTOR' && (
-        <fieldset className="grid gap-3 rounded-md border border-border p-3 sm:grid-cols-2">
+        <fieldset className="border-border grid gap-3 rounded-md border p-3 sm:grid-cols-2">
           <legend className="px-1 font-medium">Realtor</legend>
           <Field label="Intent">
             <Input name="intent" placeholder="buy, sell, rent" defaultValue={r.intent ?? ''} />
@@ -198,5 +198,5 @@ export function LeadForm({
         </Button>
       </div>
     </form>
-  );
+  )
 }

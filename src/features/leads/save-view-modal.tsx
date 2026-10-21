@@ -1,10 +1,10 @@
-'use client';
+'use client'
 
-import { Button, Input } from '@/components/atoms';
-import { ErrorBox, Field, Modal } from '@/components/molecules';
-import { endpoints } from '@/lib/endpoints';
-import { useMutation } from '@/lib/query';
-import type { LeadFilters, SavedView } from '@/types';
+import { Button, Input } from '@/components/atoms'
+import { ErrorBox, Field, Modal } from '@/components/molecules'
+import { endpoints } from '@/lib/endpoints'
+import { useMutation } from '@/lib/query'
+import type { LeadFilters, SavedView } from '@/types'
 
 export function SaveViewModal({
   open,
@@ -12,23 +12,23 @@ export function SaveViewModal({
   onClose,
   onSaved,
 }: {
-  open: boolean;
-  filters: LeadFilters;
-  onClose: () => void;
-  onSaved: (v: SavedView) => void;
+  open: boolean
+  filters: LeadFilters
+  onClose: () => void
+  onSaved: (v: SavedView) => void
 }) {
   const save = useMutation({
     mutationFn: (body: { name: string; shared: boolean }) => endpoints.views.create({ ...body, filters }),
     onSuccess: onSaved,
-  });
+  })
   return (
     <Modal open={open} onClose={onClose} title="Save view">
       <form
         className="flex flex-col gap-4"
         onSubmit={(e) => {
-          e.preventDefault();
-          const f = new FormData(e.currentTarget);
-          save.mutate({ name: String(f.get('name')), shared: f.get('shared') === 'on' });
+          e.preventDefault()
+          const f = new FormData(e.currentTarget)
+          save.mutate({ name: String(f.get('name')), shared: f.get('shared') === 'on' })
         }}
       >
         <ErrorBox error={save.error} />
@@ -48,5 +48,5 @@ export function SaveViewModal({
         </div>
       </form>
     </Modal>
-  );
+  )
 }

@@ -1,12 +1,12 @@
-import type { ReviewState } from './review-status';
+import type { ReviewState } from './review-status'
 
 export interface ReviewRecord {
-  name: string;
-  version: string;
-  owner: string;
-  state: ReviewState;
-  accessibility: string;
-  evidence: string[];
+  name: string
+  version: string
+  owner: string
+  state: ReviewState
+  accessibility: string
+  evidence: string[]
 }
 
 /** Source of truth for the in-product component review catalogue. */
@@ -43,4 +43,4 @@ export const reviewCatalogue: ReviewRecord[] = [
     accessibility: 'Uses native dialog for modal focus and Escape behavior.',
     evidence: ['Screen-reader title and close-flow review required'],
   },
-];
+]

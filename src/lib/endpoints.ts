@@ -6,10 +6,10 @@
  *
  * Add new endpoints here and call them as `endpoints.<area>.<action>()`; don't call `api()` directly.
  */
-import { api, type QueryValue } from './api';
-import type { Lead, Me, Page, PublicBranding, SavedView, Tag, Tenant, User } from '@/types';
+import { api, type QueryValue } from './api'
+import type { Lead, Me, Page, PublicBranding, SavedView, Tag, Tenant, User } from '@/types'
 
-type Query = Record<string, QueryValue>;
+type Query = Record<string, QueryValue>
 
 export const endpoints = {
   /** BFF session routes: tokens are stored in httpOnly cookies, the browser only gets `{ ok: true }`. */
@@ -56,7 +56,7 @@ export const endpoints = {
   tags: {
     list: () => api<Tag[]>('/v1/tags'),
   },
-};
+}
 
 /** Gateway paths used by the BFF's own route handlers (src/app/api and src/lib/server). */
 export const gatewayPaths = {
@@ -64,4 +64,4 @@ export const gatewayPaths = {
   logout: '/api/v1/auth/logout',
   refresh: '/api/v1/auth/refresh',
   acceptInvitation: '/api/v1/auth/invitations/accept',
-} as const;
+} as const

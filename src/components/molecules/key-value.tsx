@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import type { ReactNode } from 'react'
 
 export function KeyValue({ items }: { items: [string, ReactNode][] }) {
   return (
@@ -10,5 +10,5 @@ export function KeyValue({ items }: { items: [string, ReactNode][] }) {
         </div>
       ))}
     </dl>
-  );
+  )
 }

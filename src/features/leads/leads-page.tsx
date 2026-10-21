@@ -1,68 +1,68 @@
-'use client';
+'use client'
 
-import Link from 'next/link';
-import { useRouter } from 'next/navigation';
-import { useState, type FormEvent } from 'react';
-import { RequirePermission } from '@/components';
-import { LeadForm } from './lead-form';
-import { SaveViewModal } from './save-view-modal';
-import { StatusBadge } from '@/components/molecules';
-import { Badge, Button, Input, Select } from '@/components/atoms';
-import { Card, Empty, ErrorBox, LoadMore, Loading, Modal, PageHeader, Table } from '@/components/molecules';
-import { cx } from '@/lib/cx';
-import { endpoints } from '@/lib/endpoints';
-import { fmtDate, fullName, humanize } from '@/lib/format';
-import { usePagedList, usePermissions, useUserDirectory } from '@/lib/hooks';
-import { invalidate, useMutation, useQuery } from '@/lib/query';
-import { LEAD_STATUSES, VERTICALS, type LeadFilters, type LeadStatus, type Vertical } from '@/types';
+import Link from 'next/link'
+import { useRouter } from 'next/navigation'
+import { useState, type FormEvent } from 'react'
+import { RequirePermission } from '@/components'
+import { LeadForm } from './lead-form'
+import { SaveViewModal } from './save-view-modal'
+import { StatusBadge } from '@/components/molecules'
+import { Badge, Button, Input, Select } from '@/components/atoms'
+import { Card, Empty, ErrorBox, LoadMore, Loading, Modal, PageHeader, Table } from '@/components/molecules'
+import { cx } from '@/lib/cx'
+import { endpoints } from '@/lib/endpoints'
+import { fmtDate, fullName, humanize } from '@/lib/format'
+import { usePagedList, usePermissions, useUserDirectory } from '@/lib/hooks'
+import { invalidate, useMutation, useQuery } from '@/lib/query'
+import { LEAD_STATUSES, VERTICALS, type LeadFilters, type LeadStatus, type Vertical } from '@/types'
 
 export function LeadsPage() {
   return (
     <RequirePermission anyOf={['leads:read']}>
       <Leads />
     </RequirePermission>
-  );
+  )
 }
 
 function Leads() {
-  const router = useRouter();
-  const { can } = usePermissions();
-  const { users, name } = useUserDirectory();
-  const [filters, setFilters] = useState<LeadFilters>({});
-  const [viewId, setViewId] = useState('');
-  const [creating, setCreating] = useState(false);
-  const [savingView, setSavingView] = useState(false);
+  const router = useRouter()
+  const { can } = usePermissions()
+  const { users, name } = useUserDirectory()
+  const [filters, setFilters] = useState<LeadFilters>({})
+  const [viewId, setViewId] = useState('')
+  const [creating, setCreating] = useState(false)
+  const [savingView, setSavingView] = useState(false)
 
-  const views = useQuery(['views'], endpoints.views.list);
-  const tags = useQuery(['tags'], endpoints.tags.list);
+  const views = useQuery(['views'], endpoints.views.list)
+  const tags = useQuery(['tags'], endpoints.tags.list)
 
   // A saved view is applied by the server; ad-hoc filters are ignored while one is selected.
   const query = viewId
     ? { viewId }
-    : { ...filters, status: filters.status?.length ? filters.status : undefined };
-  const list = usePagedList(['leads'], endpoints.leads.list, query);
+    : { ...filters, status: filters.status?.length ? filters.status : undefined }
+  const list = usePagedList(['leads'], endpoints.leads.list, query)
 
   const set = (patch: Partial<LeadFilters>) => {
-    setViewId('');
-    setFilters((f) => ({ ...f, ...patch }));
-  };
+    setViewId('')
+    setFilters((f) => ({ ...f, ...patch }))
+  }
 
   const toggleStatus = (s: LeadStatus) => {
-    const current = filters.status ?? [];
-    set({ status: current.includes(s) ? current.filter((x) => x !== s) : [...current, s] });
-  };
+    const current = filters.status ?? []
+    set({ status: current.includes(s) ? current.filter((x) => x !== s) : [...current, s] })
+  }
 
   const deleteView = useMutation({
     mutationFn: endpoints.views.remove,
     onSuccess: () => {
-      setViewId('');
-      invalidate(['views']);
+      setViewId('')
+      invalidate(['views'])
     },
-  });
+  })
 
   function onSearch(e: FormEvent<HTMLFormElement>) {
-    e.preventDefault();
-    set({ q: String(new FormData(e.currentTarget).get('q') ?? '') || undefined });
+    e.preventDefault()
+    set({ q: String(new FormData(e.currentTarget).get('q') ?? '') || undefined })
   }
 
   return (
@@ -117,7 +117,7 @@ function Leads() {
 
           <div className="flex flex-wrap gap-1.5">
             {LEAD_STATUSES.map((s) => {
-              const on = filters.status?.includes(s) && !viewId;
+              const on = filters.status?.includes(s) && !viewId
               return (
                 <button
                   key={s}
@@ -125,12 +125,14 @@ function Leads() {
                   onClick={() => toggleStatus(s)}
                   className={cx(
                     'rounded-full border px-2.5 py-0.5 text-xs',
-                    on ? 'border-brand bg-brand/10 text-brand' : 'border-border text-muted-foreground hover:text-text',
+                    on
+                      ? 'border-brand bg-brand/10 text-brand'
+                      : 'border-border text-muted-foreground hover:text-text',
                   )}
                 >
                   {humanize(s)}
                 </button>
-              );
+              )
             })}
           </div>
 
@@ -176,7 +178,7 @@ function Leads() {
               value={viewId ? '' : (filters.source ?? '')}
               onChange={(e) => set({ source: e.target.value || undefined })}
             />
-            <label className="flex items-center gap-2 text-muted-foreground">
+            <label className="text-muted-foreground flex items-center gap-2">
               <input
                 type="checkbox"
                 checked={!viewId && Boolean(filters.duplicates)}
@@ -199,7 +201,7 @@ function Leads() {
             {list.items.map((l) => (
               <tr
                 key={l.id}
-                className="cursor-pointer hover:bg-surface-2"
+                className="hover:bg-surface-2 cursor-pointer"
                 onClick={() => router.push(`/leads/${l.id}`)}
               >
                 <td>
@@ -233,7 +235,7 @@ function Leads() {
                     ))}
                   </div>
                 </td>
-                <td className="whitespace-nowrap text-muted-foreground">{fmtDate(l.createdAt)}</td>
+                <td className="text-muted-foreground whitespace-nowrap">{fmtDate(l.createdAt)}</td>
               </tr>
             ))}
           </Table>
@@ -245,11 +247,11 @@ function Leads() {
         <LeadForm
           submitLabel="Create lead"
           onSubmit={async (payload) => {
-            const lead = await endpoints.leads.create(payload);
-            invalidate(['leads']);
-            invalidate(['tags']);
-            setCreating(false);
-            router.push(`/leads/${lead.id}`);
+            const lead = await endpoints.leads.create(payload)
+            invalidate(['leads'])
+            invalidate(['tags'])
+            setCreating(false)
+            router.push(`/leads/${lead.id}`)
           }}
         />
       </Modal>
@@ -259,11 +261,11 @@ function Leads() {
         filters={filters}
         onClose={() => setSavingView(false)}
         onSaved={(view) => {
-          invalidate(['views']);
-          setViewId(view.id);
-          setSavingView(false);
+          invalidate(['views'])
+          setViewId(view.id)
+          setSavingView(false)
         }}
       />
     </>
-  );
+  )
 }

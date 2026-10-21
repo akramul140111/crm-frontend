@@ -1,5 +1,5 @@
-import { DesignSystemPage } from '@/features/design-system';
+import { DesignSystemPage } from '@/features/design-system'
 
 export default function Page() {
-  return <DesignSystemPage />;
+  return <DesignSystemPage />
 }

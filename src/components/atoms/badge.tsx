@@ -1,5 +1,5 @@
-import type { ReactNode } from 'react';
-import { cx } from '@/lib/cx';
+import type { ReactNode } from 'react'
+import { cx } from '@/lib/cx'
 
 const TONES = {
   neutral: 'bg-surface-2 text-muted-foreground',
@@ -7,8 +7,8 @@ const TONES = {
   success: 'bg-success/12 text-success',
   warning: 'bg-warning/15 text-warning',
   danger: 'bg-danger/12 text-danger',
-} as const;
-export type Tone = keyof typeof TONES;
+} as const
+export type Tone = keyof typeof TONES
 
 export function Badge({ tone = 'neutral', children }: { tone?: Tone; children: ReactNode }) {
   return (
@@ -20,5 +20,5 @@ export function Badge({ tone = 'neutral', children }: { tone?: Tone; children: R
     >
       {children}
     </span>
-  );
+  )
 }

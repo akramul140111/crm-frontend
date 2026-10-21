@@ -1,8 +1,8 @@
-'use client';
+'use client'
 
-import { useEffect, type ReactNode } from 'react';
-import { useBranding } from '@/lib/hooks';
-import { accessibleBrand, brandContrast } from '@/lib/theme';
+import { useEffect, type ReactNode } from 'react'
+import { useBranding } from '@/lib/hooks'
+import { accessibleBrand, brandContrast } from '@/lib/theme'
 
 export function Providers({ children }: { children: ReactNode }) {
   return (
@@ -10,32 +10,32 @@ export function Providers({ children }: { children: ReactNode }) {
       <BrandTheme />
       {children}
     </>
-  );
+  )
 }
 
 /** Applies the tenant's white-label colours, title and favicon from the public branding endpoint. */
 function BrandTheme() {
-  const { data } = useBranding();
+  const { data } = useBranding()
   useEffect(() => {
-    const b = data?.branding;
-    if (!b) return;
-    const root = document.documentElement.style;
-    const brand = accessibleBrand(b.primaryColor);
+    const b = data?.branding
+    if (!b) return
+    const root = document.documentElement.style
+    const brand = accessibleBrand(b.primaryColor)
     if (brand) {
-      root.setProperty('--brand', brand);
-      root.setProperty('--brand-contrast', brandContrast(brand));
-      root.setProperty('--focus-ring', brand);
+      root.setProperty('--brand', brand)
+      root.setProperty('--brand-contrast', brandContrast(brand))
+      root.setProperty('--focus-ring', brand)
     }
-    if (b.appName) document.title = document.title.replace('CliqCRM', b.appName);
+    if (b.appName) document.title = document.title.replace('CliqCRM', b.appName)
     if (b.faviconUrl) {
-      let link = document.querySelector<HTMLLinkElement>('link[rel="icon"]');
+      let link = document.querySelector<HTMLLinkElement>('link[rel="icon"]')
       if (!link) {
-        link = document.createElement('link');
-        link.rel = 'icon';
-        document.head.appendChild(link);
+        link = document.createElement('link')
+        link.rel = 'icon'
+        document.head.appendChild(link)
       }
-      link.href = b.faviconUrl;
+      link.href = b.faviconUrl
     }
-  }, [data]);
-  return null;
+  }, [data])
+  return null
 }

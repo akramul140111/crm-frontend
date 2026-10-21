@@ -1,8 +1,8 @@
-import type { Metadata } from 'next';
-import { LeadsPage } from '@/features/leads';
+import type { Metadata } from 'next'
+import { LeadsPage } from '@/features/leads'
 
-export const metadata: Metadata = { title: 'Leads' };
+export const metadata: Metadata = { title: 'Leads' }
 
 export default function Page() {
-  return <LeadsPage />;
+  return <LeadsPage />
 }

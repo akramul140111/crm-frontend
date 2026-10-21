@@ -1,28 +1,28 @@
-'use client';
+'use client'
 
-import Link from 'next/link';
-import { useState, type FormEvent } from 'react';
-import { endpoints } from '@/lib/endpoints';
-import { Button, Input } from '@/components/atoms';
-import { ErrorBox, Field } from '@/components/molecules';
+import Link from 'next/link'
+import { useState, type FormEvent } from 'react'
+import { endpoints } from '@/lib/endpoints'
+import { Button, Input } from '@/components/atoms'
+import { ErrorBox, Field } from '@/components/molecules'
 
 export function ForgotPasswordForm() {
-  const [sent, setSent] = useState(false);
-  const [error, setError] = useState<unknown>(null);
-  const [busy, setBusy] = useState(false);
+  const [sent, setSent] = useState(false)
+  const [error, setError] = useState<unknown>(null)
+  const [busy, setBusy] = useState(false)
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
-    e.preventDefault();
-    const email = new FormData(e.currentTarget).get('email');
-    setBusy(true);
-    setError(null);
+    e.preventDefault()
+    const email = new FormData(e.currentTarget).get('email')
+    setBusy(true)
+    setError(null)
     try {
-      await endpoints.auth.forgotPassword(email);
-      setSent(true);
+      await endpoints.auth.forgotPassword(email)
+      setSent(true)
     } catch (err) {
-      setError(err);
+      setError(err)
     } finally {
-      setBusy(false);
+      setBusy(false)
     }
   }
 
@@ -37,7 +37,7 @@ export function ForgotPasswordForm() {
           Back to sign in
         </Link>
       </div>
-    );
+    )
   }
 
   return (
@@ -50,9 +50,9 @@ export function ForgotPasswordForm() {
       <Button type="submit" variant="primary" loading={busy}>
         Send reset link
       </Button>
-      <Link href="/login" className="text-center text-muted-foreground hover:text-text">
+      <Link href="/login" className="text-muted-foreground hover:text-text text-center">
         Back to sign in
       </Link>
     </form>
-  );
+  )
 }

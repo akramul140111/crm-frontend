@@ -1,5 +1,5 @@
-import type { ReactNode } from 'react';
+import type { ReactNode } from 'react'
 
 export function Empty({ children }: { children: ReactNode }) {
-  return <div className="py-10 text-center text-muted-foreground">{children}</div>;
+  return <div className="text-muted-foreground py-10 text-center">{children}</div>
 }

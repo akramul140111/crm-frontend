@@ -1,33 +1,33 @@
-'use client';
+'use client'
 
-import Link from 'next/link';
-import { useSearchParams } from 'next/navigation';
-import { useState, type FormEvent } from 'react';
-import { endpoints } from '@/lib/endpoints';
-import { Button } from '@/components/atoms';
-import { ErrorBox } from '@/components/molecules';
-import { MissingToken, PasswordPair, readPasswords } from './password-fields';
+import Link from 'next/link'
+import { useSearchParams } from 'next/navigation'
+import { useState, type FormEvent } from 'react'
+import { endpoints } from '@/lib/endpoints'
+import { Button } from '@/components/atoms'
+import { ErrorBox } from '@/components/molecules'
+import { MissingToken, PasswordPair, readPasswords } from './password-fields'
 
 export function ResetPasswordForm() {
-  const token = useSearchParams().get('token') ?? '';
-  const [done, setDone] = useState(false);
-  const [error, setError] = useState<unknown>(null);
-  const [busy, setBusy] = useState(false);
+  const token = useSearchParams().get('token') ?? ''
+  const [done, setDone] = useState(false)
+  const [error, setError] = useState<unknown>(null)
+  const [busy, setBusy] = useState(false)
 
-  if (!token) return <MissingToken />;
+  if (!token) return <MissingToken />
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
-    e.preventDefault();
-    setBusy(true);
-    setError(null);
+    e.preventDefault()
+    setBusy(true)
+    setError(null)
     try {
-      const newPassword = readPasswords(new FormData(e.currentTarget));
-      await endpoints.auth.resetPassword({ token, newPassword });
-      setDone(true);
+      const newPassword = readPasswords(new FormData(e.currentTarget))
+      await endpoints.auth.resetPassword({ token, newPassword })
+      setDone(true)
     } catch (err) {
-      setError(err);
+      setError(err)
     } finally {
-      setBusy(false);
+      setBusy(false)
     }
   }
 
@@ -39,7 +39,7 @@ export function ResetPasswordForm() {
           Sign in with your new password
         </Link>
       </div>
-    );
+    )
   }
 
   return (
@@ -51,5 +51,5 @@ export function ResetPasswordForm() {
         Save password
       </Button>
     </form>
-  );
+  )
 }

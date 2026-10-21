@@ -1,7 +1,7 @@
-import { ReviewStatus } from './review-status';
-import { Badge, Button, Input } from '@/components/atoms';
-import { Card, Field, PageHeader } from '@/components/molecules';
-import { reviewCatalogue } from './catalogue';
+import { ReviewStatus } from './review-status'
+import { Badge, Button, Input } from '@/components/atoms'
+import { Card, Field, PageHeader } from '@/components/molecules'
+import { reviewCatalogue } from './catalogue'
 
 export function DesignSystemPage() {
   return (
@@ -88,5 +88,5 @@ export function DesignSystemPage() {
         </div>
       </section>
     </>
-  );
+  )
 }

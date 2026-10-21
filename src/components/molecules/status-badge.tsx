@@ -1,5 +1,5 @@
-import { humanize } from '@/lib/format';
-import { Badge, type Tone } from '@/components/atoms';
+import { humanize } from '@/lib/format'
+import { Badge, type Tone } from '@/components/atoms'
 
 const TONE_BY_VALUE: Record<string, Tone> = {
   // leads
@@ -27,8 +27,8 @@ const TONE_BY_VALUE: Record<string, Tone> = {
   success: 'success',
   failure: 'danger',
   denied: 'warning',
-};
+}
 
 export function StatusBadge({ value }: { value: string }) {
-  return <Badge tone={TONE_BY_VALUE[value] ?? 'neutral'}>{humanize(value)}</Badge>;
+  return <Badge tone={TONE_BY_VALUE[value] ?? 'neutral'}>{humanize(value)}</Badge>
 }

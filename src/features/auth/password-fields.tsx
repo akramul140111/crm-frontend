@@ -1,6 +1,6 @@
-import Link from 'next/link';
-import { Input } from '@/components/atoms';
-import { Field } from '@/components/molecules';
+import Link from 'next/link'
+import { Input } from '@/components/atoms'
+import { Field } from '@/components/molecules'
 
 export function PasswordPair() {
   return (
@@ -12,13 +12,13 @@ export function PasswordPair() {
         <Input name="confirm" type="password" autoComplete="new-password" minLength={12} required />
       </Field>
     </>
-  );
+  )
 }
 
 export function readPasswords(form: FormData): string {
-  const password = String(form.get('password') ?? '');
-  if (password !== form.get('confirm')) throw new Error('The passwords do not match');
-  return password;
+  const password = String(form.get('password') ?? '')
+  if (password !== form.get('confirm')) throw new Error('The passwords do not match')
+  return password
 }
 
 export function MissingToken() {
@@ -30,5 +30,5 @@ export function MissingToken() {
         Back to sign in
       </Link>
     </div>
-  );
+  )
 }
