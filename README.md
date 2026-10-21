@@ -125,7 +125,7 @@ src/
 
 - **Route files stay thin.** `app/**/page.tsx` sets metadata and renders a component from `@/features/<area>`.
 - **New product area** → `src/features/<area>/` with an `index.ts` that exports its public components.
-- **Inside a feature, import siblings relatively** (`./lead-form`), not through `@/features/<area>`: a barrel importing itself creates a cycle.
+- **Import through the `@/` alias**, never with relative paths. Inside a feature, import siblings by file path (`@/features/leads/lead-form`), not through the `@/features/<area>` barrel: a barrel importing itself creates a cycle.
 - **Shared UI** comes from shadcn/ui (`@/components/ui/*`). `components/atoms` and `components/molecules` are the older app components: don't add new ones that duplicate a shadcn component. See [AGENTS.md](AGENTS.md).
 - **Types** go in `src/types/<domain>.ts` and are imported from `@/types`.
 - **Server state** goes through `useQuery` / `useMutation` / `invalidate` in [src/lib/query.ts](src/lib/query.ts), not a client store.
