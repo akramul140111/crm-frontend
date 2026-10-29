@@ -1,8 +1,9 @@
 'use client'
 
-import { Suspense, useState, type ReactNode } from 'react'
+import { setupListeners } from '@reduxjs/toolkit/query'
+import { Suspense, useEffect, useState, type ReactNode } from 'react'
 import { Provider } from 'react-redux'
-import { makeStore } from './store'
+import { makeStore } from '@/redux/store'
 
 /**
  * RTK generates random ids when a store is created, which Cache Components won't prerender.
@@ -18,5 +19,9 @@ export function StoreProvider({ children }: { children: ReactNode }) {
 
 function StoreScope({ children }: { children: ReactNode }) {
   const [store] = useState(makeStore)
+
+  // Enables refetchOnFocus / refetchOnReconnect.
+  useEffect(() => setupListeners(store.dispatch), [store])
+
   return <Provider store={store}>{children}</Provider>
 }

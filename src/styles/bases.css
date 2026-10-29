@@ -1,33 +1,47 @@
+/* Without this a plain `border` takes the text colour and draws a black line. */
+*,
+::after,
+::before {
+  border-color: var(--border);
+}
+
 html {
   @apply font-primary;
 }
 
+/* Type hierarchy: page title 27.6px, section 19.2px, card and small headings 16px and 13.3px, body 13.3px, all on the
+   modular scale of theme.json. Weights are 600 for titles and headings, 500 for the smallest headings, 400 for body. */
 h1 {
-  @apply text-5xl font-bold;
-}
-
-h2 {
-  @apply text-4xl font-bold;
-}
-
-h3 {
-  @apply text-3xl font-semibold;
-}
-
-h4 {
   @apply text-2xl font-semibold;
 }
 
+h2 {
+  @apply text-lg font-semibold;
+}
+
+h3 {
+  @apply text-base font-semibold;
+}
+
+h4 {
+  @apply text-base font-medium;
+}
+
 h5 {
-  @apply text-xl font-medium;
+  @apply text-sm font-medium;
 }
 
 h6 {
-  @apply text-lg font-medium;
+  @apply text-sm font-medium;
 }
 
 p {
-  @apply text-base font-normal;
+  @apply text-sm font-normal;
+}
+
+/* Numbers line up in tables and figures. */
+table {
+  font-variant-numeric: tabular-nums;
 }
 
 main {

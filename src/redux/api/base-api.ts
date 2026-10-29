@@ -4,7 +4,7 @@ import { createApi, fetchBaseQuery } from '@reduxjs/toolkit/query/react'
 const baseUrl = process.env.NEXT_PUBLIC_API_URL || '/api'
 
 /** Every cache tag used by feature APIs. Add one here when a new CRM module gets endpoints. */
-export const tagTypes = ['Lead', 'Task', 'User', 'Tenant'] as const
+export const tagTypes = ['Session', 'Lead', 'Task', 'User', 'Tenant'] as const
 export type TagType = (typeof tagTypes)[number]
 
 /** Shared RTK Query API. Feature modules add endpoints with `baseApi.injectEndpoints()`. */

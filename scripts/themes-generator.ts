@@ -35,11 +35,17 @@ async function genColors(): Promise<string> {
   return '\n' + colors.join('\n')
 }
 
+/**
+ * The font stacks come from `typography.fontFamilies` in theme.json. `--font-sans` is the primary stack too, so
+ * Tailwind's `font-sans` and every shadcn component that inherits it use the same family. `--font-inter` and
+ * `--font-noto-sans-bengali` are set by `next/font` in the root layout.
+ */
 async function genFonts(): Promise<string> {
-  const fonts: string[] = []
-  ;['primary', 'secondary', 'heading'].forEach((key) => {
-    fonts.push(`--font-${key}: var(--font-${key});`)
-  })
+  const { fontFamilies } = themeConfig.typography
+  const fonts = (Object.keys(fontFamilies) as (keyof typeof fontFamilies)[]).map(
+    (key) => `--font-${key}: ${fontFamilies[key]};`,
+  )
+  fonts.push(`--font-sans: ${fontFamilies.primary};`)
   return '\n' + fonts.join('\n')
 }
 

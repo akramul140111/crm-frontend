@@ -1,0 +1,77 @@
+/*
+ * Chevron tabs (components/ui/tabs.tsx). Each tab is a chevron: a point on the right and a notch on the left, so the
+ * point of one tab fits the notch of the next, with a thin gap that shows the bar's own colour. The first tab is flat on
+ * the left and the last is flat on the right. `--tab-arrow` is how far the point reaches.
+ */
+[data-slot='tabs-list'] {
+  --tab-arrow: 0.875rem;
+}
+
+[data-slot='tabs-trigger'] {
+  margin-inline-start: calc(var(--tab-arrow) * -1 + 0.125rem);
+  clip-path: polygon(
+    0 0,
+    calc(100% - var(--tab-arrow)) 0,
+    100% 50%,
+    calc(100% - var(--tab-arrow)) 100%,
+    0 100%,
+    var(--tab-arrow) 50%
+  );
+}
+
+[data-slot='tabs-trigger']:first-child {
+  margin-inline-start: 0;
+  clip-path: polygon(
+    0 0,
+    calc(100% - var(--tab-arrow)) 0,
+    100% 50%,
+    calc(100% - var(--tab-arrow)) 100%,
+    0 100%
+  );
+}
+
+[data-slot='tabs-trigger']:last-child {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, var(--tab-arrow) 50%);
+}
+
+[data-slot='tabs-trigger']:only-child {
+  clip-path: none;
+}
+
+/*
+ * Stat cards (components/admin/stat-card.tsx). Each card in a row takes the next tone from the theme's colours, so a row
+ * of figures is colourful without being loud: a soft wash of the tone, a thin line of it on top, and a tinted icon.
+ */
+[data-slot='stat-card'] {
+  --tone: var(--primary);
+  border-top: 3px solid var(--tone);
+  background-image: linear-gradient(
+    150deg,
+    color-mix(in oklab, var(--tone) 14%, var(--card)),
+    var(--card) 65%
+  );
+}
+
+[data-slot='stat-grid'] > [data-slot='stat-card']:nth-child(6n + 1) {
+  --tone: var(--chart-3);
+}
+[data-slot='stat-grid'] > [data-slot='stat-card']:nth-child(6n + 2) {
+  --tone: var(--chart-2);
+}
+[data-slot='stat-grid'] > [data-slot='stat-card']:nth-child(6n + 3) {
+  --tone: var(--sidebar-primary);
+}
+[data-slot='stat-grid'] > [data-slot='stat-card']:nth-child(6n + 4) {
+  --tone: var(--chart-4);
+}
+[data-slot='stat-grid'] > [data-slot='stat-card']:nth-child(6n + 5) {
+  --tone: var(--chart-5);
+}
+[data-slot='stat-grid'] > [data-slot='stat-card']:nth-child(6n + 6) {
+  --tone: var(--chart-1);
+}
+
+[data-slot='stat-icon'] {
+  background-color: color-mix(in oklab, var(--tone) 22%, var(--card));
+  color: color-mix(in oklab, var(--tone) 80%, var(--foreground));
+}

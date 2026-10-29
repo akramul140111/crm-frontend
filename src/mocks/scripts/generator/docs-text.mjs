@@ -41,11 +41,11 @@ export const relationshipsHeader = (files, records) => `# Data Relationships
 | Financial ledger is hash-chained: entryHash = sha256([sequence, tenantId, entryType, amount, relatedEntityId, occurredAt, previousHash]). | PDF 1.6 (hash chain is an implementation choice) | transaction-ledger |
 | Outbound communication requires an effective consent (latest record GRANTED and not expired) for the same contact and channel captured before the send; otherwise the communication is BLOCKED and a compliance check is logged. Consents are valid 12 months (assumption). | PDF 1.3 | communications, consent-records, compliance-checks |
 | Task status OVERDUE = open task with dueAt before the snapshot. Scheduled tasks are hidden until \`visibleFrom\`. | PDF 8.2.1.3 / 8.2.1.8 | tasks |
-`;
+`
 
 export const erHeader = () => `# Entity Relationship Diagram
 
 > Mock data only. Generated from \`schemas/entity-schemas.json\` by \`scripts/generate-mock-data.mjs\`.
 
 Legend (Mermaid crow's foot): \`||--o{\` required one-to-many, \`|o--o{\` optional one-to-many, \`||--o|\` one-to-one, \`}o--o{\` many-to-many through an id array. Edge labels are the child's foreign-key field. Polymorphic links (\`*Type\` + \`*Id\`) are listed in DATA_RELATIONSHIPS.md section 4 rather than drawn.
-`;
+`

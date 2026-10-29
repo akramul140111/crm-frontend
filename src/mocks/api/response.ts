@@ -9,7 +9,7 @@
  *
  * Everything is deterministic: no clocks, no randomness.
  */
-import { MOCK_SNAPSHOT_TIMESTAMP } from '../modules/meta'
+import { MOCK_SNAPSHOT_TIMESTAMP } from '@/mocks/modules/meta'
 
 export type SortOrder = 'asc' | 'desc'
 export type FilterValue = string | number | boolean | null
