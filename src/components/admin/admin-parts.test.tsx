@@ -14,14 +14,14 @@ describe('StatusBadge', () => {
   it('shows its text with a dot that is hidden from screen readers', () => {
     const { container } = render(<StatusBadge tone="success">Active</StatusBadge>)
     expect(screen.getByText('Active')).toBeInTheDocument()
-    expect(container.querySelector('[aria-hidden="true"]')).toHaveClass('bg-chart-5')
+    expect(container.querySelector('[aria-hidden="true"]')).toHaveClass('bg-success')
   })
 
   it.each([
-    ['success', 'bg-chart-5'],
-    ['warning', 'bg-sidebar-primary'],
+    ['success', 'bg-success'],
+    ['warning', 'bg-warning'],
     ['danger', 'bg-destructive'],
-    ['info', 'bg-primary'],
+    ['info', 'bg-info'],
     ['neutral', 'bg-muted-foreground'],
   ] as const)('uses a theme colour for the %s tone', (tone, dot) => {
     const { container } = render(<StatusBadge tone={tone}>x</StatusBadge>)

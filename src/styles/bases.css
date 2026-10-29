@@ -1,10 +1,3 @@
-/* Without this a plain `border` takes the text colour and draws a black line. */
-*,
-::after,
-::before {
-  border-color: var(--border);
-}
-
 html {
   @apply font-primary;
 }
@@ -51,4 +44,12 @@ main {
 
 body {
   @apply bg-background text-foreground;
+}
+
+*,
+::after,
+::before,
+::backdrop,
+::file-selector-button {
+  @apply border-border;
 }

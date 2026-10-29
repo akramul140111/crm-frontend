@@ -5,10 +5,10 @@ export type StatusTone = 'success' | 'warning' | 'danger' | 'info' | 'neutral'
 
 /** The coloured dot in front of a status. Colours come from the theme tokens. */
 const DOT: Record<StatusTone, string> = {
-  success: 'bg-chart-5',
-  warning: 'bg-sidebar-primary',
+  success: 'bg-success',
+  warning: 'bg-warning',
   danger: 'bg-destructive',
-  info: 'bg-primary',
+  info: 'bg-info',
   neutral: 'bg-muted-foreground',
 }
 

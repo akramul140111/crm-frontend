@@ -10,11 +10,11 @@ import type { FlowStep } from '@/features/super-admin/platform-control/call-rout
 
 /** Each step of the flow has its own icon and tone, from the theme colours. */
 const STEP_STYLE: Record<string, { icon: LucideIcon; tone: string }> = {
-  call: { icon: PhoneIncomingIcon, tone: 'bg-chart-3/15 text-chart-3' },
-  hours: { icon: ClockIcon, tone: 'bg-chart-2/20 text-chart-2' },
-  strategy: { icon: ShuffleIcon, tone: 'bg-chart-4/15 text-chart-4' },
-  destination: { icon: UsersIcon, tone: 'bg-chart-5/20 text-chart-5' },
-  escalate: { icon: ArrowUpRightIcon, tone: 'bg-sidebar-primary/20 text-sidebar-primary' },
+  call: { icon: PhoneIncomingIcon, tone: 'bg-primary/15 text-primary' },
+  hours: { icon: ClockIcon, tone: 'bg-info/15 text-info' },
+  strategy: { icon: ShuffleIcon, tone: 'bg-chart-5/15 text-chart-5' },
+  destination: { icon: UsersIcon, tone: 'bg-success/15 text-success' },
+  escalate: { icon: ArrowUpRightIcon, tone: 'bg-warning/15 text-warning' },
 }
 
 /** The path of a call through a rule, one step after another, joined by a line. */

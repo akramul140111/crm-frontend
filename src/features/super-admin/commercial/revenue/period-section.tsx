@@ -71,7 +71,7 @@ export function ChangeHint({
     <span className="inline-flex flex-wrap items-center gap-x-1">
       <Arrow
         aria-hidden
-        className={cn('size-3.5', change >= 0 !== increaseIsBad ? 'text-chart-5' : 'text-destructive')}
+        className={cn('size-3.5', change >= 0 !== increaseIsBad ? 'text-success' : 'text-destructive')}
       />
       <span className="text-foreground font-medium">{formatChange(change)}</span>
       <span>

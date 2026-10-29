@@ -22,8 +22,8 @@ import { cn } from '@/lib/utils'
 
 /** Each switch has its own colour when it is on: Read green, Write amber, Edit blue. Off is gray. */
 const SWITCH_COLOR: Record<Capability, string> = {
-  READ: 'data-checked:bg-chart-5',
-  WRITE: 'data-checked:bg-sidebar-primary',
+  READ: 'data-checked:bg-success',
+  WRITE: 'data-checked:bg-warning',
   EDIT: 'data-checked:bg-primary',
 }
 

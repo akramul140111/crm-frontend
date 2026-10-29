@@ -34,7 +34,7 @@ export function RowActionsMenu({ label, actions }: { label: string; actions: rea
             variant="outline"
             size="icon"
             aria-label={`Actions for ${label}`}
-            className="border-chart-2/40 bg-card text-chart-2 hover:bg-chart-2/10 hover:text-chart-2 aria-expanded:bg-chart-2/10 aria-expanded:text-chart-2 size-9 rounded-xl shadow-xs"
+            className="border-action/40 bg-card text-action hover:bg-action/10 hover:text-action aria-expanded:bg-action/10 aria-expanded:text-action size-9 rounded-xl shadow-xs"
           />
         }
         onClick={(event) => event.stopPropagation()}

@@ -97,7 +97,7 @@ const INITIAL_SUB_FILTERS: SubFilters = { status: ALL, plan: ALL }
 
 /** A bar of what has been used, amber from 75% and red from 90%. */
 function UsageBar({ label, percent }: { label: string; percent: number }) {
-  const tone = percent >= 90 ? 'bg-destructive' : percent >= 75 ? 'bg-sidebar-primary' : 'bg-primary'
+  const tone = percent >= 90 ? 'bg-destructive' : percent >= 75 ? 'bg-warning' : 'bg-primary'
   return (
     <div
       role="progressbar"

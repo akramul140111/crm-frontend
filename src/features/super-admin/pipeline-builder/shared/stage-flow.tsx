@@ -6,7 +6,7 @@ import type { PipelineStage, StageCategory } from '@/mocks/pipeline-builder/type
 /** The dot of a stage in the flow: open stages are plain, a won stage is green, a post-close stage is muted. */
 const DOT: Record<StageCategory, string> = {
   OPEN: 'bg-primary text-primary-foreground',
-  WON: 'bg-chart-5 text-primary-foreground',
+  WON: 'bg-success text-success-foreground',
   POST_CLOSE: 'bg-muted text-muted-foreground',
 }
 

@@ -7,7 +7,7 @@ import { cn } from '@/lib/utils'
 
 const FILL: Record<UtilizationLevel, string> = {
   normal: 'bg-primary',
-  high: 'bg-sidebar-primary',
+  high: 'bg-warning',
   critical: 'bg-destructive',
 }
 

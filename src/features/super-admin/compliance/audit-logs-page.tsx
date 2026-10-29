@@ -41,9 +41,9 @@ const ResultBadge = makeBadge(RESULT, { SUCCESS: 'success', FAILURE: 'danger' })
 
 /** Each source has its own icon and colour, from the theme, so a long list can be scanned by eye. */
 const SOURCE_STYLE: Record<LogSource, { icon: LucideIcon; tone: string }> = {
-  ACTION: { icon: ScrollTextIcon, tone: 'bg-chart-3/15 text-chart-3' },
-  AI: { icon: BotIcon, tone: 'bg-chart-4/15 text-chart-4' },
-  COMPLIANCE: { icon: ScaleIcon, tone: 'bg-sidebar-primary/20 text-sidebar-primary' },
+  ACTION: { icon: ScrollTextIcon, tone: 'bg-primary/15 text-primary' },
+  AI: { icon: BotIcon, tone: 'bg-chart-5/15 text-chart-5' },
+  COMPLIANCE: { icon: ScaleIcon, tone: 'bg-warning/15 text-warning' },
 }
 
 const CATEGORIES = [...new Set(logRows.map((r) => r.category))].sort().map((value) => ({
@@ -132,9 +132,9 @@ export function AuditLogsPage({ crm }: { crm: CrmModule }) {
         description="How many records each source wrote."
         data={volume}
         series={[
-          { key: 'ACTION', label: LOG_SOURCE_LABEL.ACTION, color: 'var(--chart-3)' },
-          { key: 'AI', label: LOG_SOURCE_LABEL.AI, color: 'var(--chart-4)' },
-          { key: 'COMPLIANCE', label: LOG_SOURCE_LABEL.COMPLIANCE, color: 'var(--sidebar-primary)' },
+          { key: 'ACTION', label: LOG_SOURCE_LABEL.ACTION, color: 'var(--primary)' },
+          { key: 'AI', label: LOG_SOURCE_LABEL.AI, color: 'var(--chart-5)' },
+          { key: 'COMPLIANCE', label: LOG_SOURCE_LABEL.COMPLIANCE, color: 'var(--warning)' },
         ]}
         isMoney={false}
       />

@@ -85,8 +85,7 @@ const MODULE_STATUS_LABEL: Record<ModuleUse['status'], string> = {
 /** The credits used, as a bar that turns amber near the limit and red at it. */
 function MeterCard({ meter }: { meter: Meter }) {
   const Icon = METER_ICON[meter.key]
-  const tone =
-    meter.percent >= 90 ? 'bg-destructive' : meter.percent >= 75 ? 'bg-sidebar-primary' : 'bg-primary'
+  const tone = meter.percent >= 90 ? 'bg-destructive' : meter.percent >= 75 ? 'bg-warning' : 'bg-primary'
   return (
     <li className="flex flex-col gap-3 rounded-xl border p-4" aria-label={meter.label}>
       <div className="flex items-center justify-between gap-2">

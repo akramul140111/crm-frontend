@@ -282,9 +282,9 @@ export function CreditRiskPage({ crm }: { crm: CrmModule }) {
         data={trend}
         isMoney={false}
         series={[
-          { key: 'high', label: 'High', color: 'var(--chart-4)' },
-          { key: 'medium', label: 'Medium', color: 'var(--chart-2)' },
-          { key: 'low', label: 'Low', color: 'var(--chart-5)' },
+          { key: 'high', label: 'High', color: 'var(--destructive)' },
+          { key: 'medium', label: 'Medium', color: 'var(--warning)' },
+          { key: 'low', label: 'Low', color: 'var(--success)' },
         ]}
       />
 

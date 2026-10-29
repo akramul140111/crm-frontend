@@ -82,8 +82,8 @@ const OUTCOME_TONE: Record<RoutingOutcome, StatusTone> = {
 }
 /** The colour of each outcome in the bar, from the theme. */
 const OUTCOME_BAR: Record<RoutingOutcome, string> = {
-  ANSWERED: 'bg-chart-5',
-  ESCALATED: 'bg-sidebar-primary',
+  ANSWERED: 'bg-success',
+  ESCALATED: 'bg-warning',
   VOICEMAIL: 'bg-muted-foreground',
   ABANDONED: 'bg-destructive',
 }
@@ -345,7 +345,7 @@ export function RuleDetailPage({ crm, ruleId }: { crm: CrmModule; ruleId: string
               <div className="flex items-center gap-3">
                 <span
                   aria-hidden
-                  className="bg-chart-5/20 text-chart-5 grid size-11 place-items-center rounded-xl"
+                  className="bg-success/15 text-success grid size-11 place-items-center rounded-xl"
                 >
                   <UsersIcon className="size-5" />
                 </span>

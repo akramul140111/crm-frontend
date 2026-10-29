@@ -40,7 +40,7 @@ export function ImpersonationBanner() {
       role="status"
       aria-label="Impersonation session"
       data-slot="impersonation-banner"
-      className="bg-sidebar-primary text-sidebar-primary-foreground flex flex-wrap items-center justify-between gap-x-4 gap-y-2 px-4 py-2 text-sm"
+      className="bg-warning text-warning-foreground flex flex-wrap items-center justify-between gap-x-4 gap-y-2 px-4 py-2 text-sm"
     >
       <span className="flex min-w-0 flex-1 items-center gap-2">
         <UserRoundCogIcon aria-hidden className="size-4 shrink-0" />

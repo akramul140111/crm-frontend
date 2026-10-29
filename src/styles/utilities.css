@@ -53,19 +53,19 @@
 }
 
 [data-slot='stat-grid'] > [data-slot='stat-card']:nth-child(6n + 1) {
-  --tone: var(--chart-3);
+  --tone: var(--primary);
 }
 [data-slot='stat-grid'] > [data-slot='stat-card']:nth-child(6n + 2) {
-  --tone: var(--chart-2);
+  --tone: var(--info);
 }
 [data-slot='stat-grid'] > [data-slot='stat-card']:nth-child(6n + 3) {
-  --tone: var(--sidebar-primary);
+  --tone: var(--warning);
 }
 [data-slot='stat-grid'] > [data-slot='stat-card']:nth-child(6n + 4) {
-  --tone: var(--chart-4);
+  --tone: var(--chart-5);
 }
 [data-slot='stat-grid'] > [data-slot='stat-card']:nth-child(6n + 5) {
-  --tone: var(--chart-5);
+  --tone: var(--success);
 }
 [data-slot='stat-grid'] > [data-slot='stat-card']:nth-child(6n + 6) {
   --tone: var(--chart-1);
