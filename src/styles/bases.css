@@ -52,3 +52,11 @@ main {
 body {
   @apply bg-background text-foreground;
 }
+
+*,
+::after,
+::before,
+::backdrop,
+::file-selector-button {
+  @apply border-border;
+}
