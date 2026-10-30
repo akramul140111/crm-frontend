@@ -77,6 +77,83 @@ docker compose logs --tail=100 frontend
 
 The Compose port binds to `127.0.0.1` only. Put a TLS reverse proxy in front of it for a public deployment and set `COOKIE_SECURE=true`. On Linux, `host.docker.internal` may need to be replaced with the gateway host address or a shared Docker network service name.
 
+## Production deployment (leadgen.cliqcrm.net)
+
+The live site runs on the CyberPanel VPS:
+
+- The app lives in `/opt/leadgen` and runs with Docker Compose. Its `.env` sets `FRONTEND_PORT=3100`.
+- CyberPanel's OpenLiteSpeed owns ports 80 and 443 and reverse-proxies `leadgen.cliqcrm.net` to `127.0.0.1:3100`.
+- CyberPanel issues and renews the SSL certificate.
+- `restart: unless-stopped` brings the container back after a crash or reboot.
+
+> Don't use port 3000 on this server. CyberPanel's own `nghttpx` already listens on `127.0.0.1:3000`, so the container fails with `address already in use`, and `curl 127.0.0.1:3000` returns a CyberPanel 404 instead of the app.
+
+### Update the deployment
+
+1. From your computer, copy the branch you want to deploy to the server. Run this from the repo root. It skips `.env`, so the server's settings stay as they are.
+
+   ```bash
+   git switch feature/super-admin-layout && git pull
+   rsync -az --delete \
+     --exclude .git --exclude node_modules --exclude .next \
+     --exclude '.env' --exclude '.env.local' \
+     ./ root@<server-ip>:/opt/leadgen/
+   ```
+
+2. On the server, as `root`, rebuild and restart the container. The old container keeps serving traffic until the new image is built.
+
+   ```bash
+   cd /opt/leadgen
+   docker compose up -d --build
+   ```
+
+3. Check that it's healthy and answering. The first build takes several minutes.
+
+   ```bash
+   docker compose ps                     # STATUS should be "Up ... (healthy)"
+   curl -I http://127.0.0.1:3100         # expect 200/307 and "X-Powered-By: Next.js"
+   curl -I https://leadgen.cliqcrm.net   # same, through the proxy
+   ```
+
+4. If something is wrong, check the logs with `docker compose logs --tail=100 frontend`.
+
+If you only changed `.env`, run `docker compose up -d` without rebuilding.
+
+### Reverse proxy setup (one-time, already done)
+
+Use this only if the CyberPanel site is ever recreated. The vHost config is at `/usr/local/lsws/conf/vhosts/leadgen.cliqcrm.net/vhost.conf`. Back it up first, then append this block:
+
+```
+extprocessor leadgenapp {
+  type                    proxy
+  address                 127.0.0.1:3100
+  maxConns                100
+  pcKeepAliveTimeout      60
+  initTimeout             60
+  retryTimeout            0
+  respBuffer              0
+}
+```
+
+Then append a `context /` block that sends every request to it. Keep the existing `/.well-known/acme-challenge` context so SSL renewals still work.
+
+```
+context / {
+  type                    proxy
+  handler                 leadgenapp
+  addDefaultCharset       off
+}
+```
+
+Remove CyberPanel's placeholder page and restart the web server:
+
+```bash
+rm -f /home/leadgen.cliqcrm.net/public_html/index.html
+systemctl restart lsws
+```
+
+> Don't proxy with an `.htaccess` `REWRITERULE ... [P]` rule. With that rule, any request carrying an `Origin` header fails: POSTs get an empty `400` and GETs hang until a `408`. Browsers send that header on every login, so sign-in breaks even though `curl` without it works.
+
 ## What is built
 
 | Area                                                                                               | Status                                  |
