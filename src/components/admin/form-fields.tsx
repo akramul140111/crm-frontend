@@ -45,7 +45,7 @@ export function TextField<T extends FieldValues>({
   inputMode,
   autoComplete,
 }: BaseProps<T> & {
-  type?: 'text' | 'email' | 'tel' | 'date' | 'number'
+  type?: 'text' | 'email' | 'tel' | 'date' | 'number' | 'password'
   placeholder?: string
   inputMode?: 'text' | 'numeric' | 'decimal' | 'email' | 'tel'
   autoComplete?: string

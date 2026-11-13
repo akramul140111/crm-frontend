@@ -76,6 +76,8 @@ export interface Conversation {
   /** The shared team inbox it sits in, or null when it is one person's conversation. */
   inboxId: string | null
   notes: InternalNote[]
+  /** Starred by a person in this browser tab. The sample data has none. */
+  starred?: boolean
 }
 
 export interface TeamInbox {

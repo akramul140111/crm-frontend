@@ -43,7 +43,10 @@ import {
   summarizeFollowUps,
   todayKey,
 } from '@/features/super-admin/communication/follow-up/follow-up-model'
-import { communicationCrumbs } from '@/features/super-admin/communication/shared/crumbs'
+import {
+  useCommunicationCrumbs,
+  useCommunicationScope,
+} from '@/features/super-admin/communication/shared/scope'
 import { formatDate, formatDateTime } from '@/features/super-admin/communication/shared/format'
 import {
   CHANNEL_ICON,
@@ -74,6 +77,9 @@ const CHANNEL_CONSENT = { SMS: 'SMS', EMAIL: 'EMAIL', CALL: 'CALL' } as const
  */
 export function FollowUpPage({ crm }: { crm: CrmModule }) {
   const { data, dispatch, stamp, contactName, contactOf } = useCommunication(crm)
+  const { can } = useCommunicationScope()
+  const canUpdate = can('workflow_automation:update')
+  const crumbs = useCommunicationCrumbs(crm, 'Post-closing follow-up')
   const terms = TERMS[crm]
   const today = todayKey(communicationNow())
   const [selectedId, setSelectedId] = useState<string | null>(null)
@@ -166,7 +172,7 @@ export function FollowUpPage({ crm }: { crm: CrmModule }) {
         onSelect: () => setActionTarget({ followUp: f, action: 'skip' }),
       })
     } else actions.push({ label: 'Reopen', icon: RotateCcwIcon, separated: true, onSelect: () => reopen(f) })
-    return actions
+    return canUpdate ? actions : actions.filter((a) => a.label === 'View details')
   }
 
   const columns: Column<FollowUp>[] = [
@@ -228,13 +234,15 @@ export function FollowUpPage({ crm }: { crm: CrmModule }) {
       <PageHeader
         title="Post-Closing & Long-Term Follow-Up"
         description={`${terms.intro} Closed files of the other CRM are kept apart.`}
-        crumbs={communicationCrumbs(crm, 'Post-Closing & Long-Term Follow-Up')}
+        crumbs={crumbs}
         badge={<CrmBadge crm={crm} />}
         actions={
-          <Button onClick={() => setAddOpen(true)} disabled={!playbook}>
-            <PlusIcon data-icon="inline-start" aria-hidden />
-            Add follow-up
-          </Button>
+          canUpdate && (
+            <Button onClick={() => setAddOpen(true)} disabled={!playbook}>
+              <PlusIcon data-icon="inline-start" aria-hidden />
+              Add follow-up
+            </Button>
+          )
         }
       />
 
@@ -364,12 +372,14 @@ export function FollowUpPage({ crm }: { crm: CrmModule }) {
                     )
                   })}
                 </ol>
-                <div>
-                  <Button variant="outline" onClick={() => setPlaybookOpen(true)}>
-                    <PencilIcon data-icon="inline-start" aria-hidden />
-                    Edit schedule
-                  </Button>
-                </div>
+                {canUpdate && (
+                  <div>
+                    <Button variant="outline" onClick={() => setPlaybookOpen(true)}>
+                      <PencilIcon data-icon="inline-start" aria-hidden />
+                      Edit schedule
+                    </Button>
+                  </div>
+                )}
                 <Alert>
                   <AlertDescription>
                     {crm === 'mortgage'
@@ -429,6 +439,7 @@ export function FollowUpPage({ crm }: { crm: CrmModule }) {
         description={selected ? `${contactName(selected.contactId)} · ${selected.recordLabel}` : ''}
         footer={
           selected &&
+          canUpdate &&
           (selected.status === 'SCHEDULED' ? (
             <Button
               onClick={() => {

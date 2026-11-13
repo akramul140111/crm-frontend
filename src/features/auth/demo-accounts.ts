@@ -23,5 +23,7 @@ export const DEMO_ACCOUNTS: readonly DemoAccount[] = [
     label: ROLE_LABEL['white-label-admin'],
     email: 'priya.raman@reseller001.example.com',
   },
-  { role: 'team-admin', label: ROLE_LABEL['team-admin'], email: 'emily.carter@bluepeak.example.com' },
+  // Two Team Admin accounts, one per CRM: BluePeak is a Mortgage-only organization, Keystone a Realtor-only one.
+  { role: 'team-admin', label: 'Team Admin Mortgage', email: 'emily.carter@bluepeak.example.com' },
+  { role: 'team-admin', label: 'Team Admin Realtor', email: 'rachel.donovan@keystonerealty.example.com' },
 ]

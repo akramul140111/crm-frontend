@@ -19,11 +19,11 @@ export const impersonationSessions: readonly ImpersonationSession[] = impersonat
 export type IpAccessRule = (typeof ipAccessRulesJson)[number]
 export const ipAccessRules: readonly IpAccessRule[] = ipAccessRulesJson
 
-/** Action-based permission catalog (resource x action), enforced at API middleware and UI conditional rendering. (176 records) */
+/** Action-based permission catalog (resource x action), enforced at API middleware and UI conditional rendering. (178 records) */
 export type Permission = (typeof permissionsJson)[number]
 export const permissions: readonly Permission[] = permissionsJson
 
-/** Role-to-permission matrix with ALLOW/DENY effect and data scope. DENY overrides ALLOW. basis=ASSUMPTION marks permissions not fully defined by the PDF. (610 records) */
+/** Role-to-permission matrix with ALLOW/DENY effect and data scope. DENY overrides ALLOW. basis=ASSUMPTION marks permissions not fully defined by the PDF. (620 records) */
 export type RolePermission = (typeof rolePermissionsJson)[number]
 export const rolePermissions: readonly RolePermission[] = rolePermissionsJson
 

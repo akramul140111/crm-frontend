@@ -152,6 +152,11 @@ export const communicationSlice = createSlice({
       const c = state.byCrm[a.payload.crm].conversations.find((x) => x.id === a.payload.id)
       if (c) c.unread = a.payload.unread
     },
+    /** Stars a conversation, or takes the star off. */
+    conversationStarToggled: (state, a: PayloadAction<{ crm: CrmModule; id: string }>) => {
+      const c = state.byCrm[a.payload.crm].conversations.find((x) => x.id === a.payload.id)
+      if (c) c.starred = !c.starred
+    },
     conversationAssigned: (
       state,
       a: PayloadAction<
@@ -789,6 +794,7 @@ function recordOutbound(
 
 export const {
   conversationReadChanged,
+  conversationStarToggled,
   conversationAssigned,
   conversationStatusChanged,
   noteAdded,

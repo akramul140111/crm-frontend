@@ -16227,7 +16227,7 @@
             "type": "string"
           },
           "fromUserId": {
-            "type": "null"
+            "type": ["null", "string"]
           },
           "toUserId": {
             "type": ["null", "string"]
@@ -18043,6 +18043,152 @@
           "markedAt": {
             "type": "string",
             "format": "date-time"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "LeaveRequest": {
+      "entity": "LeaveRequest",
+      "path": "22-hr-team-communication/leave-requests.json",
+      "module": "HR & Team Communication",
+      "description": "Leave applications of staff and what was decided on them (INFERRED entity, made-up examples - the PDF only states \"mark leave\"; the application flow was asked for by the product owner).",
+      "primaryKey": "id",
+      "tenantScoped": true,
+      "appendOnly": false,
+      "sourceType": "INFERRED",
+      "pdfReferences": ["8.2.4 Attendance Statuses (Leave)", "8.2.5 mark leave"],
+      "notes": null,
+      "foreignKeys": [
+        {
+          "field": "userId",
+          "references": "User",
+          "array": false,
+          "nullable": false,
+          "crossTenantAllowed": false,
+          "pdfExplicit": true,
+          "oneToOne": false
+        },
+        {
+          "field": "tenantId",
+          "references": "Tenant",
+          "array": false,
+          "nullable": false,
+          "crossTenantAllowed": false,
+          "pdfExplicit": false,
+          "oneToOne": false
+        },
+        {
+          "field": "appliedByUserId",
+          "references": "User",
+          "array": false,
+          "nullable": false,
+          "crossTenantAllowed": false,
+          "pdfExplicit": false,
+          "oneToOne": false
+        },
+        {
+          "field": "decidedByUserId",
+          "references": "User",
+          "array": false,
+          "nullable": true,
+          "crossTenantAllowed": false,
+          "pdfExplicit": false,
+          "oneToOne": false
+        },
+        {
+          "field": "cancelledByUserId",
+          "references": "User",
+          "array": false,
+          "nullable": true,
+          "crossTenantAllowed": false,
+          "pdfExplicit": false,
+          "oneToOne": false
+        },
+        {
+          "field": "leaveId",
+          "references": "LeaveRecord",
+          "array": false,
+          "nullable": true,
+          "crossTenantAllowed": false,
+          "pdfExplicit": false,
+          "oneToOne": false
+        }
+      ],
+      "polymorphic": [],
+      "jsonSchema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "$id": "urn:mock-crm:LeaveRequest",
+        "title": "LeaveRequest",
+        "type": "object",
+        "required": [
+          "id",
+          "userId",
+          "tenantId",
+          "startDate",
+          "endDate",
+          "leaveType",
+          "reason",
+          "status",
+          "appliedByUserId",
+          "appliedAt"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9_]+$"
+          },
+          "userId": {
+            "type": "string"
+          },
+          "tenantId": {
+            "type": "string"
+          },
+          "startDate": {
+            "type": "string",
+            "format": "date"
+          },
+          "endDate": {
+            "type": "string",
+            "format": "date"
+          },
+          "leaveType": {
+            "type": "string",
+            "enum": ["SICK", "PERSONAL", "VACATION"]
+          },
+          "reason": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": ["PENDING", "APPROVED", "DENIED", "CANCELLED"]
+          },
+          "appliedByUserId": {
+            "type": "string"
+          },
+          "appliedAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "decidedByUserId": {
+            "type": ["null", "string"]
+          },
+          "decidedAt": {
+            "type": ["null", "string"],
+            "format": "date-time"
+          },
+          "decisionNote": {
+            "type": ["null", "string"]
+          },
+          "cancelledByUserId": {
+            "type": ["null", "string"]
+          },
+          "cancelledAt": {
+            "type": ["null", "string"],
+            "format": "date-time"
+          },
+          "leaveId": {
+            "type": ["null", "string"]
           }
         },
         "additionalProperties": false

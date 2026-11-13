@@ -15,7 +15,7 @@ type User = ReturnType<typeof userEvent.setup>
 type Store = ReturnType<typeof makeStore>
 const value = (label: string) =>
   (screen.getByText(label, { selector: '[data-slot="stat-card"] p' }).parentElement as HTMLElement)
-    .querySelector('p.text-2xl')
+    .querySelector('[data-slot="stat-value"]')
     ?.textContent?.trim()
 const search = async (user: User, label: string, text: string) => {
   await user.clear(screen.getByRole('searchbox', { name: label }))

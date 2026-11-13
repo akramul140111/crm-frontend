@@ -391,7 +391,7 @@
       "UNDERWRITING",
       "WHITE_LABEL"
     ],
-    "allowedActionCount": 160,
+    "allowedActionCount": 162,
     "restrictedActions": [],
     "recordLimitation": "Full unrestricted access to all platform systems; every impersonation and financial action is audit-logged.",
     "basis": "PDF",
@@ -428,7 +428,7 @@
       "TASKS",
       "TENANT"
     ],
-    "allowedActionCount": 87,
+    "allowedActionCount": 95,
     "restrictedActions": [
       "ai_model_create",
       "ai_model_read",

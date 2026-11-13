@@ -31,7 +31,7 @@ vi.mock('next/navigation', () => ({ useSearchParams: () => new URLSearchParams()
 type User = ReturnType<typeof userEvent.setup>
 const card = (label: string) =>
   screen.getByText(label, { selector: '[data-slot="stat-card"] p' }).parentElement as HTMLElement
-const value = (label: string) => card(label).querySelector('p.text-2xl')?.textContent?.trim()
+const value = (label: string) => card(label).querySelector('[data-slot="stat-value"]')?.textContent?.trim()
 const search = async (user: User, label: string, text: string) => {
   await user.clear(screen.getByRole('searchbox', { name: label }))
   await user.type(screen.getByRole('searchbox', { name: label }), text)

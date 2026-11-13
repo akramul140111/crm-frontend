@@ -28,7 +28,10 @@ import { Alert, AlertDescription } from '@/components/ui/alert'
 import { Button } from '@/components/ui/button'
 import { DetailsSection, DetailsSheet } from '@/features/super-admin/commercial/shared/details-sheet'
 import { SequenceFormDialog } from '@/features/super-admin/communication/sequences/sequence-form-dialog'
-import { communicationCrumbs } from '@/features/super-admin/communication/shared/crumbs'
+import {
+  useCommunicationCrumbs,
+  useCommunicationScope,
+} from '@/features/super-admin/communication/shared/scope'
 import { formatDate, formatNumber } from '@/features/super-admin/communication/shared/format'
 import {
   CHANNEL_ICON,
@@ -71,6 +74,10 @@ const sortValues = {
  */
 export function SequencesPage({ crm }: { crm: CrmModule }) {
   const { data, dispatch, stamp } = useCommunication(crm)
+  const { can } = useCommunicationScope()
+  const crumbs = useCommunicationCrumbs(crm, 'Follow-Up Sequences')
+  const canCreate = can('workflow_automation:create')
+  const canUpdate = can('workflow_automation:update')
   const [formOpen, setFormOpen] = useState(false)
   const [editing, setEditing] = useState<Sequence | null>(null)
   const [selectedId, setSelectedId] = useState<string | null>(null)
@@ -151,7 +158,12 @@ export function SequencesPage({ crm }: { crm: CrmModule }) {
       actions.push({ label: 'Pause', icon: PauseIcon, separated: true, onSelect: () => change(s, 'PAUSED') })
     if (s.status !== 'ARCHIVED')
       actions.push({ label: 'Archive', icon: ArchiveIcon, onSelect: () => change(s, 'ARCHIVED') })
-    return actions
+    // A reader can only view a sequence; each change needs its own permission.
+    return actions.filter(
+      (a) =>
+        a.label === 'View details' ||
+        can(a.label === 'Duplicate' ? 'workflow_automation:create' : 'workflow_automation:update'),
+    )
   }
 
   const columns: Column<Sequence>[] = [
@@ -224,13 +236,15 @@ export function SequencesPage({ crm }: { crm: CrmModule }) {
       <PageHeader
         title="Follow-Up Sequences"
         description="Text, email and call-task sequences for leads of this CRM. They cover SMS and email in one place, because a single sequence mixes channels."
-        crumbs={communicationCrumbs(crm, 'Follow-Up Sequences')}
+        crumbs={crumbs}
         badge={<CrmBadge crm={crm} />}
         actions={
-          <Button onClick={() => openForm(null)}>
-            <PlusIcon data-icon="inline-start" aria-hidden />
-            New sequence
-          </Button>
+          canCreate && (
+            <Button onClick={() => openForm(null)}>
+              <PlusIcon data-icon="inline-start" aria-hidden />
+              New sequence
+            </Button>
+          )
         }
       />
 
@@ -321,7 +335,8 @@ export function SequencesPage({ crm }: { crm: CrmModule }) {
         }
         description={selected?.description ?? ''}
         footer={
-          selected && (
+          selected &&
+          canUpdate && (
             <Button variant="outline" onClick={() => openForm(selected)}>
               <PencilIcon data-icon="inline-start" aria-hidden />
               Edit sequence

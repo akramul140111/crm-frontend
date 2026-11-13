@@ -72,8 +72,10 @@ describe('PartnerDetailPage', () => {
 
   it('tells the partner revenue from the Super Admin commission', () => {
     render()
-    const total = card('Total Revenue').querySelector('p.text-2xl')?.textContent
-    const commission = card('Total Commission for Super Admin').querySelector('p.text-2xl')?.textContent
+    const total = card('Total Revenue').querySelector('[data-slot="stat-value"]')?.textContent
+    const commission = card('Total Commission for Super Admin').querySelector(
+      '[data-slot="stat-value"]',
+    )?.textContent
     expect(total).not.toBe(commission)
     expect(card('Total Revenue')).toHaveTextContent(/The partner keeps/)
   })

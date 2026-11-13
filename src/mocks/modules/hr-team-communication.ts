@@ -4,6 +4,7 @@ import attendanceCorrectionsJson from '@/mocks/22-hr-team-communication/attendan
 import attendanceRecordsJson from '@/mocks/22-hr-team-communication/attendance-records.json'
 import holidaysJson from '@/mocks/22-hr-team-communication/holidays.json'
 import leaveRecordsJson from '@/mocks/22-hr-team-communication/leave-records.json'
+import leaveRequestsJson from '@/mocks/22-hr-team-communication/leave-requests.json'
 import teamAnnouncementsJson from '@/mocks/22-hr-team-communication/team-announcements.json'
 import teamChatChannelsJson from '@/mocks/22-hr-team-communication/team-chat-channels.json'
 import teamChatMessagesJson from '@/mocks/22-hr-team-communication/team-chat-messages.json'
@@ -21,9 +22,13 @@ export const attendanceRecords: readonly AttendanceRecord[] = attendanceRecordsJ
 export type Holiday = (typeof holidaysJson)[number]
 export const holidays: readonly Holiday[] = holidaysJson
 
-/** Leave marked by HR admins/managers (INFERRED entity - the PDF only states "mark leave"; no leave-request workflow is specified). (4 records) */
+/** Leave marked by HR admins/managers (INFERRED entity - the PDF only states "mark leave"; no leave-request workflow is specified). (5 records) */
 export type LeaveRecord = (typeof leaveRecordsJson)[number]
 export const leaveRecords: readonly LeaveRecord[] = leaveRecordsJson
+
+/** Leave applications of staff and what was decided on them (INFERRED entity, made-up examples - the PDF only states "mark leave"; the application flow was asked for by the product owner). (11 records) */
+export type LeaveRequest = (typeof leaveRequestsJson)[number]
+export const leaveRequests: readonly LeaveRequest[] = leaveRequestsJson
 
 /** Team announcements with acknowledgement tracking. (4 records) */
 export type TeamAnnouncement = (typeof teamAnnouncementsJson)[number]

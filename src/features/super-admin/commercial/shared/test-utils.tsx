@@ -12,7 +12,7 @@ export const card = (label: string) =>
 
 /** The big number of a stat card. */
 export const cardValue = (label: string) =>
-  (card(label).querySelector('p.text-2xl') as HTMLElement).textContent?.trim() ?? ''
+  (card(label).querySelector('[data-slot="stat-value"]') as HTMLElement).textContent?.trim() ?? ''
 
 export const table = (name: string | RegExp) => screen.getByRole('table', { name })
 

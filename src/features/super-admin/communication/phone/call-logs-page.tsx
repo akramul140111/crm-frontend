@@ -31,7 +31,10 @@ import { Textarea } from '@/components/ui/textarea'
 import { BreakdownCard } from '@/features/super-admin/commercial/shared/commercial-charts'
 import { DetailsSection, DetailsSheet } from '@/features/super-admin/commercial/shared/details-sheet'
 import { summarizeCalls } from '@/features/super-admin/communication/phone/phone-model'
-import { communicationCrumbs } from '@/features/super-admin/communication/shared/crumbs'
+import {
+  useCommunicationCrumbs,
+  useCommunicationScope,
+} from '@/features/super-admin/communication/shared/scope'
 import {
   DateRangeFilter,
   EMPTY_RANGE,
@@ -69,8 +72,10 @@ const filterPredicates = {
  * Call logs of one CRM: direction, assignee, outcome and recording details. The prototype records no audio, so a
  * recording shows only its details (length, the consent that covers it, and how long it is kept), never a player.
  */
-export function CallLogsPage({ crm }: { crm: CrmModule }) {
+export function CallLogsPage({ crm, extra }: { crm: CrmModule; extra?: React.ReactNode }) {
   const { data, dispatch, contactName, contactOf } = useCommunication(crm)
+  const { canWork } = useCommunicationScope()
+  const crumbs = useCommunicationCrumbs(crm, 'Call Logs & Recordings')
   const paramCall = useSearchParams().get('call')
   const [range, setRange] = useState<DateRange>(EMPTY_RANGE)
   const [picked, setPicked] = useState<string | null | undefined>(undefined)
@@ -196,7 +201,7 @@ export function CallLogsPage({ crm }: { crm: CrmModule }) {
           label={`${contactName(c.contactId)} call`}
           actions={[
             { label: 'View details', icon: EyeIcon, onSelect: () => setPicked(c.id) },
-            { label: 'Edit note', icon: PencilIcon, onSelect: () => openNote(c) },
+            ...(canWork ? [{ label: 'Edit note', icon: PencilIcon, onSelect: () => openNote(c) }] : []),
           ]}
         />
       ),
@@ -208,7 +213,7 @@ export function CallLogsPage({ crm }: { crm: CrmModule }) {
       <PageHeader
         title="Call Logs & Recordings"
         description="Every call of this CRM with its direction, assignee and outcome. Recordings show their details only: this prototype records and stores no audio."
-        crumbs={communicationCrumbs(crm, 'Call Logs & Recordings')}
+        crumbs={crumbs}
         badge={<CrmBadge crm={crm} />}
         actions={
           <ExportButton
@@ -249,6 +254,8 @@ export function CallLogsPage({ crm }: { crm: CrmModule }) {
           icon={TimerIcon}
         />
       </StatGrid>
+
+      {extra}
 
       <BreakdownCard
         title="Calls by outcome"
@@ -352,7 +359,8 @@ export function CallLogsPage({ crm }: { crm: CrmModule }) {
             : ''
         }
         footer={
-          selected && (
+          selected &&
+          canWork && (
             <Button
               variant="outline"
               onClick={() => {

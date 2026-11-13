@@ -38,5 +38,15 @@
     "leaveType": "VACATION",
     "markedByUserId": "user_011",
     "markedAt": "2026-11-02T15:00:00Z"
+  },
+  {
+    "id": "leave_005",
+    "userId": "user_021",
+    "tenantId": "tenant_002",
+    "startDate": "2026-10-30",
+    "endDate": "2026-10-30",
+    "leaveType": "PERSONAL",
+    "markedByUserId": "user_020",
+    "markedAt": "2026-10-29T15:00:00Z"
   }
 ]

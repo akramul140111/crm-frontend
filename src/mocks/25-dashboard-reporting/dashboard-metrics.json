@@ -4,7 +4,7 @@
     "tenantId": "tenant_001",
     "dashboard": "TASK",
     "metricKey": "openTasks",
-    "value": 12,
+    "value": 32,
     "unit": "COUNT",
     "relatedEntityIds": [],
     "computationRule": "status NOT IN (COMPLETED, CANCELLED)",
@@ -15,9 +15,9 @@
     "tenantId": "tenant_001",
     "dashboard": "TASK",
     "metricKey": "overdueTasks",
-    "value": 1,
+    "value": 4,
     "unit": "COUNT",
-    "relatedEntityIds": ["task_002"],
+    "relatedEntityIds": ["task_002", "task_067", "task_072", "task_077"],
     "computationRule": "status = OVERDUE",
     "computedAt": "2026-10-20T16:00:00Z"
   },
@@ -37,7 +37,7 @@
     "tenantId": "tenant_001",
     "dashboard": "TASK",
     "metricKey": "completionRatePercent",
-    "value": 53.85,
+    "value": 37.25,
     "unit": "PERCENT",
     "relatedEntityIds": [],
     "computationRule": "COMPLETED / non-cancelled tasks",
@@ -49,7 +49,8 @@
     "dashboard": "TASK",
     "metricKey": "overdueByModule",
     "value": {
-      "MORTGAGE": 1
+      "MORTGAGE": 3,
+      "LEADS": 1
     },
     "unit": "BREAKDOWN",
     "relatedEntityIds": [],
@@ -62,7 +63,9 @@
     "dashboard": "TASK",
     "metricKey": "overdueByAssignee",
     "value": {
-      "user_014": 1
+      "user_014": 1,
+      "user_012": 1,
+      "user_013": 2
     },
     "unit": "BREAKDOWN",
     "relatedEntityIds": [],
@@ -184,7 +187,7 @@
     "tenantId": "tenant_002",
     "dashboard": "TASK",
     "metricKey": "openTasks",
-    "value": 9,
+    "value": 29,
     "unit": "COUNT",
     "relatedEntityIds": [],
     "computationRule": "status NOT IN (COMPLETED, CANCELLED)",
@@ -195,9 +198,9 @@
     "tenantId": "tenant_002",
     "dashboard": "TASK",
     "metricKey": "overdueTasks",
-    "value": 0,
+    "value": 3,
     "unit": "COUNT",
-    "relatedEntityIds": [],
+    "relatedEntityIds": ["task_093", "task_103", "task_107"],
     "computationRule": "status = OVERDUE",
     "computedAt": "2026-10-20T16:00:00Z"
   },
@@ -217,7 +220,7 @@
     "tenantId": "tenant_002",
     "dashboard": "TASK",
     "metricKey": "completionRatePercent",
-    "value": 35.71,
+    "value": 25.64,
     "unit": "PERCENT",
     "relatedEntityIds": [],
     "computationRule": "COMPLETED / non-cancelled tasks",
@@ -228,7 +231,10 @@
     "tenantId": "tenant_002",
     "dashboard": "TASK",
     "metricKey": "overdueByModule",
-    "value": {},
+    "value": {
+      "REALTOR": 2,
+      "LEADS": 1
+    },
     "unit": "BREAKDOWN",
     "relatedEntityIds": [],
     "computationRule": "count OVERDUE grouped by relatedModule",
@@ -239,7 +245,10 @@
     "tenantId": "tenant_002",
     "dashboard": "TASK",
     "metricKey": "overdueByAssignee",
-    "value": {},
+    "value": {
+      "user_021": 1,
+      "user_022": 2
+    },
     "unit": "BREAKDOWN",
     "relatedEntityIds": [],
     "computationRule": "count OVERDUE grouped by assignedUserId",

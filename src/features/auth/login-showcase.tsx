@@ -60,9 +60,9 @@ export function LoginShowcase({ className }: { className?: string }) {
       <div className="bg-card text-card-foreground flex flex-col gap-2 rounded-2xl p-3 shadow-xl">
         <div className="grid grid-cols-3 gap-2">
           <div className="bg-primary text-primary-foreground flex flex-col gap-1 rounded-xl p-3">
-            <p className="text-xs opacity-80">Pipeline volume</p>
+            <p className="text-xs opacity-90">Pipeline volume</p>
             <p className="text-2xl font-semibold">{data.pipelineVolume}</p>
-            <p className="bg-primary-foreground/15 w-fit rounded px-1.5 py-0.5 text-xs">
+            <p className="bg-primary-foreground/10 w-fit rounded px-1.5 py-0.5 text-xs">
               {data.openLoans} open loans
             </p>
           </div>

@@ -1,8 +1,9 @@
 import { NextResponse, type NextRequest } from 'next/server'
 import { z } from 'zod'
+import { teamAdminStartPath } from '@/features/team-admin/navigation/access'
 import { LOGIN_ERROR_MESSAGES, verifyLogin } from '@/lib/auth/mock-credentials'
-import { getSessionUser, SESSION_COOKIE } from '@/lib/auth/mock-users'
-import { postLoginPath } from '@/lib/auth/roles'
+import { getSessionUser, SESSION_COOKIE, type SessionUser } from '@/lib/auth/mock-users'
+import { homeFor, postLoginPath } from '@/lib/auth/roles'
 import { serverConfig } from '@/lib/server/config'
 
 /**
@@ -34,6 +35,19 @@ export function GET(req: NextRequest) {
   return NextResponse.json({ user })
 }
 
+/**
+ * Where to send the user. A Team Admin has one CRM, so, unless they were going to a page of their own, they go straight to
+ * that CRM's dashboard (`/team-admin/mortgage/dashboard` or `/team-admin/realtor/dashboard`) instead of through a redirect
+ * page.
+ */
+function redirectAfterLogin(user: SessionUser, next: string | null | undefined): string {
+  const path = postLoginPath(user.role, next)
+  if (user.role === 'team-admin' && path === homeFor('team-admin')) {
+    return teamAdminStartPath({ tenantId: user.tenantId }) ?? path
+  }
+  return path
+}
+
 /** Log in: body is `{ email, password, next? }`. */
 export async function POST(req: NextRequest) {
   const body = loginBody.safeParse(await req.json().catch(() => null))
@@ -47,7 +61,7 @@ export async function POST(req: NextRequest) {
 
   const res = NextResponse.json({
     user: result.user,
-    redirectTo: postLoginPath(result.user.role, body.data.next),
+    redirectTo: redirectAfterLogin(result.user, body.data.next),
   })
   res.cookies.set(SESSION_COOKIE, result.user.id, {
     httpOnly: true,

@@ -34,11 +34,11 @@ import { useCurrentCrm } from '@/features/super-admin/crm/use-current-crm'
 import { cn } from '@/lib/utils'
 
 /** The tree: a vertical line down the left and a short branch to every page. The last branch ends the line. */
-const BRANCH =
+export const BRANCH =
   'relative before:absolute before:-top-0.5 before:-bottom-0.5 before:-left-3 before:w-px before:bg-sidebar-foreground/25 after:absolute after:top-1/2 after:-left-3 after:h-px after:w-3 after:bg-sidebar-foreground/25 last:before:bottom-1/2'
 
 /** The product name set as a logo: a bold word, and "CRM" on an accent chip. */
-function Wordmark() {
+export function Wordmark() {
   return (
     <span data-slot="sidebar-wordmark" className="flex items-center gap-2 leading-none">
       <span className="font-heading text-sidebar-foreground text-xl font-bold tracking-tight">
@@ -52,7 +52,7 @@ function Wordmark() {
 }
 
 /** The wordmark's first letter, for the icon bar, which is too narrow for the whole name. */
-function Monogram() {
+export function Monogram() {
   return (
     <span
       aria-hidden
@@ -65,7 +65,7 @@ function Monogram() {
 }
 
 /** The dot on the tree line at the current page, with the branch to it in the accent colour. */
-function ActiveDot() {
+export function ActiveDot() {
   return (
     <span
       aria-hidden
@@ -76,7 +76,7 @@ function ActiveDot() {
 }
 
 /** The round chevron button on the panel's edge that collapses the sidebar to icons, and back. */
-function CollapseButton({ collapsed, onClick }: { collapsed: boolean; onClick: () => void }) {
+export function CollapseButton({ collapsed, onClick }: { collapsed: boolean; onClick: () => void }) {
   const Icon = collapsed ? ChevronRightIcon : ChevronLeftIcon
   return (
     <button

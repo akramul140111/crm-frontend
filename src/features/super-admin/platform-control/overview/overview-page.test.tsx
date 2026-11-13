@@ -59,7 +59,7 @@ describe('OverviewPage', () => {
   ])('shows the %s card as %s with its active and inactive counts', (label, total, active, inactive) => {
     renderWithStore(<OverviewPage crm="realtor" />)
     const stat = card(label) as HTMLElement
-    expect(stat.querySelector('p.text-2xl')).toHaveTextContent(total)
+    expect(stat.querySelector('[data-slot="stat-value"]')).toHaveTextContent(total)
     expect(within(stat).getByText(`${active} active`)).toBeInTheDocument()
     expect(within(stat).getByText(`${inactive} inactive`)).toBeInTheDocument()
   })
@@ -138,7 +138,7 @@ describe('OverviewPage', () => {
     it('changes the sign-in figures when another range is chosen', async () => {
       const user = userEvent.setup()
       renderWithStore(<OverviewPage crm="mortgage" />)
-      const total = () => Number(card('Sign-ins')?.querySelector('p.text-2xl')?.textContent)
+      const total = () => Number(card('Sign-ins')?.querySelector('[data-slot="stat-value"]')?.textContent)
       const month = total()
       await user.click(screen.getByRole('combobox', { name: 'Date range' }))
       await user.click(await screen.findByRole('option', { name: 'Last 7 days' }))

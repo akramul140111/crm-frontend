@@ -33,6 +33,8 @@ export interface Column<T> {
   hideBelow?: keyof typeof HIDE_BELOW
   /** The row actions column (the three dots). Its header is shown as "Action", centred. */
   srOnlyHeader?: boolean
+  /** What to show in the header instead of the text, such as a "select all" checkbox. `header` still names the column. */
+  headerCell?: React.ReactNode
 }
 
 const ariaSort = (sort: TableSort | null, id: string) =>
@@ -77,7 +79,9 @@ export function DataTable<T>({
                 aria-sort={column.sortable ? ariaSort(sort, column.id) : undefined}
                 className={cn(hidden, column.className)}
               >
-                {column.sortable && onSort ? (
+                {column.headerCell ? (
+                  column.headerCell
+                ) : column.sortable && onSort ? (
                   <Button
                     variant="ghost"
                     size="sm"

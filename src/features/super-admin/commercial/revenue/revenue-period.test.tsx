@@ -55,7 +55,7 @@ describe('Revenue Overview time period', () => {
     expect(select).toHaveTextContent('Monthly')
     expect(periodBadge()).toHaveTextContent('Monthly · Oct 2026')
     await user.click(select)
-    expect(screen.getAllByRole('option').map((o) => o.textContent)).toEqual([
+    expect((await screen.findAllByRole('option')).map((o) => o.textContent)).toEqual([
       'Daily',
       'Weekly',
       'Monthly',
@@ -65,9 +65,7 @@ describe('Revenue Overview time period', () => {
 
   it('shows only the ten period cards, in the order of the brief', () => {
     renderWithStore(<RevenuePage crm="mortgage" />)
-    const labels = [...document.querySelectorAll('[data-slot="stat-card"] p:first-child')].map(
-      (p) => p.textContent,
-    )
+    const labels = [...document.querySelectorAll('[data-slot="stat-label"]')].map((p) => p.textContent)
     expect(labels).toEqual(PERIOD_CARDS)
     expect(screen.getByRole('region', { name: 'Revenue by period' })).toBeInTheDocument()
   })
@@ -125,8 +123,10 @@ describe('Revenue Overview time period', () => {
   it('shows failed payments in red, and a rising growth not in red', () => {
     renderWithStore(<RevenuePage crm="mortgage" />)
     expect(model('mortgage', 'MONTHLY').growth).toBeGreaterThan(0)
-    expect(card('Revenue Growth').querySelector('p.text-2xl')).not.toHaveClass('text-destructive')
-    expect(card('Failed Payments').querySelector('p.text-2xl')).toHaveClass('text-destructive')
+    expect(card('Revenue Growth').querySelector('[data-slot="stat-value"]')).not.toHaveClass(
+      'text-destructive',
+    )
+    expect(card('Failed Payments').querySelector('[data-slot="stat-value"]')).toHaveClass('text-destructive')
   })
 
   it('has a source table that adds up to the total, with the failed count apart from the failed amount', () => {

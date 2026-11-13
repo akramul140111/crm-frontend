@@ -43,7 +43,10 @@ import {
   type ConsentRow,
 } from '@/features/super-admin/communication/consent/consent-model'
 import { ContactPanel } from '@/features/super-admin/communication/shared/contact-panel'
-import { communicationCrumbs } from '@/features/super-admin/communication/shared/crumbs'
+import {
+  useCommunicationCrumbs,
+  useCommunicationScope,
+} from '@/features/super-admin/communication/shared/scope'
 import {
   DateRangeFilter,
   EMPTY_RANGE,
@@ -87,8 +90,24 @@ const REQUEST_LABEL = { SENT: 'Requested', COMPLETED: 'Answered', EXPIRED: 'Expi
  * grant for one is never read as a grant for another, and a channel with no record shows as "No record", never as
  * consent. The history is append-only. This page records what staff enter and does not claim legal compliance.
  */
-export function ConsentPage({ crm }: { crm: CrmModule }) {
+export function ConsentPage({
+  crm,
+  aboveTabs,
+  onViewRequest,
+}: {
+  crm: CrmModule
+  /** Something to show between the numbers and the tabs, such as a card for each channel. */
+  aboveTabs?: React.ReactNode
+  /** When given, every request in the Requests tab has a **View details** action that calls this. */
+  onViewRequest?: (request: ConsentRequest) => void
+}) {
   const { data, dispatch, stamp, contactName, contactOf } = useCommunication(crm)
+  const { can } = useCommunicationScope()
+  const canRecord = can('consent_record:create')
+  const canAsk = can('communication:create')
+  const canDnc = can('dnc_list:create')
+  const canDncUpdate = can('dnc_list:update')
+  const crumbs = useCommunicationCrumbs(crm, 'Consent & DNC')
   const paramContact = useSearchParams().get('contact')
   const now = communicationNow()
   const [channelSel, setChannelSel] = useState<string>(ALL)
@@ -168,21 +187,24 @@ export function ConsentPage({ crm }: { crm: CrmModule }) {
         .sort((a, b) => Date.parse(b.at) - Date.parse(a.at))
     : []
 
-  const menuFor = (r: ConsentRow): RowAction[] => [
-    { label: 'View details and history', icon: EyeIcon, onSelect: () => setPicked(r.contact.id) },
-    {
-      label: 'Record consent',
-      icon: UserCheckIcon,
-      separated: true,
-      onSelect: () => setRecord({ contactId: r.contact.id, channel: 'SMS', status: 'GRANTED' }),
-    },
-    {
-      label: 'Withdraw consent',
-      icon: UserXIcon,
-      onSelect: () => setRecord({ contactId: r.contact.id, channel: 'SMS', status: 'REVOKED' }),
-    },
-    { label: 'Ask permission', icon: SendIcon, onSelect: () => setRequestFor(r.contact.id) },
-  ]
+  const menuFor = (r: ConsentRow): RowAction[] =>
+    [
+      { label: 'View details and history', icon: EyeIcon, onSelect: () => setPicked(r.contact.id) },
+      {
+        label: 'Record consent',
+        icon: UserCheckIcon,
+        separated: true,
+        onSelect: () => setRecord({ contactId: r.contact.id, channel: 'SMS', status: 'GRANTED' }),
+      },
+      {
+        label: 'Withdraw consent',
+        icon: UserXIcon,
+        onSelect: () => setRecord({ contactId: r.contact.id, channel: 'SMS', status: 'REVOKED' }),
+      },
+      { label: 'Ask permission', icon: SendIcon, onSelect: () => setRequestFor(r.contact.id) },
+    ].filter(
+      (a) => a.label === 'View details and history' || (a.label === 'Ask permission' ? canAsk : canRecord),
+    )
 
   const stateCell = (state: ConsentState) => <ConsentStateBadge state={state} />
   const contactColumns: Column<ConsentRow>[] = [
@@ -259,43 +281,55 @@ export function ConsentPage({ crm }: { crm: CrmModule }) {
       header: 'Action',
       srOnlyHeader: true,
       className: 'w-20 text-center',
-      cell: (r) =>
-        r.status === 'SENT' ? (
-          <RowActionsMenu
-            label={`${contactName(r.contactId)} request`}
-            actions={[
-              {
-                label: 'Mark as answered (simulate)',
-                icon: CheckCircle2Icon,
-                onSelect: () => {
-                  dispatch(
-                    consentRequestResolved({
-                      crm,
-                      id: r.id,
-                      outcome: 'COMPLETED',
-                      validUntil: new Date(communicationNow() + 365 * 86_400_000).toISOString(),
-                      ...stamp(),
-                    }),
-                  )
-                  notify.success(
-                    'Request answered (simulated)',
-                    'Consent was added to the history for the channels asked.',
-                  )
+      cell: (r) => {
+        const actions: RowAction[] = [
+          ...(onViewRequest
+            ? [{ label: 'View details', icon: EyeIcon, onSelect: () => onViewRequest(r) }]
+            : []),
+          ...(r.status === 'SENT' && canAsk
+            ? [
+                {
+                  label: 'Mark as answered (simulate)',
+                  icon: CheckCircle2Icon,
+                  onSelect: () => {
+                    dispatch(
+                      consentRequestResolved({
+                        crm,
+                        id: r.id,
+                        outcome: 'COMPLETED',
+                        validUntil: new Date(communicationNow() + 365 * 86_400_000).toISOString(),
+                        ...stamp(),
+                      }),
+                    )
+                    notify.success(
+                      'Request answered (simulated)',
+                      'Consent was added to the history for the channels asked.',
+                    )
+                  },
                 },
-              },
-              {
-                label: 'Let it expire',
-                icon: HourglassIcon,
-                onSelect: () => {
-                  dispatch(
-                    consentRequestResolved({ crm, id: r.id, outcome: 'EXPIRED', validUntil: '', ...stamp() }),
-                  )
-                  notify.info('Request expired', 'No consent was recorded.')
+                {
+                  label: 'Let it expire',
+                  icon: HourglassIcon,
+                  onSelect: () => {
+                    dispatch(
+                      consentRequestResolved({
+                        crm,
+                        id: r.id,
+                        outcome: 'EXPIRED',
+                        validUntil: '',
+                        ...stamp(),
+                      }),
+                    )
+                    notify.info('Request expired', 'No consent was recorded.')
+                  },
                 },
-              },
-            ]}
-          />
-        ) : null,
+              ]
+            : []),
+        ]
+        return actions.length > 0 ? (
+          <RowActionsMenu label={`${contactName(r.contactId)} request`} actions={actions} />
+        ) : null
+      },
     },
   ]
 
@@ -350,7 +384,7 @@ export function ConsentPage({ crm }: { crm: CrmModule }) {
       srOnlyHeader: true,
       className: 'w-20 text-center',
       cell: (d) => {
-        if (d.status !== 'ACTIVE') return null
+        if (d.status !== 'ACTIVE' || !canDncUpdate) return null
         const external = d.listType !== 'INTERNAL'
         return (
           <RowActionsMenu
@@ -403,7 +437,7 @@ export function ConsentPage({ crm }: { crm: CrmModule }) {
       srOnlyHeader: true,
       className: 'w-20 text-center',
       cell: (s) =>
-        s.status === 'ACTIVE' ? (
+        s.status === 'ACTIVE' && canDncUpdate ? (
           <RowActionsMenu
             label={`${contactName(s.contactId)} suppression`}
             actions={[
@@ -436,7 +470,7 @@ export function ConsentPage({ crm }: { crm: CrmModule }) {
       <PageHeader
         title="Consent Management"
         description="Consent for each contact of this CRM, channel by channel, with an append-only history, requests, and the do-not-contact and email suppression lists."
-        crumbs={communicationCrumbs(crm, 'Consent Management')}
+        crumbs={crumbs}
         badge={<CrmBadge crm={crm} />}
       />
 
@@ -477,6 +511,8 @@ export function ConsentPage({ crm }: { crm: CrmModule }) {
           icon={HourglassIcon}
         />
       </StatGrid>
+
+      {aboveTabs}
 
       <Tabs defaultValue="contacts" className="gap-4">
         <TabsList>
@@ -631,12 +667,14 @@ export function ConsentPage({ crm }: { crm: CrmModule }) {
                   />
                 }
               />
-              <div>
-                <Button variant="outline" onClick={() => setAddDnc(true)}>
-                  <BanIcon data-icon="inline-start" aria-hidden />
-                  Add to internal list
-                </Button>
-              </div>
+              {canDnc && (
+                <div>
+                  <Button variant="outline" onClick={() => setAddDnc(true)}>
+                    <BanIcon data-icon="inline-start" aria-hidden />
+                    Add to internal list
+                  </Button>
+                </div>
+              )}
             </CardContent>
           </Card>
           <Card>
@@ -730,27 +768,34 @@ export function ConsentPage({ crm }: { crm: CrmModule }) {
         title={selectedContact?.fullName ?? ''}
         description={selectedContact?.role ?? ''}
         footer={
-          selectedContact && (
+          selectedContact &&
+          (canRecord || canAsk) && (
             <div className="flex flex-wrap gap-2">
-              <Button
-                variant="outline"
-                onClick={() =>
-                  setRecord({ contactId: selectedContact.id, channel: 'SMS', status: 'GRANTED' })
-                }
-              >
-                Record consent
-              </Button>
-              <Button
-                variant="outline"
-                onClick={() =>
-                  setRecord({ contactId: selectedContact.id, channel: 'SMS', status: 'REVOKED' })
-                }
-              >
-                Withdraw consent
-              </Button>
-              <Button variant="outline" onClick={() => setRequestFor(selectedContact.id)}>
-                Ask permission
-              </Button>
+              {canRecord && (
+                <>
+                  <Button
+                    variant="outline"
+                    onClick={() =>
+                      setRecord({ contactId: selectedContact.id, channel: 'SMS', status: 'GRANTED' })
+                    }
+                  >
+                    Record consent
+                  </Button>
+                  <Button
+                    variant="outline"
+                    onClick={() =>
+                      setRecord({ contactId: selectedContact.id, channel: 'SMS', status: 'REVOKED' })
+                    }
+                  >
+                    Withdraw consent
+                  </Button>
+                </>
+              )}
+              {canAsk && (
+                <Button variant="outline" onClick={() => setRequestFor(selectedContact.id)}>
+                  Ask permission
+                </Button>
+              )}
             </div>
           )
         }

@@ -27,7 +27,6 @@ import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert'
 import { Tabs, TabsList, TabsTrigger } from '@/components/ui/tabs'
 import { BreakdownCard } from '@/features/super-admin/commercial/shared/commercial-charts'
 import { DetailsSection, DetailsSheet } from '@/features/super-admin/commercial/shared/details-sheet'
-import { communicationCrumbs } from '@/features/super-admin/communication/shared/crumbs'
 import {
   DateRangeFilter,
   EMPTY_RANGE,
@@ -42,9 +41,12 @@ import {
   DeliveryStatusBadge,
   deliveryStatusOptions,
 } from '@/features/super-admin/communication/shared/labels'
+import {
+  useCommunicationCrumbs,
+  useCommunicationScope,
+} from '@/features/super-admin/communication/shared/scope'
 import { useCommunication } from '@/features/super-admin/communication/shared/use-communication'
 import { CrmBadge } from '@/features/super-admin/crm/crm-badge'
-import { crmPath } from '@/features/super-admin/navigation/paths'
 import type { CrmModule } from '@/lib/crm-module'
 import type { DeliveryLog } from '@/mocks/communication/types'
 
@@ -76,9 +78,25 @@ const OriginBadge = ({ origin }: { origin: DeliveryLog['origin'] }) => (
  * Delivery logs of one CRM, for texts and emails together. Every event is a mock: the sample rows are generated
  * data and the simulated rows were made in this browser tab. No provider has confirmed any delivery, open or click.
  */
-export function DeliveryLogsPage({ crm }: { crm: CrmModule }) {
+export function DeliveryLogsPage({
+  crm,
+  channel,
+  title = 'Delivery Logs',
+  description = 'What happened to each text and email of this CRM: delivered, failed, bounced or blocked before sending. SMS and email share one log, with a tab for each.',
+  extra,
+}: {
+  crm: CrmModule
+  /** Show one channel only, with no tabs. */
+  channel?: 'SMS' | 'EMAIL'
+  title?: string
+  description?: string
+  /** Extra content placed after the headline numbers. */
+  extra?: React.ReactNode
+}) {
   const { data, contactName } = useCommunication(crm)
-  const [tab, setTab] = useState<ChannelTab>('ALL')
+  const scope = useCommunicationScope()
+  const crumbs = useCommunicationCrumbs(crm, title)
+  const [tab, setTab] = useState<ChannelTab>(channel ?? 'ALL')
   const [range, setRange] = useState<DateRange>(EMPTY_RANGE)
   const [selectedId, setSelectedId] = useState<string | null>(null)
 
@@ -183,9 +201,9 @@ export function DeliveryLogsPage({ crm }: { crm: CrmModule }) {
   return (
     <div className="flex w-full flex-col gap-6" data-crm={crm}>
       <PageHeader
-        title="Delivery Logs"
-        description="What happened to each text and email of this CRM: delivered, failed, bounced or blocked before sending. SMS and email share one log, with a tab for each."
-        crumbs={communicationCrumbs(crm, 'Delivery Logs')}
+        title={title}
+        description={description}
+        crumbs={crumbs}
         badge={<CrmBadge crm={crm} />}
         actions={
           <ExportButton
@@ -236,6 +254,8 @@ export function DeliveryLogsPage({ crm }: { crm: CrmModule }) {
         />
       </StatGrid>
 
+      {extra}
+
       <BreakdownCard
         title="Messages by status"
         description="Where the messages in the filters ended up."
@@ -245,19 +265,21 @@ export function DeliveryLogsPage({ crm }: { crm: CrmModule }) {
       />
 
       <div className="flex flex-col gap-4">
-        <Tabs
-          value={tab}
-          onValueChange={(v) => {
-            setTab(v as ChannelTab)
-            table.setPage(1)
-          }}
-        >
-          <TabsList>
-            <TabsTrigger value="ALL">All</TabsTrigger>
-            <TabsTrigger value="SMS">SMS</TabsTrigger>
-            <TabsTrigger value="EMAIL">Email</TabsTrigger>
-          </TabsList>
-        </Tabs>
+        {!channel && (
+          <Tabs
+            value={tab}
+            onValueChange={(v) => {
+              setTab(v as ChannelTab)
+              table.setPage(1)
+            }}
+          >
+            <TabsList>
+              <TabsTrigger value="ALL">All</TabsTrigger>
+              <TabsTrigger value="SMS">SMS</TabsTrigger>
+              <TabsTrigger value="EMAIL">Email</TabsTrigger>
+            </TabsList>
+          </Tabs>
+        )}
         <FilterBar
           search={table.search}
           onSearchChange={table.setSearch}
@@ -379,7 +401,7 @@ export function DeliveryLogsPage({ crm }: { crm: CrmModule }) {
             {messageConversation && (
               <Link
                 className="text-primary text-sm underline-offset-4 hover:underline"
-                href={`${crmPath(crm, selected.channel === 'SMS' ? '/super-admin/sms-inbox' : '/super-admin/email-inbox')}?conversation=${messageConversation}`}
+                href={`${scope.inboxHref(crm, selected.channel)}?conversation=${messageConversation}`}
               >
                 Open the conversation
               </Link>

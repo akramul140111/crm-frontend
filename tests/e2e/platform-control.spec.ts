@@ -34,7 +34,7 @@ const sidebar = (page: Page) => page.locator('[data-slot="sidebar-container"]')
 
 const statNumber = async (page: Page, label: string) => {
   const card = page.locator('[data-slot="stat-card"]', { hasText: label }).first()
-  return (await card.locator('p.text-2xl').innerText()).trim()
+  return (await card.locator('[data-slot="stat-value"]').innerText()).trim()
 }
 
 test.describe('Platform & Ecosystem Control pages', () => {

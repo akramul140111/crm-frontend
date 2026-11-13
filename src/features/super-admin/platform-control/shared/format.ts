@@ -86,8 +86,9 @@ const WORD_CASE: Record<string, string> = {
   ios: 'iOS',
 }
 
-/** "SKILL_BASED" becomes "Skill based", "IAM" stays "IAM" and "MOBILE_IOS" becomes "Mobile iOS". */
-export function humanize(value: string): string {
+/** "SKILL_BASED" becomes "Skill based", "IAM" stays "IAM" and "MOBILE_IOS" becomes "Mobile iOS". A value that is not there gives an empty text. */
+export function humanize(value: string | null | undefined): string {
+  if (!value) return ''
   const words = value
     .toLowerCase()
     .split('_')

@@ -7,6 +7,7 @@ import {
   campaignDuplicated,
   campaignStatusChanged,
   conversationAssigned,
+  conversationStarToggled,
   conversationStarted,
   conversationStatusChanged,
   consentRecorded,
@@ -859,5 +860,30 @@ describe('communication slice: duplicating', () => {
     const copy = mtg(root).campaigns.at(-1)!
     expect(copy).toMatchObject({ status: 'DRAFT', startAt: null, endAt: null })
     expect(copy.metrics).toMatchObject({ sent: 0, opened: 0, recipients: source.audienceSize })
+  })
+})
+
+describe('communication slice: starring a conversation', () => {
+  it('stars a conversation, takes the star off, and leaves the other conversations alone', () => {
+    const root = start()
+    const [first, second] = mtg(root).conversations
+    expect(first.starred).toBeUndefined()
+    const starred = run(root, conversationStarToggled({ crm: 'mortgage', id: first.id }))
+    expect(mtg(starred).conversations.find((c) => c.id === first.id)?.starred).toBe(true)
+    expect(mtg(starred).conversations.find((c) => c.id === second.id)?.starred).toBeUndefined()
+    const off = run(starred, conversationStarToggled({ crm: 'mortgage', id: first.id }))
+    expect(mtg(off).conversations.find((c) => c.id === first.id)?.starred).toBe(false)
+  })
+
+  it('does nothing for a conversation of the other CRM or one that does not exist', () => {
+    const root = start()
+    const realtorId = rlt(root).conversations[0].id
+    const before = JSON.stringify(root.communication)
+    expect(
+      JSON.stringify(run(root, conversationStarToggled({ crm: 'mortgage', id: realtorId })).communication),
+    ).toBe(before)
+    expect(
+      JSON.stringify(run(root, conversationStarToggled({ crm: 'mortgage', id: 'nope' })).communication),
+    ).toBe(before)
   })
 })

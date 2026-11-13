@@ -82,6 +82,12 @@ describe('numbers', () => {
 })
 
 describe('humanize', () => {
+  it('gives an empty text for a value that is not there', () => {
+    expect(humanize(null)).toBe('')
+    expect(humanize(undefined)).toBe('')
+    expect(humanize('')).toBe('')
+  })
+
   it('turns an upper-case code into a sentence-case label', () => {
     expect(humanize('SKILL_BASED')).toBe('Skill based')
     expect(humanize('ACTIVE')).toBe('Active')

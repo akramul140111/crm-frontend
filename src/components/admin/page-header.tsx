@@ -15,13 +15,17 @@ export interface Crumb {
   href?: string
 }
 
-/** The top of an admin page: breadcrumbs, the title with its description, and the page's main actions. */
+/**
+ * The top of an admin page: breadcrumbs, the title with its description, and the page's main actions. Anything passed as
+ * children sits at the bottom of the header, such as a few figures that belong to the page as a whole.
+ */
 export function PageHeader({
   title,
   description,
   crumbs,
   badge,
   actions,
+  children,
 }: {
   title: string
   description: string
@@ -29,10 +33,12 @@ export function PageHeader({
   /** Shown beside the title, for example the CRM the page is in. */
   badge?: React.ReactNode
   actions?: React.ReactNode
+  /** Shown under the title and the actions, inside the header. */
+  children?: React.ReactNode
 }) {
   return (
     <header
-      className="from-primary/12 via-accent/50 to-card ring-border flex flex-col gap-4 rounded-2xl bg-linear-to-r p-5 shadow-sm ring-1 md:p-6"
+      className="from-primary/12 via-accent/50 to-card ring-border flex flex-col gap-4 rounded-md bg-linear-to-r p-5 shadow-sm ring-1 md:p-6"
       data-slot="page-header"
     >
       <Breadcrumb>
@@ -64,6 +70,7 @@ export function PageHeader({
         </div>
         {actions && <div className="flex shrink-0 flex-wrap items-center gap-2">{actions}</div>}
       </div>
+      {children}
     </header>
   )
 }

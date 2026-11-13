@@ -69,7 +69,7 @@ describe('Post-Closing & Long-Term Follow-Up page', () => {
     expect(within(table()).queryByText('Chloe Martin')).not.toBeInTheDocument()
     expect(card('Overdue')).toHaveTextContent('1')
     const total = ['Upcoming', 'Overdue', 'Completed', 'Skipped']
-      .map((l) => Number(card(l).querySelector('p.text-2xl')?.textContent))
+      .map((l) => Number(card(l).querySelector('[data-slot="stat-value"]')?.textContent))
       .reduce((a, b) => a + b, 0)
     expect(total).toBe(mortgageFollowUps.length)
   })

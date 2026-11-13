@@ -7,7 +7,7 @@ import { DetailList } from '@/components/admin/detail-list'
 import { EmptyResults } from '@/components/admin/empty-results'
 import { PageHeader } from '@/components/admin/page-header'
 import { RowActionsMenu } from '@/components/admin/row-actions-menu'
-import { StatCard, StatGrid } from '@/components/admin/stat-card'
+import { StatCard, StatGrid, sparkPath, trendText, trendTone } from '@/components/admin/stat-card'
 import { StatusBadge } from '@/components/admin/status-badge'
 
 describe('StatusBadge', () => {
@@ -53,6 +53,112 @@ describe('StatCard', () => {
     expect(container.querySelector('svg')?.closest('[aria-hidden="true"]')).not.toBeNull()
   })
 
+  it('shows a rise as a green pill beside the number', () => {
+    render(<StatCard label="Customers" value="2,420" trend={{ value: 100 }} />)
+    expect(screen.getByText('+100%').closest('[data-slot="stat-trend"]')).toHaveClass('text-success')
+    expect(screen.getByText('2,420')).toBeInTheDocument()
+  })
+
+  it('shows a fall as a red pill', () => {
+    render(<StatCard label="Customers" value="2,420" trend={{ value: -40 }} />)
+    expect(screen.getByText('-40%').closest('[data-slot="stat-trend"]')).toHaveClass('text-destructive')
+  })
+
+  it('writes a trend with its comparison as a line of text', () => {
+    render(<StatCard label="Customers" value="2,420" trend={{ value: 40, label: 'vs last month' }} />)
+    const line = screen.getByText('vs last month').closest('[data-slot="stat-trend"]')
+    expect(line).toHaveTextContent('+40%vs last month')
+    expect(line?.querySelector('.text-success')).not.toBeNull()
+  })
+
+  it('shows a fall as good when lower is better, and a rise as bad', () => {
+    const { rerender } = render(
+      <StatCard label="Overdue" value="3" trend={{ value: -20, lowerIsBetter: true }} />,
+    )
+    expect(screen.getByText('-20%').closest('[data-slot="stat-trend"]')).toHaveClass('text-success')
+    rerender(<StatCard label="Overdue" value="3" trend={{ value: 20, lowerIsBetter: true }} />)
+    expect(screen.getByText('+20%').closest('[data-slot="stat-trend"]')).toHaveClass('text-destructive')
+  })
+
+  it('shows no arrow and a quiet pill when nothing changed', () => {
+    const { container } = render(<StatCard label="Customers" value="1" trend={{ value: 0 }} />)
+    expect(screen.getByText('0%').closest('[data-slot="stat-trend"]')).toHaveClass('text-muted-foreground')
+    expect(container.querySelector('[data-slot="stat-trend"] svg')).toBeNull()
+  })
+
+  it('draws a small chart in the colour of the trend, hidden from screen readers', () => {
+    const { container } = render(
+      <StatCard label="Customers" value="1" trend={{ value: -5 }} spark={[3, 5, 4, 8, 6]} />,
+    )
+    const spark = container.querySelector('[data-slot="stat-spark"]')
+    expect(spark).toHaveAttribute('aria-hidden', 'true')
+    expect(spark).toHaveClass('text-destructive')
+    expect(spark?.querySelectorAll('path')).toHaveLength(2)
+  })
+
+  it('draws no chart for fewer than two values', () => {
+    const { container } = render(<StatCard label="Customers" value="1" spark={[4]} />)
+    expect(container.querySelector('[data-slot="stat-spark"]')).toBeNull()
+  })
+
+  it('shows a badge at the far end of the top line, and a menu in its place when there are actions', () => {
+    const { rerender } = render(<StatCard label="Team Members" value="42" badge={<span>Active</span>} />)
+    expect(screen.getByText('Active')).toBeInTheDocument()
+    rerender(
+      <StatCard label="Team Members" value="42" actions={[{ label: 'Export', onSelect: () => undefined }]} />,
+    )
+    expect(screen.queryByText('Active')).not.toBeInTheDocument()
+    expect(screen.getByRole('button', { name: 'Options for Team Members' })).toBeInTheDocument()
+  })
+
+  it('keeps the label, the figure and the trend together, so they read as one block', () => {
+    render(
+      <StatCard
+        label="Team Members"
+        value="42"
+        icon={GaugeIcon}
+        trend={{ value: 12.5, label: 'vs last 30 days' }}
+      />,
+    )
+    const block = screen.getByText('Team Members').parentElement as HTMLElement
+    expect(block).toHaveTextContent('42')
+    expect(block).toHaveTextContent('+12.5%vs last 30 days')
+  })
+
+  it('has a small corner radius, not a pill', () => {
+    const { container } = render(<StatCard label="Total" value="1" />)
+    const card = container.querySelector('[data-slot="stat-card"]')
+    expect(card).toHaveClass('rounded-md')
+    expect(card).not.toHaveClass('rounded-2xl')
+  })
+
+  it('links to its report', () => {
+    render(
+      <StatCard label="Customers" value="1" action={{ label: 'View report', href: '/reports/customers' }} />,
+    )
+    expect(screen.getByRole('link', { name: 'View report' })).toHaveAttribute('href', '/reports/customers')
+  })
+
+  it('opens a menu in the corner and runs the choice', async () => {
+    const onSelect = vi.fn()
+    render(<StatCard label="Customers" value="1" actions={[{ label: 'Export', onSelect }]} />)
+    await userEvent.click(screen.getByRole('button', { name: 'Options for Customers' }))
+    await userEvent.click(await screen.findByRole('menuitem', { name: 'Export' }))
+    expect(onSelect).toHaveBeenCalledTimes(1)
+  })
+
+  it('has no menu button without actions', () => {
+    render(<StatCard label="Customers" value="1" />)
+    expect(screen.queryByRole('button')).not.toBeInTheDocument()
+  })
+
+  it('uses no raw colours, even with an icon, a trend and a chart', () => {
+    const { container } = render(
+      <StatCard label="C" value="1" icon={GaugeIcon} trend={{ value: 5 }} spark={[1, 2, 3]} />,
+    )
+    expect(container.innerHTML).not.toMatch(/#[0-9a-f]{3,6}\b|rgb\(|oklch\(/i)
+  })
+
   it('can be placed in a grid', () => {
     const { container } = render(
       <StatGrid>
@@ -60,6 +166,48 @@ describe('StatCard', () => {
       </StatGrid>,
     )
     expect(container.querySelector('[data-slot="stat-grid"]')).toHaveClass('grid')
+  })
+})
+
+describe('trendText', () => {
+  it('writes the change with a sign and one decimal at most', () => {
+    expect(trendText(100)).toBe('+100%')
+    expect(trendText(-40)).toBe('-40%')
+    expect(trendText(0)).toBe('0%')
+    expect(trendText(12.34)).toBe('+12.3%')
+  })
+})
+
+describe('trendTone', () => {
+  it('is good for a rise, bad for a fall, and flat for no change', () => {
+    expect(trendTone({ value: 5 })).toBe('good')
+    expect(trendTone({ value: -5 })).toBe('bad')
+    expect(trendTone({ value: 0 })).toBe('flat')
+  })
+  it('is the other way round when lower is better', () => {
+    expect(trendTone({ value: 5, lowerIsBetter: true })).toBe('bad')
+    expect(trendTone({ value: -5, lowerIsBetter: true })).toBe('good')
+    expect(trendTone({ value: 0, lowerIsBetter: true })).toBe('flat')
+  })
+})
+
+describe('sparkPath', () => {
+  it('gives no line for fewer than two values', () => {
+    expect(sparkPath([], 100, 40)).toBe('')
+    expect(sparkPath([5], 100, 40)).toBe('')
+  })
+  it('starts at the left edge and ends at the right edge, the lowest value at the bottom and the highest at the top', () => {
+    const d = sparkPath([0, 10], 100, 40, 2)
+    expect(d.startsWith('M 0.0 38.0')).toBe(true)
+    expect(d.endsWith('100.0 2.0')).toBe(true)
+  })
+  it('runs a flat series through the middle', () => {
+    const d = sparkPath([5, 5, 5], 100, 40)
+    expect(d).toContain(' 20.0')
+    expect(d).not.toMatch(/NaN/)
+  })
+  it('makes one curve for each step', () => {
+    expect(sparkPath([1, 2, 3, 4], 90, 30).match(/C/g)).toHaveLength(3)
   })
 })
 
@@ -71,6 +219,24 @@ describe('PageHeader', () => {
     expect(screen.getByRole('heading', { level: 1, name: 'Rate Limits' })).toBeInTheDocument()
     expect(screen.getByText('About limits')).toBeInTheDocument()
     expect(screen.getByRole('link', { name: 'Home' })).toHaveAttribute('href', '/home')
+  })
+
+  it('has a medium corner radius', () => {
+    const { container } = render(<PageHeader title="T" description="D" crumbs={crumbs} />)
+    const header = container.querySelector('[data-slot="page-header"]')
+    expect(header).toHaveClass('rounded-md')
+    expect(header).not.toHaveClass('rounded-2xl')
+  })
+
+  it('shows what is passed as children inside the header, under the title', () => {
+    const { container } = render(
+      <PageHeader title="T" description="D" crumbs={crumbs}>
+        <p>Seats: 7 of 16</p>
+      </PageHeader>,
+    )
+    expect(container.querySelector('[data-slot="page-header"]')).toContainElement(
+      screen.getByText('Seats: 7 of 16'),
+    )
   })
 
   it('marks the last crumb as the current page, with no address to go to', () => {

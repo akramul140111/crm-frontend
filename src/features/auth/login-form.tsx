@@ -147,7 +147,7 @@ export function LoginForm() {
         <div className="flex flex-wrap gap-2">
           {DEMO_ACCOUNTS.map((account) => (
             <Button
-              key={account.role}
+              key={account.email}
               type="button"
               variant="outline"
               size="sm"

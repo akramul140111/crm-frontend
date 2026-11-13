@@ -124,7 +124,12 @@ describe('LoginForm demo accounts', () => {
     for (const account of DEMO_ACCOUNTS) {
       expect(screen.getByRole('button', { name: account.label })).toBeInTheDocument()
     }
-    expect(DEMO_ACCOUNTS.map((a) => a.label)).toEqual(['Super Admin', 'White Label Admin', 'Team Admin'])
+    expect(DEMO_ACCOUNTS.map((a) => a.label)).toEqual([
+      'Super Admin',
+      'White Label Admin',
+      'Team Admin Mortgage',
+      'Team Admin Realtor',
+    ])
   })
 
   it.each(DEMO_ACCOUNTS)('fills the form for $label', async ({ label, email }) => {

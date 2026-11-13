@@ -26,7 +26,10 @@ import { useTableState } from '@/components/admin/use-table-state'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from '@/components/ui/dialog'
-import { communicationCrumbs } from '@/features/super-admin/communication/shared/crumbs'
+import {
+  useCommunicationCrumbs,
+  useCommunicationScope,
+} from '@/features/super-admin/communication/shared/scope'
 import { formatDate } from '@/features/super-admin/communication/shared/format'
 import {
   CATEGORY_LABEL,
@@ -76,6 +79,9 @@ const sortValues = {
  */
 export function TemplatesPage({ crm }: { crm: CrmModule }) {
   const { data, dispatch, stamp } = useCommunication(crm)
+  const { can } = useCommunicationScope()
+  const crumbs = useCommunicationCrumbs(crm, 'Templates & Snippets')
+  const canCreate = can('communication_template:create')
   const [formOpen, setFormOpen] = useState(false)
   const [editing, setEditing] = useState<Template | null>(null)
   const [previewId, setPreviewId] = useState<string | null>(null)
@@ -169,7 +175,16 @@ export function TemplatesPage({ crm }: { crm: CrmModule }) {
       separated: true,
       onSelect: () => askDelete(t),
     })
-    return actions
+    // Each change needs its own permission: a reader can only preview.
+    const needs: Record<string, string> = {
+      Edit: 'communication_template:update',
+      Duplicate: 'communication_template:create',
+      Activate: 'communication_template:update',
+      'Move to draft': 'communication_template:update',
+      Archive: 'communication_template:update',
+      Delete: 'communication_template:delete',
+    }
+    return actions.filter((a) => !needs[a.label] || can(needs[a.label]))
   }
 
   const columns: Column<Template>[] = [
@@ -247,13 +262,15 @@ export function TemplatesPage({ crm }: { crm: CrmModule }) {
       <PageHeader
         title="Templates & Snippets"
         description="Reusable texts and emails for this CRM, with variables such as the contact's first name. SMS and email live together here; the other CRM keeps its own library."
-        crumbs={communicationCrumbs(crm, 'Templates & Snippets')}
+        crumbs={crumbs}
         badge={<CrmBadge crm={crm} />}
         actions={
-          <Button onClick={() => openEdit(null)}>
-            <PlusIcon data-icon="inline-start" aria-hidden />
-            New template
-          </Button>
+          canCreate && (
+            <Button onClick={() => openEdit(null)}>
+              <PlusIcon data-icon="inline-start" aria-hidden />
+              New template
+            </Button>
+          )
         }
       />
 

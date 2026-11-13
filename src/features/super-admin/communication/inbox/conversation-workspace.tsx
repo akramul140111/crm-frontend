@@ -9,28 +9,20 @@ import {
   PlusIcon,
   UserXIcon,
 } from 'lucide-react'
-import { useSearchParams } from 'next/navigation'
-import { useMemo, useState } from 'react'
+import { useState } from 'react'
 import { EmptyResults } from '@/components/admin/empty-results'
 import { FilterBar, FilterSelect } from '@/components/admin/filter-bar'
 import { PageHeader } from '@/components/admin/page-header'
 import { StatCard, StatGrid } from '@/components/admin/stat-card'
-import { ALL } from '@/components/admin/table-state'
 import { TablePagination } from '@/components/admin/table-pagination'
-import { useTableState } from '@/components/admin/use-table-state'
 import { Button } from '@/components/ui/button'
 import { Card } from '@/components/ui/card'
 import { ComposeDialog } from '@/features/super-admin/communication/inbox/compose-dialog'
-import {
-  UNASSIGNED,
-  buildRows,
-  previewOf,
-  searchTextOf,
-  type ConversationRow,
-} from '@/features/super-admin/communication/inbox/inbox-model'
+import { previewOf } from '@/features/super-admin/communication/inbox/inbox-model'
+import { SORTS, useInbox } from '@/features/super-admin/communication/inbox/use-inbox'
 import { ThreadPanel } from '@/features/super-admin/communication/inbox/thread-panel'
 import { ContactPanel } from '@/features/super-admin/communication/shared/contact-panel'
-import { communicationCrumbs } from '@/features/super-admin/communication/shared/crumbs'
+import { useCommunicationCrumbs } from '@/features/super-admin/communication/shared/scope'
 import { formatAgo, initials } from '@/features/super-admin/communication/shared/format'
 import {
   CHANNEL_ICON,
@@ -39,36 +31,11 @@ import {
   conversationStatusOptions,
 } from '@/features/super-admin/communication/shared/labels'
 import { staffName } from '@/features/super-admin/communication/shared/staff'
-import { useCommunication } from '@/features/super-admin/communication/shared/use-communication'
 import { DetailsSheet } from '@/features/super-admin/commercial/shared/details-sheet'
 import { CrmBadge } from '@/features/super-admin/crm/crm-badge'
 import type { CrmModule } from '@/lib/crm-module'
 import type { ConversationChannel, MessageChannel } from '@/mocks/communication/types'
-import { conversationReadChanged } from '@/redux/communication/communication-slice'
 import { cn } from '@/lib/utils'
-
-const PAGE_SIZE = 6
-
-type Filters = { status: string; assignee: string; read: string; channel: string; inbox: string }
-const INITIAL_FILTERS: Filters = { status: ALL, assignee: ALL, read: ALL, channel: ALL, inbox: ALL }
-
-const SORTS = [
-  { value: 'newest', label: 'Newest first' },
-  { value: 'oldest', label: 'Oldest first' },
-  { value: 'name', label: 'Contact name A to Z' },
-] as const
-
-const filterPredicates = {
-  status: (row: ConversationRow, value: string) => row.conversation.status === value,
-  assignee: (row: ConversationRow, value: string) =>
-    value === UNASSIGNED
-      ? row.conversation.assigneeUserId === null
-      : row.conversation.assigneeUserId === value,
-  read: (row: ConversationRow, value: string) =>
-    value === 'UNREAD' ? row.conversation.unread : !row.conversation.unread,
-  channel: (row: ConversationRow, value: string) => row.conversation.channel === value,
-  inbox: (row: ConversationRow, value: string) => row.conversation.inboxId === value,
-}
 
 export interface WorkspaceProps {
   crm: CrmModule
@@ -84,6 +51,8 @@ export interface WorkspaceProps {
   composeChannels: readonly MessageChannel[]
   composeLabel: string
   noun: string
+  /** Content placed between the page header and the headline numbers. */
+  afterHeader?: React.ReactNode
 }
 
 /**
@@ -100,61 +69,24 @@ export function ConversationWorkspace({
   composeChannels,
   composeLabel,
   noun,
+  afterHeader,
 }: WorkspaceProps) {
-  const { data, dispatch } = useCommunication(crm)
-  const paramId = useSearchParams().get('conversation')
-  const [picked, setPicked] = useState<string | null | undefined>(undefined)
+  const crumbs = useCommunicationCrumbs(crm, crumb)
   const [composeOpen, setComposeOpen] = useState(false)
   const [contactOpen, setContactOpen] = useState(false)
-  const [sortKey, setSortKey] = useState<(typeof SORTS)[number]['value']>('newest')
-
-  const allRows = useMemo(() => buildRows(data, channels, teamOnly), [data, channels, teamOnly])
-  const sorted = useMemo(() => {
-    const copy = [...allRows]
-    if (sortKey === 'newest') copy.sort((a, b) => b.lastAt - a.lastAt)
-    else if (sortKey === 'oldest') copy.sort((a, b) => a.lastAt - b.lastAt)
-    else copy.sort((a, b) => a.contact.fullName.localeCompare(b.contact.fullName))
-    return copy
-  }, [allRows, sortKey])
-  const table = useTableState({
-    rows: sorted,
-    searchText: searchTextOf,
-    filterPredicates,
-    initialFilters: INITIAL_FILTERS,
-    sortValues: {},
-    pageSize: PAGE_SIZE,
-  })
-
-  const selectedId = picked === undefined ? paramId : picked
-  const selected = allRows.find((r) => r.conversation.id === selectedId) ?? null
-
-  const stats = useMemo(() => {
-    const live = allRows.filter((r) => r.conversation.status !== 'ARCHIVED')
-    return {
-      open: live.filter((r) => r.conversation.status === 'OPEN').length,
-      unread: live.filter((r) => r.conversation.unread).length,
-      unassigned: live.filter(
-        (r) => r.conversation.assigneeUserId === null && r.conversation.status !== 'RESOLVED',
-      ).length,
-      waiting: live.filter((r) => r.conversation.status === 'PENDING').length,
-    }
-  }, [allRows])
-
-  const assigneeFilterOptions = useMemo(() => {
-    const ids = [
-      ...new Set(allRows.map((r) => r.conversation.assigneeUserId).filter((id): id is string => id !== null)),
-    ]
-    return [
-      { value: UNASSIGNED, label: 'Unassigned' },
-      ...ids.map((id) => ({ value: id, label: staffName(id) })),
-    ]
-  }, [allRows])
-
-  const open = (row: ConversationRow) => {
-    setPicked(row.conversation.id)
-    if (row.conversation.unread)
-      dispatch(conversationReadChanged({ crm, id: row.conversation.id, unread: false }))
-  }
+  const {
+    data,
+    canWork,
+    table,
+    sortKey,
+    setSortKey,
+    stats,
+    assigneeFilterOptions,
+    selectedId,
+    selected,
+    setPicked,
+    open,
+  } = useInbox({ crm, channels, teamOnly })
 
   const { rows, from, to, total, page, pageCount } = table.result
   const MainIcon = channels.length === 1 ? CHANNEL_ICON[channels[0]] : InboxIcon
@@ -164,9 +96,10 @@ export function ConversationWorkspace({
       <PageHeader
         title={title}
         description={description}
-        crumbs={communicationCrumbs(crm, crumb)}
+        crumbs={crumbs}
         badge={<CrmBadge crm={crm} />}
         actions={
+          canWork &&
           composeChannels.length > 0 && (
             <Button onClick={() => setComposeOpen(true)}>
               <PlusIcon data-icon="inline-start" aria-hidden />
@@ -175,6 +108,8 @@ export function ConversationWorkspace({
           )
         }
       />
+
+      {afterHeader}
 
       <StatGrid>
         <StatCard label="Open" value={stats.open} hint="Waiting for a reply from us" icon={MainIcon} />
@@ -359,7 +294,7 @@ export function ConversationWorkspace({
         </div>
       </Card>
 
-      {composeChannels.length > 0 && (
+      {canWork && composeChannels.length > 0 && (
         <ComposeDialog
           crm={crm}
           channels={composeChannels}

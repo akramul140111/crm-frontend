@@ -47,7 +47,7 @@ const statValue = async (page: Page, label: string) => {
     .locator('[data-slot="stat-card"]')
     .filter({ has: page.getByText(label, { exact: true }) })
     .filter({ visible: true })
-  return (await card.locator('p.text-2xl').innerText()).trim()
+  return (await card.locator('[data-slot="stat-value"]').innerText()).trim()
 }
 
 test.describe('White Label Partners pages', () => {

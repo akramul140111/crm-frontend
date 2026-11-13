@@ -9,7 +9,7 @@ import { DELETE, GET, POST } from '@/app/api/mock-auth/session/route'
 vi.mock('server-only', () => ({}))
 
 const URL_ = 'http://localhost/api/mock-auth/session'
-const [superAdmin, whiteLabel, teamAdmin] = DEMO_ACCOUNTS
+const [superAdmin, whiteLabel, teamAdmin, teamAdminRealtor] = DEMO_ACCOUNTS
 
 const post = (body: unknown) =>
   POST(
@@ -27,7 +27,8 @@ describe('POST /api/mock-auth/session', () => {
   it.each([
     [superAdmin, '/super-admin/mortgage/dashboard', 'user_001'],
     [whiteLabel, '/white-label/dashboard', 'user_004'],
-    [teamAdmin, '/team-admin/dashboard', 'user_010'],
+    [teamAdmin, '/team-admin/mortgage/dashboard', 'user_010'],
+    [teamAdminRealtor, '/team-admin/realtor/dashboard', 'user_020'],
   ])('signs in $0.label and redirects to $1', async (account, redirectTo, userId) => {
     const res = await post({ email: account.email, password: DEMO_PASSWORD })
     expect(res.status).toBe(200)
@@ -81,10 +82,19 @@ describe('POST /api/mock-auth/session', () => {
     expect((await res.json()).redirectTo).toBe('/super-admin/invoices')
   })
 
+  it('sends a Team Admin to a page of their own CRM when next asks for it', async () => {
+    const res = await post({
+      email: teamAdminRealtor.email,
+      password: DEMO_PASSWORD,
+      next: '/team-admin/realtor/leads',
+    })
+    expect((await res.json()).redirectTo).toBe('/team-admin/realtor/leads')
+  })
+
   it('ignores next that points to another role or off site', async () => {
     for (const next of ['/white-label/dashboard', 'https://evil.example.com', '//evil.example.com']) {
       const res = await post({ email: teamAdmin.email, password: DEMO_PASSWORD, next })
-      expect((await res.json()).redirectTo).toBe('/team-admin/dashboard')
+      expect((await res.json()).redirectTo).toBe('/team-admin/mortgage/dashboard')
     }
   })
 

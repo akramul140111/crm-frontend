@@ -14,12 +14,12 @@ import {
   PlusIcon,
   SendIcon,
 } from 'lucide-react'
+import Link from 'next/link'
 import { useMemo, useState } from 'react'
 import { DataTable, type Column } from '@/components/admin/data-table'
 import { DetailList } from '@/components/admin/detail-list'
 import { EmptyResults } from '@/components/admin/empty-results'
 import { FilterBar, FilterSelect } from '@/components/admin/filter-bar'
-import { notify } from '@/components/admin/notify'
 import { PageHeader } from '@/components/admin/page-header'
 import { RowActionsMenu, type RowAction } from '@/components/admin/row-actions-menu'
 import { StatCard, StatGrid } from '@/components/admin/stat-card'
@@ -31,8 +31,12 @@ import { Button } from '@/components/ui/button'
 import { ColumnsCard } from '@/features/super-admin/commercial/shared/commercial-charts'
 import { DetailsSection, DetailsSheet } from '@/features/super-admin/commercial/shared/details-sheet'
 import { CampaignFormDialog } from '@/features/super-admin/communication/campaigns/campaign-form-dialog'
+import { useCampaignActions } from '@/features/super-admin/communication/campaigns/use-campaign-actions'
 import { CAMPAIGN_TYPES, rates } from '@/features/super-admin/communication/campaigns/campaign-form'
-import { communicationCrumbs } from '@/features/super-admin/communication/shared/crumbs'
+import {
+  useCommunicationCrumbs,
+  useCommunicationScope,
+} from '@/features/super-admin/communication/shared/scope'
 import { formatDate, formatNumber } from '@/features/super-admin/communication/shared/format'
 import {
   CampaignStatusBadge,
@@ -43,12 +47,7 @@ import { staffName } from '@/features/super-admin/communication/shared/staff'
 import { useCommunication } from '@/features/super-admin/communication/shared/use-communication'
 import { CrmBadge } from '@/features/super-admin/crm/crm-badge'
 import type { CrmModule } from '@/lib/crm-module'
-import type { Campaign, CampaignStatus } from '@/mocks/communication/types'
-import {
-  activationProblem,
-  campaignDuplicated,
-  campaignStatusChanged,
-} from '@/redux/communication/communication-slice'
+import type { Campaign } from '@/mocks/communication/types'
 
 const PAGE_SIZE = 6
 
@@ -86,8 +85,21 @@ const FUNNEL = [
  * Drip and nurture campaigns of one CRM. The numbers are sample data and nothing here sends anything. A campaign
  * leaves out contacts without consent for its channel, and suppressed addresses.
  */
-export function CampaignsPage({ crm }: { crm: CrmModule }) {
-  const { data, dispatch, stamp } = useCommunication(crm)
+export function CampaignsPage({
+  crm,
+  detail,
+}: {
+  crm: CrmModule
+  /**
+   * Where a campaign's details are shown. Without it (the Super Admin) they open in a side sheet. With it (the Team Admin)
+   * the campaign's name and **View details** go to the campaign's own page, and no sheet is used.
+   */
+  detail?: { href: (campaignId: string) => string; open: (campaignId: string) => void }
+}) {
+  const { data } = useCommunication(crm)
+  const { change, duplicate } = useCampaignActions(crm)
+  const { can } = useCommunicationScope()
+  const crumbs = useCommunicationCrumbs(crm, 'Campaigns')
   const [formOpen, setFormOpen] = useState(false)
   const [editing, setEditing] = useState<Campaign | null>(null)
   const [selectedId, setSelectedId] = useState<string | null>(null)
@@ -132,39 +144,18 @@ export function CampaignsPage({ crm }: { crm: CrmModule }) {
     setEditing(c)
     setFormOpen(true)
   }
-  const change = (c: Campaign, status: CampaignStatus) => {
-    if (status === 'ACTIVE') {
-      const problem = activationProblem(data, c.steps)
-      if (problem) {
-        notify.error('Cannot activate this campaign', problem)
-        return
-      }
-    }
-    dispatch(campaignStatusChanged({ crm, id: c.id, status, at: stamp().at }))
-    const words: Partial<Record<CampaignStatus, string>> = {
-      ACTIVE: 'activated',
-      PAUSED: 'paused',
-      COMPLETED: 'completed',
-      ARCHIVED: 'archived',
-      DRAFT: 'moved to draft',
-    }
-    notify.success(
-      `Campaign ${words[status] ?? 'changed'}`,
-      `${c.name} was changed in this session only. Nothing is sent.`,
-    )
-  }
-
   const menuFor = (c: Campaign): RowAction[] => {
     const actions: RowAction[] = [
-      { label: 'View details', icon: EyeIcon, onSelect: () => setSelectedId(c.id) },
+      {
+        label: 'View details',
+        icon: EyeIcon,
+        onSelect: () => (detail ? detail.open(c.id) : setSelectedId(c.id)),
+      },
       { label: 'Edit', icon: PencilIcon, onSelect: () => openForm(c) },
       {
         label: 'Duplicate',
         icon: CopyIcon,
-        onSelect: () => {
-          dispatch(campaignDuplicated({ crm, id: c.id, ...stamp() }))
-          notify.success('Campaign duplicated', 'The copy is a draft with no results.')
-        },
+        onSelect: () => duplicate(c),
       },
     ]
     if (c.status === 'DRAFT' || c.status === 'SCHEDULED' || c.status === 'PAUSED')
@@ -190,7 +181,12 @@ export function CampaignsPage({ crm }: { crm: CrmModule }) {
         onSelect: () => change(c, 'DRAFT'),
       })
     else actions.push({ label: 'Archive', icon: ArchiveIcon, onSelect: () => change(c, 'ARCHIVED') })
-    return actions
+    // A reader can only view a campaign; each change needs its own permission.
+    return actions.filter(
+      (a) =>
+        a.label === 'View details' ||
+        can(a.label === 'Duplicate' ? 'marketing_campaign:create' : 'marketing_campaign:update'),
+    )
   }
 
   const columns: Column<Campaign>[] = [
@@ -201,13 +197,22 @@ export function CampaignsPage({ crm }: { crm: CrmModule }) {
       className: 'whitespace-normal',
       cell: (c) => (
         <div className="flex min-w-0 flex-col">
-          <button
-            type="button"
-            className="text-primary text-left underline-offset-4 hover:underline"
-            onClick={() => setSelectedId(c.id)}
-          >
-            {c.name}
-          </button>
+          {detail ? (
+            <Link
+              href={detail.href(c.id)}
+              className="text-primary text-left underline-offset-4 hover:underline"
+            >
+              {c.name}
+            </Link>
+          ) : (
+            <button
+              type="button"
+              className="text-primary text-left underline-offset-4 hover:underline"
+              onClick={() => setSelectedId(c.id)}
+            >
+              {c.name}
+            </button>
+          )}
           <span className="text-muted-foreground text-xs">
             {CAMPAIGN_TYPES[c.campaignType]} · {c.channel === 'SMS' ? 'Text' : 'Email'}
           </span>
@@ -272,13 +277,15 @@ export function CampaignsPage({ crm }: { crm: CrmModule }) {
       <PageHeader
         title="Drip & Nurture Campaigns"
         description="Timed email and text campaigns to an audience of this CRM, with results. The numbers are sample data: nothing is sent from here."
-        crumbs={communicationCrumbs(crm, 'Drip & Nurture Campaigns')}
+        crumbs={crumbs}
         badge={<CrmBadge crm={crm} />}
         actions={
-          <Button onClick={() => openForm(null)}>
-            <PlusIcon data-icon="inline-start" aria-hidden />
-            New campaign
-          </Button>
+          can('marketing_campaign:create') && (
+            <Button onClick={() => openForm(null)}>
+              <PlusIcon data-icon="inline-start" aria-hidden />
+              New campaign
+            </Button>
+          )
         }
       />
 
@@ -396,7 +403,8 @@ export function CampaignsPage({ crm }: { crm: CrmModule }) {
             : ''
         }
         footer={
-          selected && (
+          selected &&
+          can('marketing_campaign:update') && (
             <Button variant="outline" onClick={() => openForm(selected)}>
               <PencilIcon data-icon="inline-start" aria-hidden />
               Edit campaign

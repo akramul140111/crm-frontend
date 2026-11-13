@@ -18,13 +18,15 @@ import {
   digitsOf,
   formatTyped,
 } from '@/features/super-admin/communication/phone/phone-model'
-import { communicationCrumbs } from '@/features/super-admin/communication/shared/crumbs'
+import {
+  useCommunicationCrumbs,
+  useCommunicationScope,
+} from '@/features/super-admin/communication/shared/scope'
 import { formatAgo, formatClock } from '@/features/super-admin/communication/shared/format'
 import { CallDispositionBadge, ConsentStateBadge } from '@/features/super-admin/communication/shared/labels'
 import { staffName } from '@/features/super-admin/communication/shared/staff'
 import { useCommunication } from '@/features/super-admin/communication/shared/use-communication'
 import { CrmBadge } from '@/features/super-admin/crm/crm-badge'
-import { crmPath } from '@/features/super-admin/navigation/paths'
 import type { CrmModule } from '@/lib/crm-module'
 import { BLOCK_REASON_LABEL } from '@/mocks/communication/block-reasons'
 import { communicationNow } from '@/redux/communication/clock'
@@ -48,6 +50,8 @@ const OUTCOMES: { value: Outcome; label: string }[] = [
  */
 export function WebPhonePage({ crm }: { crm: CrmModule }) {
   const { data, dispatch, stamp, contactOf } = useCommunication(crm)
+  const scope = useCommunicationScope()
+  const crumbs = useCommunicationCrumbs(crm, 'Web Phone / Dialer')
   const paramContact = useSearchParams().get('contact')
   const [typed, setTyped] = useState('')
   const [pickedId, setPickedId] = useState<string | null | undefined>(undefined)
@@ -157,28 +161,43 @@ export function WebPhonePage({ crm }: { crm: CrmModule }) {
   }
 
   const inCall = phase !== 'idle'
+  // Without permission to place calls the dialer can be read but not used.
+  const locked = inCall || !scope.canWork
 
   return (
     <div className="flex w-full flex-col gap-6" data-crm={crm}>
       <PageHeader
         title="Web Phone / Dialer"
         description="A practice dialer for this CRM. Calls are simulated: no call is placed, no microphone is used and nothing is recorded."
-        crumbs={communicationCrumbs(crm, 'Web Phone / Dialer')}
+        crumbs={crumbs}
         badge={<CrmBadge crm={crm} />}
       />
 
+      {!scope.canWork && (
+        <Alert>
+          <PhoneIcon aria-hidden />
+          <AlertTitle>Read only</AlertTitle>
+          <AlertDescription>Your role can read calls but not place them.</AlertDescription>
+        </Alert>
+      )}
       <Alert>
         <PhoneIcon aria-hidden />
         <AlertTitle>Practice mode</AlertTitle>
         <AlertDescription>
-          No VoIP provider is connected. Inbound routing rules, business hours and fallbacks are managed in{' '}
-          <Link
-            className="text-primary underline-offset-4 hover:underline"
-            href={crmPath(crm, '/super-admin/call-routing')}
-          >
-            Call Routing
-          </Link>
-          .
+          No VoIP provider is connected.
+          {scope.callRoutingHref(crm) && (
+            <>
+              {' '}
+              Inbound routing rules, business hours and fallbacks are managed in{' '}
+              <Link
+                className="text-primary underline-offset-4 hover:underline"
+                href={scope.callRoutingHref(crm) as string}
+              >
+                Call Routing
+              </Link>
+              .
+            </>
+          )}
         </AlertDescription>
       </Alert>
 
@@ -198,7 +217,7 @@ export function WebPhonePage({ crm }: { crm: CrmModule }) {
                 onChange={(e) => setQuery(e.target.value)}
                 aria-label="Search contacts"
                 placeholder="Search contacts by name or number"
-                disabled={inCall}
+                disabled={locked}
               />
               {matches.length > 0 && (
                 <ul className="bg-popover rounded-lg border p-1 shadow-sm" aria-label="Matching contacts">
@@ -261,7 +280,7 @@ export function WebPhonePage({ crm }: { crm: CrmModule }) {
                   variant="outline"
                   size="lg"
                   onClick={() => press(key)}
-                  disabled={inCall}
+                  disabled={locked}
                   aria-label={`Digit ${key}`}
                 >
                   {key}
@@ -271,7 +290,7 @@ export function WebPhonePage({ crm }: { crm: CrmModule }) {
 
             {phase === 'idle' && (
               <div className="flex gap-2">
-                <Button className="flex-1" size="lg" onClick={start}>
+                <Button className="flex-1" size="lg" onClick={start} disabled={!scope.canWork}>
                   <PhoneCallIcon data-icon="inline-start" aria-hidden />
                   Call (practice)
                 </Button>
@@ -342,7 +361,7 @@ export function WebPhonePage({ crm }: { crm: CrmModule }) {
               The latest calls of this CRM.{' '}
               <Link
                 className="text-primary underline-offset-4 hover:underline"
-                href={crmPath(crm, '/super-admin/call-logs')}
+                href={scope.callLogsHref(crm)}
               >
                 See all call logs
               </Link>
@@ -374,7 +393,7 @@ export function WebPhonePage({ crm }: { crm: CrmModule }) {
                       <Button
                         variant="outline"
                         size="sm"
-                        disabled={inCall || !person}
+                        disabled={locked || !person}
                         onClick={() => person && choose(person.id)}
                       >
                         Call back

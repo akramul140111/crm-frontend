@@ -192,9 +192,7 @@ describe('Cost Overview time period', () => {
 
   it('shows the ten cards in order, with the AWS and Third-party integration cards among them', () => {
     renderWithStore(<CostsPage crm="mortgage" />)
-    const labels = [...document.querySelectorAll('[data-slot="stat-card"] p:first-child')].map(
-      (p) => p.textContent,
-    )
+    const labels = [...document.querySelectorAll('[data-slot="stat-label"]')].map((p) => p.textContent)
     expect(labels).toEqual(CARDS)
   })
 
@@ -242,7 +240,7 @@ describe('Cost Overview time period', () => {
     renderWithStore(<CostsPage crm="mortgage" />)
     const { growth, previous } = model('mortgage', 'MONTHLY')
     expect(growth).toBeGreaterThan(0)
-    expect(card('Cost growth').querySelector('p.text-2xl')).toHaveClass('text-destructive')
+    expect(card('Cost growth').querySelector('[data-slot="stat-value"]')).toHaveClass('text-destructive')
     expect(card('Total costs')).toHaveTextContent(`vs ${formatMoney(previous.total)} last month`)
   })
 

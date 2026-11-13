@@ -330,6 +330,26 @@
     "isPortalPermission": false
   },
   {
+    "id": "perm_consent_disclosure_create",
+    "resource": "consent_disclosure",
+    "module": "COMPLIANCE",
+    "action": "CREATE",
+    "key": "consent_disclosure:create",
+    "description": "Create consent disclosure",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
+    "id": "perm_consent_disclosure_update",
+    "resource": "consent_disclosure",
+    "module": "COMPLIANCE",
+    "action": "UPDATE",
+    "key": "consent_disclosure:update",
+    "description": "Update consent disclosure",
+    "enforcedAt": ["API_MIDDLEWARE", "UI_CONDITIONAL_RENDERING"],
+    "isPortalPermission": false
+  },
+  {
     "id": "perm_consent_override_approve",
     "resource": "consent_override",
     "module": "COMPLIANCE",

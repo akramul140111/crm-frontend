@@ -107,4 +107,31 @@ describe('DataTable', () => {
     await user.click(screen.getByRole('cell', { name: 'Bravo' }))
     expect(onRowClick).toHaveBeenCalledWith(ROWS[1])
   })
+
+  it('shows a header control instead of the header text, and still names the column', async () => {
+    const user = userEvent.setup()
+    const onToggle = vi.fn()
+    render(
+      <DataTable
+        rows={ROWS}
+        columns={[
+          {
+            id: 'select',
+            header: 'Select',
+            headerCell: <input type="checkbox" aria-label="Select all things" onChange={onToggle} />,
+            cell: () => <input type="checkbox" aria-label="Select thing" />,
+          },
+          ...COLUMNS,
+        ]}
+        getRowId={(row) => row.id}
+        caption="Things"
+        empty={<p>Nothing here</p>}
+      />,
+    )
+    await user.click(screen.getByRole('checkbox', { name: 'Select all things' }))
+    expect(onToggle).toHaveBeenCalledTimes(1)
+    expect(screen.getAllByRole('checkbox', { name: 'Select thing' })).toHaveLength(2)
+    // The text of a column that has its own control is not repeated beside it.
+    expect(within(screen.getAllByRole('columnheader')[0]).queryByText('Select')).not.toBeInTheDocument()
+  })
 })

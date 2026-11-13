@@ -43,7 +43,7 @@ async function openCommercial(page: Page) {
 /** The big number of the stat card with this label. */
 const statValue = async (page: Page, label: string) => {
   const card = page.locator('[data-slot="stat-card"]', { hasText: label }).first()
-  return (await card.locator('p.text-2xl').innerText()).trim()
+  return (await card.locator('[data-slot="stat-value"]').innerText()).trim()
 }
 
 test.describe('Commercial Management pages', () => {
@@ -219,7 +219,7 @@ test.describe('Commercial Management pages', () => {
         .locator('[data-slot="stat-card"]')
         .filter({ has: page.getByText(label, { exact: true }) })
         .filter({ visible: true })
-      return (await card.locator('p.text-2xl').innerText()).trim()
+      return (await card.locator('[data-slot="stat-value"]').innerText()).trim()
     }
     const totals: Record<Crm, string[]> = { mortgage: [], realtor: [] }
     for (const crm of ['mortgage', 'realtor'] as const) {
@@ -249,7 +249,7 @@ test.describe('Commercial Management pages', () => {
         .locator('[data-slot="stat-card"]')
         .filter({ has: page.getByText(label, { exact: true }) })
         .filter({ visible: true })
-      return (await card.locator('p.text-2xl').innerText()).trim()
+      return (await card.locator('[data-slot="stat-value"]').innerText()).trim()
     }
     await page.goto('/super-admin/mortgage/costs')
     const select = page.getByRole('combobox', { name: 'Time period' })

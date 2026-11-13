@@ -39,39 +39,43 @@
 }
 
 /*
- * Stat cards (components/admin/stat-card.tsx). Each card in a row takes the next tone from the theme's colours, so a row
- * of figures is colourful without being loud: a soft wash of the tone, a thin line of it on top, and a tinted icon.
+ * Stat cards (components/admin/stat-card.tsx): every card has a soft wash of one of the theme's colours, its figure in a
+ * deeper shade of the same colour and its icon on a white tile. Each card in a row takes the next colour, so a row of
+ * figures is colourful without being loud. The colour is set on the child of the grid, so it also reaches a card wrapped in
+ * a link; a card outside a grid is the primary colour.
  */
 [data-slot='stat-card'] {
-  --tone: var(--primary);
-  border-top: 3px solid var(--tone);
-  background-image: linear-gradient(
-    150deg,
-    color-mix(in oklab, var(--tone) 14%, var(--card)),
-    var(--card) 65%
-  );
+  --card-tone: var(--tone, var(--primary));
+  --tone-text: color-mix(in oklab, var(--card-tone) 88%, var(--foreground));
+  background-color: color-mix(in oklab, var(--card-tone) 11%, var(--card));
 }
 
-[data-slot='stat-grid'] > [data-slot='stat-card']:nth-child(6n + 1) {
-  --tone: var(--primary);
-}
-[data-slot='stat-grid'] > [data-slot='stat-card']:nth-child(6n + 2) {
-  --tone: var(--info);
-}
-[data-slot='stat-grid'] > [data-slot='stat-card']:nth-child(6n + 3) {
-  --tone: var(--warning);
-}
-[data-slot='stat-grid'] > [data-slot='stat-card']:nth-child(6n + 4) {
-  --tone: var(--chart-5);
-}
-[data-slot='stat-grid'] > [data-slot='stat-card']:nth-child(6n + 5) {
+[data-slot='stat-grid'] > :nth-child(8n + 1) {
   --tone: var(--success);
 }
-[data-slot='stat-grid'] > [data-slot='stat-card']:nth-child(6n + 6) {
-  --tone: var(--chart-1);
+[data-slot='stat-grid'] > :nth-child(8n + 2) {
+  --tone: var(--primary);
+}
+[data-slot='stat-grid'] > :nth-child(8n + 3) {
+  --tone: var(--warning);
+}
+[data-slot='stat-grid'] > :nth-child(8n + 4) {
+  --tone: var(--destructive);
+}
+[data-slot='stat-grid'] > :nth-child(8n + 5) {
+  --tone: var(--chart-2);
+}
+[data-slot='stat-grid'] > :nth-child(8n + 6) {
+  --tone: var(--chart-5);
+}
+[data-slot='stat-grid'] > :nth-child(8n + 7) {
+  --tone: var(--chart-3);
+}
+[data-slot='stat-grid'] > :nth-child(8n + 8) {
+  --tone: var(--info);
 }
 
 [data-slot='stat-icon'] {
-  background-color: color-mix(in oklab, var(--tone) 22%, var(--card));
-  color: color-mix(in oklab, var(--tone) 80%, var(--foreground));
+  background-color: var(--card);
+  color: var(--tone-text);
 }

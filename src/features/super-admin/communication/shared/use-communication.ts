@@ -1,6 +1,8 @@
 'use client'
 
 import { useCallback, useMemo } from 'react'
+import { useCommunicationScope } from '@/features/super-admin/communication/shared/scope'
+import { dataOfTenant } from '@/features/super-admin/communication/shared/tenant-data'
 import { useActingUserId } from '@/features/super-admin/platform-control/shared/use-acting-user'
 import type { CrmModule } from '@/lib/crm-module'
 import type { Contact } from '@/mocks/communication/types'
@@ -13,7 +15,10 @@ import { selectCommunication } from '@/redux/communication/communication-slice'
  * time and user to stamp a change with. A page only ever sees one CRM's data.
  */
 export function useCommunication(crm: CrmModule) {
-  const data = useAppSelector((state) => selectCommunication(state, crm))
+  const all = useAppSelector((state) => selectCommunication(state, crm))
+  const { tenantId } = useCommunicationScope()
+  // In the Team Admin the pages see one organization's data; in the Super Admin, the whole CRM.
+  const data = useMemo(() => (tenantId ? dataOfTenant(all, tenantId) : all), [all, tenantId])
   const dispatch = useAppDispatch()
   const actingUserId = useActingUserId()
   const contactMap = useMemo(() => new Map(data.contacts.map((c) => [c.id, c])), [data.contacts])

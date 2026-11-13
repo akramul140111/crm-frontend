@@ -12,7 +12,7 @@ import taskTypesJson from '@/mocks/16-task-management/task-types.json'
 export type RecurringTaskSchedule = (typeof recurringTaskSchedulesJson)[number]
 export const recurringTaskSchedules: readonly RecurringTaskSchedule[] = recurringTaskSchedulesJson
 
-/** Task assignment history: self, admin, manager, team, workflow-rule assignment and reassignment. (66 records) */
+/** Task assignment history: self, admin, manager, team, workflow-rule assignment and reassignment. (117 records) */
 export type TaskAssignment = (typeof taskAssignmentsJson)[number]
 export const taskAssignments: readonly TaskAssignment[] = taskAssignmentsJson
 
@@ -24,11 +24,11 @@ export const taskAttachments: readonly TaskAttachment[] = taskAttachmentsJson
 export type TaskComment = (typeof taskCommentsJson)[number]
 export const taskComments: readonly TaskComment[] = taskCommentsJson
 
-/** Task history: who created, edited, reassigned, snoozed, completed or escalated a task. (100 records) */
+/** Task history: who created, edited, reassigned, snoozed, completed or escalated a task. (167 records) */
 export type TaskHistory = (typeof taskHistoryJson)[number]
 export const taskHistory: readonly TaskHistory[] = taskHistoryJson
 
-/** All tasks: manual, workflow/pipeline/milestone/SLA/condition generated and AI-generated, with origin tagging, priority label + score, snooze, recurring/scheduled visibility and feature-linked completion. Status OVERDUE is derived when dueAt < snapshot and the task is open. (65 records) */
+/** All tasks: manual, workflow/pipeline/milestone/SLA/condition generated and AI-generated, with origin tagging, priority label + score, snooze, recurring/scheduled visibility and feature-linked completion. Status OVERDUE is derived when dueAt < snapshot and the task is open. (115 records) */
 export type Task = (typeof tasksJson)[number]
 export const tasks: readonly Task[] = tasksJson
 
