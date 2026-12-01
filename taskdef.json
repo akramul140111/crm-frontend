@@ -12,6 +12,16 @@
       "image": "IMAGE_URI_PLACEHOLDER",
       "essential": true,
       "portMappings": [{"containerPort": 3000, "hostPort": 3000, "protocol": "tcp"}],
+      "secrets": [
+        {
+          "name": "NODE_ENV",
+          "valueFrom": "arn:aws:ssm:us-east-1:169237360362:parameter/crm-platform/frontend/NODE_ENV"
+        },
+        {
+          "name": "PORT",
+          "valueFrom": "arn:aws:ssm:us-east-1:169237360362:parameter/crm-platform/frontend/PORT"
+        }
+      ],
       "logConfiguration": {
         "logDriver": "awslogs",
         "options": {
