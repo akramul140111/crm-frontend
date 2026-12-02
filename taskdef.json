@@ -11,15 +11,20 @@
       "name": "frontend",
       "image": "IMAGE_URI_PLACEHOLDER",
       "essential": true,
-      "portMappings": [{"containerPort": 3000, "hostPort": 3000, "protocol": "tcp"}],
-      "secrets": [
+      "portMappings": [
+        {
+          "containerPort": 3000,
+          "protocol": "tcp"
+        }
+      ],
+      "environment": [
         {
           "name": "NODE_ENV",
-          "valueFrom": "arn:aws:ssm:us-east-1:169237360362:parameter/crm-platform/frontend/NODE_ENV"
+          "value": "production"
         },
         {
           "name": "PORT",
-          "valueFrom": "arn:aws:ssm:us-east-1:169237360362:parameter/crm-platform/frontend/PORT"
+          "value": "3000"
         }
       ],
       "logConfiguration": {
